@@ -1,0 +1,2974 @@
+# Monuments for Aelantir. Monuments added by specific missions do not go here.
+
+bone_citadel = {
+	start = 1948	#Cheshosh'tchuka
+
+	date = 229.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-bone_citadel
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			global_missionary_strength = 0.005
+			tolerance_own = 0.5
+			reduced_liberty_desire = 10
+		}
+
+		on_upgraded = {
+			owner = {
+				add_estate_loyalty = {
+					estate = estate_church
+					loyalty = 5
+				}
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+		}
+
+
+		country_modifiers = {
+			global_missionary_strength = 0.01
+			governing_capacity_modifier = 0.10
+			tolerance_own = 1
+			reduced_liberty_desire = 15
+		}
+
+		
+		on_upgraded = {
+			owner = {
+				add_estate_loyalty = {
+					estate = estate_church
+					loyalty = 10
+				}
+			}
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+		}
+
+		
+		country_modifiers = {
+			global_missionary_strength = 0.02
+			governing_capacity_modifier = 0.25
+			tolerance_own = 1
+			reduced_liberty_desire = 15
+		}
+		
+		on_upgraded = {
+			owner = {
+				add_estate_loyalty = {
+					estate = estate_church
+					loyalty = 15
+				}
+			}
+		}
+	}
+}
+
+dobondotimveb = {
+	start = 1044	#Boek'taraw
+
+	date = 245.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-dobondotimveb
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5
+			church_power_modifier = 0.10
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+		}
+
+		
+		country_modifiers = {
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5	
+			church_power_modifier = 0.25
+		}
+
+		
+		on_upgraded = {
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+		}
+
+		
+		country_modifiers = {
+			tolerance_heretic = 1
+			tolerance_heathen = 1						
+			global_missionary_strength = 0.01
+			church_power_modifier = 0.50
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+ynnic_dam_mocbarja = {
+	start = 1186
+
+	date = 850.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_dam_mocbarja
+	}
+	
+	on_built = {
+	}
+	
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			local_friendly_movement_speed = -0.2
+			local_hostile_movement_speed = -0.2
+			supply_limit_modifier = -0.3
+			province_trade_power_value = -10
+			local_defensiveness = -0.10
+		}
+
+		area_modifier = {
+			local_production_efficiency = -0.25
+			local_monthly_devastation = 0.1
+		}
+
+		country_modifiers = {
+			yearly_authority = -1
+			legitimacy = -0.5
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 12
+		}
+
+		cost_to_upgrade = {
+			factor = 150
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 5
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.05
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.01
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 10
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.1
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.025
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 15
+			local_defensiveness = 0.15
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.2
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.05
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+		}
+	}
+}
+
+ynnic_dam_bosancovac = {
+	start = 1165
+
+	date = 948.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_dam_bosancovac
+	}
+	
+	on_built = {
+	}
+	
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			local_friendly_movement_speed = -0.2
+			local_hostile_movement_speed = -0.2
+			supply_limit_modifier = -0.3
+			province_trade_power_value = -10
+			local_defensiveness = -0.10
+		}
+
+		area_modifier = {
+			local_production_efficiency = -0.25
+			local_monthly_devastation = 0.1
+		}
+
+		country_modifiers = {
+			yearly_authority = -1
+			legitimacy = -0.5
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 12
+		}
+
+		cost_to_upgrade = {
+			factor = 150
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 5
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.05
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.01
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 10
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.1
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.025
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 15
+			local_defensiveness = 0.15
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.2
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.05
+		}
+
+		on_upgraded = {
+				add_authority = 10
+		}
+	}
+}
+
+ynnic_dam_vels_bacar = {
+	start = 1138
+
+	date = 572.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_dam_vels_bacar
+	}
+	
+	on_built = {
+	}
+	
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			local_friendly_movement_speed = -0.2
+			local_hostile_movement_speed = -0.2
+			supply_limit_modifier = -0.3
+			province_trade_power_value = -10
+			local_defensiveness = -0.10
+		}
+
+		area_modifier = {
+			local_production_efficiency = -0.25
+			local_monthly_devastation = 0.1
+		}
+
+		country_modifiers = {
+			yearly_authority = -1
+			legitimacy = -0.5
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 12
+		}
+
+		cost_to_upgrade = {
+			factor = 150
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 5
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.05
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.01
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 10
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.1
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.025
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 15
+			local_defensiveness = 0.15
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.2
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.05
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+		}
+	}
+}
+
+ynnic_dam_adbrabohvi = {
+	start = 1133
+
+	date = 357.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_dam_adbrabohvi
+	}	#what to do when it's built
+	
+	on_built = {
+	}
+	
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+			local_friendly_movement_speed = -0.2
+			local_hostile_movement_speed = -0.2
+			supply_limit_modifier = -0.3
+			province_trade_power_value = -10
+			local_defensiveness = -0.10
+		}
+
+		area_modifier = {
+			local_production_efficiency = -0.25
+			local_monthly_devastation = 0.1
+		}
+
+		country_modifiers = {
+			yearly_authority = -1
+			legitimacy = -0.5
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 12
+		}
+
+		cost_to_upgrade = {
+			factor = 150
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 5
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.05
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.01
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 10
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.1
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.025
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 15
+			local_defensiveness = 0.15
+		}
+
+		area_modifier = {
+			local_production_efficiency = 0.2
+		}
+
+		country_modifiers = {
+			global_trade_goods_size_modifier = 0.05
+		}
+
+		on_upgraded = {
+			owner = {
+				add_authority = 10
+			}
+		}
+	}
+}
+
+ynnic_teal_keep = {
+	start = 1139
+
+	date = 900.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_teal_keep
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.05
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			reduced_liberty_desire = 5
+		}
+		
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.1
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			reduced_liberty_desire = 10
+			advisor_pool = 1
+		}
+
+		on_upgraded = {
+			owner = {
+				add_estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 10
+				}
+			}
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_defensiveness = 0.2
+		}
+
+		area_modifier = {
+			
+		}
+
+		country_modifiers = {
+			reduced_liberty_desire = 15
+			advisor_pool = 2
+			advisor_cost = -0.1
+		}
+
+		on_upgraded = {
+			owner = {
+				add_estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 10
+				}
+			}
+		}
+	}
+}
+
+ynnic_tranvit_hippodrome = {
+	start = 1171
+
+	date = 650.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_tranvit_hippodrome
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			local_unrest = -3
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			cavalry_power = 0.05
+			cav_to_inf_ratio = 0.1
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			local_unrest = -4
+		}
+
+		area_modifier = {
+			local_tax_modifier = 0.05
+		}
+
+		country_modifiers = {
+			cavalry_power = 0.1
+			cav_to_inf_ratio = 0.15
+		}
+
+		on_upgraded = {
+			owner = {
+				add_prestige = 25
+			}
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_unrest = -5
+		}
+
+		area_modifier = {
+			local_tax_modifier = 0.1
+		}
+
+		country_modifiers = {
+			cavalry_power = 0.15
+			cav_to_inf_ratio = 0.25
+		}
+
+		on_upgraded = {
+			owner = {
+				add_country_modifier = {
+					name = Ynn_finished_hippodrome
+					duration = -1 #20 Years
+				}
+			}
+		}
+	}
+}
+
+ynnic_grand_temple_svemel = {
+	start = 1191
+
+	date = 1154.1.1	#May have existed beforehand
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_grand_temple_svemel
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		area_modifier = {
+			local_unrest = -1
+		}
+
+		country_modifiers = {
+			tolerance_own = 1
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		area_modifier = {
+			local_unrest = -2
+		}
+
+		country_modifiers = {
+			tolerance_own = 1.5
+			church_loyalty_modifier = 0.1
+		}
+
+		on_upgraded = {
+			1191 = {
+				add_base_tax = 1
+				add_base_production = 1
+				add_base_manpower = 1
+			}
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_tax_modifier = 0.2
+		}
+
+		area_modifier = {
+			local_unrest = -3
+		}
+
+		country_modifiers = {
+			tolerance_own = 2
+			church_loyalty_modifier = 0.1
+			missionaries = 1
+		}
+
+		on_upgraded = {
+			1191 = {
+				add_base_tax = 2
+				add_base_production = 2
+				add_base_manpower = 2
+			}
+		}
+	}
+}
+
+ynnic_precursor_dome_stanyrhrada = {
+	start = 1142
+
+	date = 390.1.1	#Brought to Stanyrhrada on that date
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ynnic_precursor_dome_stanyrhrada
+	}
+	
+	on_built = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_monthly_devastation = -0.075
+		}
+
+		country_modifiers = {
+			prestige = 0.5
+		}
+
+		on_upgraded = {
+		
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_monthly_devastation = -0.125
+		}
+
+		country_modifiers = {
+			prestige = 0.5
+			monarch_lifespan = 0.1
+			manpower_recovery_speed = 0.05
+		}
+
+		on_upgraded = {
+		
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_monthly_devastation = -0.25
+		}
+
+		country_modifiers = {
+			prestige = 1
+			monarch_lifespan = 0.25
+			manpower_recovery_speed = 0.1
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+}
+
+deathsand_lab = {
+	start = 2786
+	
+	date = 1444.1.1
+	
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-deathsand_lab
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {	
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			technology_cost = -0.025
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+
+		country_modifiers = {
+			fire_damage = 0.05
+			technology_cost = -0.025
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			fire_damage = 0.05
+			fire_damage_received = -0.05
+			technology_cost = -0.05
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+city_that_never_sleeps = {
+	start = 1036	#Isobel Island
+	
+	date = 1444.01.11
+	
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-city_that_never_sleeps
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 240 #2x standard
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {	
+			local_development_cost = -0.1
+			province_trade_power_modifier = 0.5
+			trade_goods_size_modifier = 0.1
+		}
+
+		area_modifier = {
+			allowed_num_of_manufactories = 1
+			local_production_efficiency = 0.1
+			local_manpower_modifier = 0.1
+
+			local_governing_cost = 0.25
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 480 #2x standard
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.2
+			province_trade_power_modifier = 0.75
+			trade_goods_size_modifier = 0.25
+		}
+
+		area_modifier = {
+			allowed_num_of_manufactories = 1
+			local_production_efficiency = 0.3
+			local_manpower_modifier = 0.3
+			local_development_cost = -0.05
+
+			local_governing_cost = 0.5
+		}
+
+		country_modifiers = {
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 960 #2x standard
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.3
+			province_trade_power_modifier = 1
+			trade_goods_size_modifier = 0.5
+		}
+
+		area_modifier = {
+			allowed_num_of_manufactories = 2
+			local_production_efficiency = 0.5
+			local_manpower_modifier = 0.5
+			local_development_cost = -0.1
+
+			local_governing_cost = 1
+		}
+
+		country_modifiers = {
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+# Effelai Monuments
+
+heart_of_the_effelai = {
+	start = 2378
+
+	date = 25.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-heart_of_the_effelai
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			local_monthly_devastation = -0.1
+			local_prosperity_growth = 0.25
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			tolerance_own = 1
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		
+		province_modifiers = {
+		}
+
+		
+		area_modifier = {
+			local_monthly_devastation = -0.1
+			local_prosperity_growth = 0.25
+		}
+
+
+		country_modifiers = {
+			tolerance_own = 1
+		}
+
+		
+		on_upgraded = {
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2000
+		}
+
+		
+		province_modifiers = {
+		}
+
+		
+		area_modifier = {
+		}
+
+		region_modifier = {
+			local_monthly_devastation = -0.1
+			local_prosperity_growth = 0.25
+		}
+
+		
+		country_modifiers = {
+			tolerance_own = 2
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+#Eordand monuments
+
+gathgob_lighthouse = {
+	start = 2019
+
+	date = 26.7.3
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-gathgob_lighthouse }
+
+	on_built = { }
+
+	on_destroyed = { }
+
+	keep_trigger = { }
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = { months = 0 }
+		cost_to_upgrade = { factor = 0 }
+		province_modifiers = { }
+	}
+
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 500 }
+		province_modifiers = { 
+			province_trade_power_value = 5
+			local_own_coast_naval_combat_bonus = 1
+		 }
+		area_modifier = { }
+		country_modifiers = {
+			naval_forcelimit_modifier = 0.1
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 1250 }
+		province_modifiers = { local_own_coast_naval_combat_bonus = 1 }
+		area_modifier = { }
+		region_modifier = { }
+		country_modifiers = {
+			naval_forcelimit_modifier = 0.15
+			may_explore = yes
+		}
+		on_upgraded = {
+			center_of_trade = 1
+		}
+	}
+
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = { local_own_coast_naval_combat_bonus = 1 }
+		area_modifier = { }
+		country_modifiers = {
+			naval_forcelimit_modifier = 0.2
+			may_explore = yes
+		}
+		on_upgraded = {
+			add_center_of_trade_level = 1
+			add_building = stock_exchange
+		}
+	}
+}
+
+
+
+
+#SOUTH AELANTIR
+
+gleaming_tower = {
+	start = 2201	#Dusinkamus
+
+	date = 1.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-gleaming_tower
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.15
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		
+		province_modifiers = {
+			local_development_cost = -0.3
+			local_defensiveness = 0.1
+		}
+
+		
+		area_modifier = {
+		}
+
+		
+		country_modifiers = {
+			technology_cost = -0.025
+		}
+
+		
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		
+		province_modifiers = {
+			local_development_cost = -0.5
+			local_defensiveness = 0.25
+		}
+
+		
+		area_modifier = {
+		}
+
+		
+		country_modifiers = {
+			technology_cost = -0.05
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+gathyanavaida = {
+	start = 559	#Kottar Orenkoraim
+
+	date = 1.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-gathyanavaida
+		
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			province_trade_power_value = 10
+		}
+
+		area_modifier = {
+			province_trade_power_modifier = 0.1
+		}
+
+		country_modifiers = {
+			
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		
+		province_modifiers = {
+			province_trade_power_value = 20
+		}
+
+		
+		area_modifier = {
+			province_trade_power_modifier = 0.25
+		}
+
+		
+		country_modifiers = {
+			placed_merchant_power = 7.5
+		}
+
+		
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		
+		province_modifiers = {
+			province_trade_power_value = 30
+		}
+
+		
+		area_modifier = {
+			province_trade_power_modifier = 0.5
+		}
+
+		
+		country_modifiers = {
+			placed_merchant_power = 15
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+conclavedawn = {
+	start = 2302	#Uumunkes
+
+	date = 1443.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-conclavedawn
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			establish_order_cost = -0.15
+			church_power_modifier = 0.15
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+		}
+		
+		region_modifier = {
+			local_autonomy = -0.05
+		}
+		
+		country_modifiers = {
+			establish_order_cost = -0.2
+			church_power_modifier = 0.2
+			church_loyalty_modifier = 0.05
+		}
+
+		
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+		}
+		
+		region_modifier = {
+			local_autonomy = -0.1
+		}
+		
+		country_modifiers = {
+			establish_order_cost = -0.25
+			church_power_modifier = 0.25
+			church_loyalty_modifier = 0.1
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+ouraskheion = {
+	start = 2620	#Ameion
+
+	date = 960.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-ouraskheion
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_defensiveness = 0.1
+		}
+		
+		region_modifier = {
+			local_governing_cost = -0.1
+		}
+
+		country_modifiers = {
+			
+		}
+
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+			local_defensiveness = 0.2
+		}
+		
+		region_modifier = {
+			local_governing_cost = -0.1
+		}
+		
+		country_modifiers = {
+			all_estate_loyalty_equilibrium = 0.05
+		}
+
+		
+		on_upgraded = {
+			
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+			local_defensiveness = 0.3
+		}
+
+		region_modifier = {
+			local_governing_cost = -0.25
+			allowed_num_of_manufactories = 1
+		}
+		
+		country_modifiers = {
+			all_estate_loyalty_equilibrium = 0.05
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+tunnels_of_renewal = {
+	start = 2112	#Nani Kinn
+
+	date = 1.1.1
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-tunnels_of_renewal
+	}
+
+	on_built = {
+	}
+
+	on_destroyed = {
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			
+		}
+
+		area_modifier = {
+			local_development_cost = -0.1
+    		local_production_efficiency = 0.1
+    		supply_limit_modifier = 0.25
+		}
+
+		country_modifiers = {
+			technology_cost = -0.025
+			build_time = -0.15
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+			local_development_cost = -0.1
+    		local_production_efficiency = 0.1
+    		supply_limit_modifier = 0.25
+		}
+
+
+		country_modifiers = {
+			technology_cost = -0.05
+			build_time = -0.2
+		}
+
+		
+		on_upgraded = {
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 480
+		}
+
+		
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		
+		province_modifiers = {
+			
+		}
+
+		
+		area_modifier = {
+		}
+
+		region_modifier = {
+			local_development_cost = -0.1
+    		local_production_efficiency = 0.1
+    		supply_limit_modifier = 0.25
+		}
+		
+		country_modifiers = {
+			technology_cost = -0.075
+			build_time = -0.3
+			build_cost = -0.1
+		}
+		
+		on_upgraded = {
+		}
+	}
+}
+
+mteibhar_monastery_tsharab = {
+	start = 2627
+
+	date = 10.1.1	#around DOAS
+
+	time = {
+		months = 0
+	}
+
+	build_cost = 0
+
+	can_be_moved = yes
+
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	build_trigger = { has_province_flag = can_build-mteibhar_monastery_tsharab
+	}
+
+	can_use_modifiers_trigger = {
+	}
+
+	can_upgrade_trigger = {
+	}
+
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		province_modifiers = {
+
+		}
+
+		area_modifier = {
+
+		}
+
+		country_modifiers = {
+
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 500
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.2
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			monarch_lifespan = 0.1
+		}
+
+		on_upgraded = {
+		}
+	}
+
+	tier_2 = {
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 1250
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.3
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			monarch_lifespan = 0.2
+		}
+
+		on_upgraded = {
+			owner = {
+				add_church_power = 200
+			}
+		}
+	}
+
+	tier_3 = {
+		
+		upgrade_time = {
+			months = 120
+		}
+
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		province_modifiers = {
+			local_development_cost = -0.5
+		}
+
+		area_modifier = {
+		}
+
+		country_modifiers = {
+			monarch_lifespan = 0.2
+			free_policy = 1
+		}
+
+		on_upgraded = {
+		}
+	}
+}

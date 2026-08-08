@@ -1,0 +1,421 @@
+spriteTypes = {
+	spriteType = {
+        name = "GFX_great_project_pf_dom_tower_of_utrecht"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_pf_dom_tower_of_utrecht.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_maruniskola_academy"
+        texturefile = "gfx//interface//great_projects//post_finem//maruniskola_academy.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_uppsala_temple"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_uppsala_temple.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_seat_of_the_archon"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_seat_of_the_archon.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_minos_dungeons"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_minos_dungeons.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_lingonian_military_academy"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_lingonian_military_academy.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_grand_temple_to_tanit"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_grand_temple_to_tanit.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_temple_of_barcino"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_temple_of_barcino.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_aqueducts_of_gadir"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_aqueducts_of_gadir.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_tolida_iron_mines"
+        texturefile = "gfx//interface//great_projects//post_finem//tolida_iron_mines.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_althing_general_assembly"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_althing_general_assembly.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_stone_of_destiny"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_stone_of_destiny.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_tengri_outpost"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_tengri_outpost.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_hall_of_pantheons"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_hall_of_pantheons.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_nile_dams"
+        texturefile = "gfx//interface//great_projects//post_finem//nile_dams.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_svetovids_temple"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_svetovids_temple.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_huszcz_castle"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_huszcz_castle.dds"
+    }
+
+    spriteType = {
+		name = "GFX_great_project_uppsala_temple"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_uppsala_temple.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_seat_of_the_archon"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_seat_of_the_archon.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_minos_dungeons"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_minos_dungeons.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_lingonian_war_camp"
+		texturefile = "gfx//interface//great_projects//post_finem//lingonian_camp.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_grand_temple_to_tanit"
+		texturefile = "gfx//interface//great_projects//post_finem//temple_to_tanit.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_hall_of_pantheons"
+		texturefile = "gfx//interface//great_projects//post_finem//hall_of_pantheons.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_temple_of_barcino"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_temple_of_barcino.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_aqueducts_of_gadir"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_aqueducts_of_gadir.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_the_looms_of_tol_tzaphon"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_the_looms_of_tol_tzaphon.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_temple_of_nicomedia"
+		texturefile = "gfx//interface//great_projects//post_finem//temple_of_nicomedia.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_great_cothon"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_great_cothon.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_althing_general_assembly"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_althing_general_assembly.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_lia_fail"
+		texturefile = "gfx//interface//great_projects//post_finem//lia_fail.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_tengri_outpost"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_tengri_outpost.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_cadarnle_coel"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_cadarnle_coel.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_hanging_gardens_of_babylon"
+		texturefile = "gfx//interface//great_projects//post_finem//hanging_gardens.dds"
+	}
+	spriteType = {
+        name = "GFX_great_project_ar_egypt_library"	
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_ar_egypt_library.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_ar_egypt_great_lighthouse"	
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_ar_egypt_great_lighthouse.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_ar_egypt_cairomarket"	
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_ar_egypt_cairomarket.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_ar_egypt_hangingCHurch"	
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_ar_egypt_hangingCHurch.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_ar_egypt_valleyofkings"	
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_ar_egypt_valleyofkings.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_ar_egypt_derelmedina"	
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_ar_egypt_derelmedina.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_ar_egypt_pharhaoscanal"	
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_ar_egypt_pharhaoscanal.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_pf_irminsul"	
+        texturefile = "gfx//interface//great_projects//post_finem//irminsul.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_svetovids_temple"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_svetovids_temple.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_danavirki"	
+        texturefile = "gfx//interface//great_projects//post_finem//danavirki.dds"
+    }
+	spriteType = {
+		name = "GFX_great_project_pf_dom_tower_of_utrecht"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_pf_dom_tower_of_utrecht.dds"
+	  }
+	spriteType = {
+		name = "GFX_great_project_lauenburg_castle"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_lauenburg_castle.dds"
+	}
+	  spriteType = {
+        name = "GFX_great_project_huszcz_castle"
+        texturefile = "gfx//interface//great_projects//post_finem//great_project_huszcz_castle.dds"
+    }
+	spriteType = {
+        name = "GFX_great_project_volynian_grand_temple"
+        texturefile = "gfx//interface//great_projects//post_finem//volynian_grand_temple.dds"
+    }
+	 spriteType = {
+		name = "GFX_great_project_giant_tower_german"
+		texturefile = "gfx//interface//great_projects//post_finem//giant_tower_german.dds"
+	  }
+	 spriteType = {
+		name = "GFX_great_project_felsaltar"
+		texturefile = "gfx//interface//great_projects//post_finem//felsaltar.dds"
+	  }
+	 spriteType = {
+		name = "GFX_great_project_erz_glass_market"
+		texturefile = "gfx//interface//great_projects//post_finem//erz_glass_market.dds"
+	  }
+	 spriteType = {
+		name = "GFX_great_project_dnv_big_stables"
+		texturefile = "gfx//interface//great_projects//post_finem//dnv_big_stables.dds"
+	  }
+	spriteType = {
+		name = "GFX_great_project_lauenburg_castle"
+		texturefile = "gfx//interface//great_projects//post_finem//great_project_lauenburg_castle.dds"
+	}	
+	spriteType = {
+		name = "GFX_great_project_grand_agew_dam"
+		texturefile = "gfx//interface//great_projects//post_finem//nile_dams.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_grand_dongola_dam"
+		texturefile = "gfx//interface//great_projects//post_finem//nile_dams.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_grand_abydos_dam"
+		texturefile = "gfx//interface//great_projects//post_finem//nile_dams.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_kharj_stables"
+		texturefile = "gfx//interface//great_projects//post_finem//kharj_stables.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_markets_of_abu_dhabi"
+		texturefile = "gfx//interface//great_projects//post_finem//markets_of_abu_dhabi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_jewish_third_temple"
+		texturefile = "gfx//interface//great_projects//post_finem//jewish_third_temple.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_viipuri_fortress"
+		texturefile = "gfx//interface//great_projects//post_finem//viipuri_fortress.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_ukko_rock"
+		texturefile = "gfx//interface//great_projects//post_finem//ukko_rock.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_dnv_der_hund_palace"
+		texturefile = "gfx//interface//great_projects//post_finem//dnv_der_hund_palace.dds"
+	}
+    
+    spriteType = {
+		name = "GFX_great_project_adamon_mines"
+		texturefile = "gfx//interface//great_projects//post_finem//adamon_mines.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_gates_of_gadir"
+		texturefile = "gfx//interface//great_projects//post_finem//gates_of_gadir.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_city_of_spices"
+		texturefile = "gfx//interface//great_projects//post_finem//city_of_spices.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_temple_of_the_tooth"
+		texturefile = "gfx//interface//great_projects//post_finem//temple_of_the_tooth.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_golconda_diamond_markets"
+		texturefile = "gfx//interface//great_projects//post_finem//golconda_diamond_markets.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_the_crown_port"
+		texturefile = "gfx//interface//great_projects//post_finem//the_crown_port.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_synedrion_hall"
+		texturefile = "gfx//interface//great_projects//post_finem//synedrion_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_aedes_iovis"
+		texturefile = "gfx//interface//great_projects//post_finem//aedes_iovis.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_masjid_altaiz"
+		texturefile = "gfx//interface//great_projects//post_finem//masjid_altaiz.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_pf_stonehenge"
+		texturefile = "gfx//interface//great_projects//great_project_stone_henge.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_pf_pyramid_of_cheops"
+		texturefile = "gfx//interface//great_projects//post_finem//pyramid_of_cheops.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_adana_citadel"
+		texturefile = "gfx//interface//great_projects//post_finem//adana_citadel.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_circus_maximus"
+		texturefile = "gfx//interface//great_projects//post_finem//circus_maximus.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_aricia_castle"
+		texturefile = "gfx//interface//great_projects//post_finem//aricia_castle.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_tyrae_city_center"
+		texturefile = "gfx//interface//great_projects//post_finem//tyrae_city_center.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_naoned_harbors"
+		texturefile = "gfx//interface//great_projects//post_finem//naoned_harbors.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_dausos_tree_surrogate"
+		texturefile = "gfx//interface//great_projects//post_finem//dausos_tree_surrogate.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_perkuno_stulpas"
+		texturefile = "gfx//interface//great_projects//post_finem//perkuno_stulpas.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_volga_confluence"
+		texturefile = "gfx//interface//great_projects//post_finem//volga_confluence.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_paradise_gardens_of_khujand"
+		texturefile = "gfx//interface//great_projects//post_finem//paradise_gardens_of_khujand.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_kish_observatory"
+		texturefile = "gfx//interface//great_projects//post_finem//kish_observatory.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_tomb_of_cyrus"
+		texturefile = "gfx//interface//great_projects//post_finem//tomb_of_cyrus.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_sarai_markets"
+		texturefile = "gfx//interface//great_projects//post_finem//sarai_markets.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_vinland_memorial"
+		texturefile = "gfx//interface//great_projects//post_finem//vinland_memorial.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_peras_acropolis"
+		texturefile = "gfx//interface//great_projects//post_finem//peras_acropolis.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_tanit_statue"
+		texturefile = "gfx//interface//great_projects//post_finem//tanit_statue.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_tarpanet_castle"
+		texturefile = "gfx//interface//great_projects//post_finem//tarpanet_castle.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_altan_ordon"
+		texturefile = "gfx//interface//great_projects//post_finem//altan_ordon.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_temple_of_apollo_in_delphi"
+		texturefile = "gfx//interface//great_projects//post_finem//temple_of_apollo_in_delphi.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_hieron_orpheion"
+		texturefile = "gfx//interface//great_projects//post_finem//altan_ordon.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_tomb_of_alexander"
+		texturefile = "gfx//interface//great_projects//post_finem//tomb_of_alexander.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_menelaion"
+		texturefile = "gfx//interface//great_projects//post_finem//menelaion.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_velhorod"
+		texturefile = "gfx//interface//great_projects//post_finem//velhorod.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_wieltron"
+		texturefile = "gfx//interface//great_projects//post_finem//wieltron.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_pf_giants_causeway"
+		texturefile = "gfx//interface//great_projects//post_finem//giants_causeway.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_tigennavalos"
+		texturefile = "gfx//interface//great_projects//post_finem//tigennavalos.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_new_dublin_dockyard"
+		texturefile = "gfx//interface//great_projects//post_finem//new_dublin_dockyard.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_joara_salt_mines"
+		texturefile = "gfx//interface//great_projects//post_finem//salt_mines.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_pf_petra"
+		texturefile = "gfx//interface//great_projects//post_finem//petra.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_royal_library_of_nineveh"
+		texturefile = "gfx//interface//great_projects//post_finem//royal_library_of_nineveh.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_the_serene_city"
+		texturefile = "gfx//interface//great_projects//post_finem//the_serene_city.dds"
+	}
+}

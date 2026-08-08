@@ -1,0 +1,491 @@
+spriteTypes = {
+	spriteType = {
+        name = "GFX_great_project_christ_church"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_christ_church.dds"
+	}
+	spriteType = {
+			name = "GFX_great_project_hill_tara"
+			texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hill_tara.dds"
+	}
+	spriteType = {
+			name = "GFX_great_project_iron_ring"
+			texturefile = "gfx//interface//great_projects//ante_bellum//great_project_iron_ring.dds"
+	}
+
+	spriteType = {
+        name = "GFX_great_project_temple_of_arkona"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_temple_of_arkona.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_fortress_veligrad"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_fortress_veligrad.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_szeged"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_szeged.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_lighthouse_alexandria"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_lighthouse_alexandria.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_ottoman_market"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_ottoman_market.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hohenstaufen_palace"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hohenstaufen_palace.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_sich"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_sich.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hradcany"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hradcany.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_marienburg"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_marienburg.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_shrine_ukko"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_shrine_ukko.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_cursed"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_cursed.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_aachen"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_aachen.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_walls_ston"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_walls_ston.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_nicene_academy"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_nicene_academy.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_preslav_literary_school"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_preslav_literary_school.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_new_world_port"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_new_world_port.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_pirate_haven_medina"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_pirate_haven_medina.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_arsenal"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_arsenal.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hofburg"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hofburg.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_tsarevets"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_tsarevets.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_saladin"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_saladin.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_apollo"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_apollo.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_alp_arslan"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_alp_arslan.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_theodosian"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_theodosian.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_barlin"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_barlin.dds"
+    }
+
+	spriteType = {
+        name = "GFX_great_project_baghdad"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_baghdad.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_gurgan"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_gurgan.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_maragheh"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_maragheh.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_merv"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_merv.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_persepolis"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_persepolis.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_oblivion"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_oblivion.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_nahrawan"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_nahrawan.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_shapurshahr"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_shapurshahr.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_tomb_timur"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_tomb_timur.dds"
+    }
+
+	spriteType = {
+        name = "GFX_great_project_paradise_gardens"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_paradise_gardens.dds"
+    }
+
+	spriteType = {
+        name = "GFX_great_project_temple_of_arkona"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_temple_of_arkona.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_fortress_veligrad"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_fortress_veligrad.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_szeged"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_szeged.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_lighthouse_alexandria"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_lighthouse_alexandria.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_ottoman_market"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_ottoman_market.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hohenstaufen_palace"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hohenstaufen_palace.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_sich"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_sich.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hradcany"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hradcany.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_marienburg"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_marienburg.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_shrine_ukko"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_shrine_ukko.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_cursed"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_cursed.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_aachen"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_aachen.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_walls_ston"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_walls_ston.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_nicene_academy"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_nicene_academy.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_preslav_literary_school"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_preslav_literary_school.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_new_world_port"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_new_world_port.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_pirate_haven_medina"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_pirate_haven_medina.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_arsenal"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_arsenal.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hofburg"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hofburg.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_tsarevets"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_tsarevets.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_saladin"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_saladin.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_apollo"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_apollo.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_alp_arslan"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_alp_arslan.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_theodosian"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_theodosian.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_barlin"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_barlin.dds"
+    }
+
+	spriteType = {
+        name = "GFX_great_project_porcelain_tower"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_porcelain_tower.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_ch_irrigation"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_ch_irrigation.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_gyeongbokgung"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_gyeongbokgung.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_northern_canal"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_northern_canal.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_southern_canal"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_southern_canal.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_yuelu_academy"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_yuelu_academy.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_xian_wall"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_xian_wall.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_mukden"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_mukden.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_koreana"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_koreana.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_nidaros"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_nidaros.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_bergen"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_bergen.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_tsarevets"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_tsarevets.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_saladin"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_saladin.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_gelati"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_gelati.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_rhodes"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_rhodes.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_sivas"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_sivas.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hadrian"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hadrian.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_portesmutha"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_portesmutha.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_sound_toll"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_sound_toll.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_mead"    
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_mead.dds"
+    }
+
+	spriteType = {
+        name = "GFX_great_project_wolga_canal"
+        texturefile = "gfx//interface//great_projects//great_project_suez_canal.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_luitpolds_wall"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_luitpolds_wall.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_leaning_tower_of_pisa"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_leaning_tower_of_pisa.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_hamburg"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_hamburg.dds"
+    }
+    
+    spriteType = {
+        name = "GFX_great_project_krak"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_krak.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_the_colloseum"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_the_colloseum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_royal_palace_of_arles"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_royal_palace_of_arles.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_piast_throne_hall"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_piast_throne_hall.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_markets_of_lublin"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_markets_of_lublin.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_wieliczka_salt_mine"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_wieliczka_salt_mine.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_nurnberg"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_nurnberg.dds"
+    }
+
+    spriteType = {
+        name = "GFX_great_project_palermo"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_palermo.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_kriwe"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_kriwe.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_thunderer"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_thunderer.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_amber_coast"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_amber_coast.dds"
+    }
+    spriteType = {
+        name = "GFX_great_project_frankfurtgp"
+        texturefile = "gfx//interface//great_projects//ante_bellum//great_project_frankfurtgp.dds"
+    }
+    
+}

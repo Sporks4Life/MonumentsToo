@@ -1,0 +1,8154 @@
+country_decisions = {
+
+	randomize_projects_decision = {
+		major = yes
+		potential = {
+			ai = no
+			NOT = {
+				has_global_flag = projects_randomized
+			}
+		}
+		allow = {
+			ai = no
+			NOT = {
+				has_global_flag = projects_randomized
+			}
+		}
+		effect = {
+			country_event = { 
+    			id = randomize_projects.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	spawn_projects_decision = {
+		major = yes
+		potential = {
+		}
+		allow = {
+            NOT = {
+                AND = {
+                    ai = yes
+                    has_country_flag = spawned_great_projects
+                }
+            }
+		}
+    effect = {
+        set_country_flag = spawned_great_projects
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hagia_sophia
+
+            }
+            add_great_project = {
+                type = hagia_sophia
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-stonehenge
+
+            }
+            add_great_project = {
+                type = stonehenge
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tower_of_london
+
+            }
+            add_great_project = {
+                type = tower_of_london
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-buddha_statues
+
+            }
+            add_great_project = {
+                type = buddha_statues
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-parthenon
+
+            }
+            add_great_project = {
+                type = parthenon
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-forbidden_city
+
+            }
+            add_great_project = {
+                type = forbidden_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-angkor_wat
+
+            }
+            add_great_project = {
+                type = angkor_wat
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-petra
+
+            }
+            add_great_project = {
+                type = petra
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-cologne_cathedral
+
+            }
+            add_great_project = {
+                type = cologne_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kremlin
+
+            }
+            add_great_project = {
+                type = kremlin
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-machu_picchu
+
+            }
+            add_great_project = {
+                type = machu_picchu
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-chichen_itza
+
+            }
+            add_great_project = {
+                type = chichen_itza
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-himeji_castle
+
+            }
+            add_great_project = {
+                type = himeji_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-moai
+
+            }
+            add_great_project = {
+                type = moai
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-stpeters_cathedral
+
+            }
+            add_great_project = {
+                type = stpeters_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mount_fuji
+
+            }
+            add_great_project = {
+                type = mount_fuji
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tenochtitlan
+
+            }
+            add_great_project = {
+                type = tenochtitlan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-notre_dame_cathedral
+
+            }
+            add_great_project = {
+                type = notre_dame_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-shwedagon_pagoda
+
+            }
+            add_great_project = {
+                type = shwedagon_pagoda
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_great_wall_of_china
+
+            }
+            add_great_project = {
+                type = the_great_wall_of_china
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ambras_castle
+
+            }
+            add_great_project = {
+                type = ambras_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mesa_verde
+
+            }
+            add_great_project = {
+                type = mesa_verde
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-taj_mahal
+
+            }
+            add_great_project = {
+                type = taj_mahal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-alhambra
+
+            }
+            add_great_project = {
+                type = alhambra
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_grand_palace
+
+            }
+            add_great_project = {
+                type = the_grand_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bagan_temples
+
+            }
+            add_great_project = {
+                type = bagan_temples
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ait_benhaddou
+
+            }
+            add_great_project = {
+                type = ait_benhaddou
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-registan_square
+
+            }
+            add_great_project = {
+                type = registan_square
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-golden_temple
+
+            }
+            add_great_project = {
+                type = golden_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-jokhang_temple
+
+            }
+            add_great_project = {
+                type = jokhang_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-borobudur_temple
+
+            }
+            add_great_project = {
+                type = borobudur_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_confucius
+
+            }
+            add_great_project = {
+                type = temple_of_confucius
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-murud_janjira
+
+            }
+            add_great_project = {
+                type = murud_janjira
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pura_besakih
+
+            }
+            add_great_project = {
+                type = pura_besakih
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kanbawzathadi_palace
+
+            }
+            add_great_project = {
+                type = kanbawzathadi_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pyramid_of_cheops
+
+            }
+            add_great_project = {
+                type = pyramid_of_cheops
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-khami_ruins
+
+            }
+            add_great_project = {
+                type = khami_ruins
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-prambanan_temple
+
+            }
+            add_great_project = {
+                type = prambanan_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-inukshuk
+
+            }
+            add_great_project = {
+                type = inukshuk
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fire_temple_of_ateshgah
+
+            }
+            add_great_project = {
+                type = fire_temple_of_ateshgah
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kiev_pechersk_lavra
+
+            }
+            add_great_project = {
+                type = kiev_pechersk_lavra
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-belem_tower
+
+            }
+            add_great_project = {
+                type = belem_tower
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sankin_kotai_palaces
+
+            }
+            add_great_project = {
+                type = sankin_kotai_palaces
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mausoleum_at_halicarnassus
+
+            }
+            add_great_project = {
+                type = mausoleum_at_halicarnassus
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-heddal_stave_church
+
+            }
+            add_great_project = {
+                type = heddal_stave_church
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-versailles
+
+            }
+            add_great_project = {
+                type = versailles
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-el_escorial
+
+            }
+            add_great_project = {
+                type = el_escorial
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-potosi
+
+            }
+            add_great_project = {
+                type = potosi
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kaaba
+
+            }
+            add_great_project = {
+                type = kaaba
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-holy_city_jerusalem
+
+            }
+            add_great_project = {
+                type = holy_city_jerusalem
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-chan_chan_citadel
+
+            }
+            add_great_project = {
+                type = chan_chan_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-el_escorial
+
+            }
+            add_great_project = {
+                type = el_escorial
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-cartagena_de_indias
+
+            }
+            add_great_project = {
+                type = cartagena_de_indias
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-great_mosque_djenne
+
+            }
+            add_great_project = {
+                type = great_mosque_djenne
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-imperial_city_hue
+
+            }
+            add_great_project = {
+                type = imperial_city_hue
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-baiturrahman_grand_mosque
+
+            }
+            add_great_project = {
+                type = baiturrahman_grand_mosque
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bam_citadel
+
+            }
+            add_great_project = {
+                type = bam_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bara_katra
+
+            }
+            add_great_project = {
+                type = bara_katra
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bran_castle
+
+            }
+            add_great_project = {
+                type = bran_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-brandenburg_gate
+
+            }
+            add_great_project = {
+                type = brandenburg_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-buda_castle
+
+            }
+            add_great_project = {
+                type = buda_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-cahokia
+
+            }
+            add_great_project = {
+                type = cahokia
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-doges_palace
+
+            }
+            add_great_project = {
+                type = doges_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-duomo_milano
+
+            }
+            add_great_project = {
+                type = duomo_milano
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dutch_polders
+
+            }
+            add_great_project = {
+                type = dutch_polders
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ellora_caves
+
+            }
+            add_great_project = {
+                type = ellora_caves
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-erdene_zuu
+
+            }
+            add_great_project = {
+                type = erdene_zuu
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-etchimiadzin_cathedral
+
+            }
+            add_great_project = {
+                type = etchimiadzin_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fuerte_del_morro
+
+            }
+            add_great_project = {
+                type = fuerte_del_morro
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gomateshwara_statue
+
+            }
+            add_great_project = {
+                type = gomateshwara_statue
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-chola_temples
+
+            }
+            add_great_project = {
+                type = chola_temples
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gyeongbok_palace
+
+            }
+            add_great_project = {
+                type = gyeongbok_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hampi
+
+            }
+            add_great_project = {
+                type = hampi
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-prague
+
+            }
+            add_great_project = {
+                type = prague
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-holy_city_kairouan
+
+            }
+            add_great_project = {
+                type = holy_city_kairouan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-imam_hussein_al-abbas 
+
+            }
+            add_great_project = {
+                type = imam_hussein_al-abbas 
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kashi_vishwanath
+
+            }
+            add_great_project = {
+                type = kashi_vishwanath
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-khajuraho
+
+            }
+            add_great_project = {
+                type = khajuraho
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kilwa_city
+
+            }
+            add_great_project = {
+                type = kilwa_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-krakow_cloth_hall
+
+            }
+            add_great_project = {
+                type = krakow_cloth_hall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dujiangyan
+
+            }
+            add_great_project = {
+                type = dujiangyan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-harar_jugol
+
+            }
+            add_great_project = {
+                type = harar_jugol
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sultan_ahmed_mosque
+
+            }
+            add_great_project = {
+                type = sultan_ahmed_mosque
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-maidan-e_naqsh-e_jahan
+
+            }
+            add_great_project = {
+                type = maidan-e_naqsh-e_jahan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-malbork_castle
+
+            }
+            add_great_project = {
+                type = malbork_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-malta_forts
+
+            }
+            add_great_project = {
+                type = malta_forts
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mehrangarh_fort
+
+            }
+            add_great_project = {
+                type = mehrangarh_fort
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nan_madoll
+
+            }
+            add_great_project = {
+                type = nan_madoll
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-porcelain_tower_nanjing
+
+            }
+            add_great_project = {
+                type = porcelain_tower_nanjing
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-qhapaq_nam
+
+            }
+            add_great_project = {
+                type = qhapaq_nam
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-rila_monasteries
+
+            }
+            add_great_project = {
+                type = rila_monasteries
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sankore_madrasah
+
+            }
+            add_great_project = {
+                type = sankore_madrasah
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-churches_lalibela
+
+            }
+            add_great_project = {
+                type = churches_lalibela
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-royal_palace_caserta
+
+            }
+            add_great_project = {
+                type = royal_palace_caserta
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-san_antonio_missions
+
+            }
+            add_great_project = {
+                type = san_antonio_missions
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-santa_maria_del_fiore
+
+            }
+            add_great_project = {
+                type = santa_maria_del_fiore
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-spiral_minaret_samarra
+
+            }
+            add_great_project = {
+                type = spiral_minaret_samarra
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sun_temple_konarak
+
+            }
+            add_great_project = {
+                type = sun_temple_konarak
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-swayambhunath
+
+            }
+            add_great_project = {
+                type = swayambhunath
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-white_house
+
+            }
+            add_great_project = {
+                type = white_house
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tikal
+
+            }
+            add_great_project = {
+                type = tikal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tiwanaku
+
+            }
+            add_great_project = {
+                type = tiwanaku
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tortuga_island
+
+            }
+            add_great_project = {
+                type = tortuga_island
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ulm_minster_great_project
+
+            }
+            add_great_project = {
+                type = ulm_minster_great_project
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-walls_benin
+
+            }
+            add_great_project = {
+                type = walls_benin
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-winter_palace
+
+            }
+            add_great_project = {
+                type = winter_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-visby_city
+
+            }
+            add_great_project = {
+                type = visby_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-zacatecas_mine_city
+
+            }
+            add_great_project = {
+                type = zacatecas_mine_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-falun_copper_mine
+
+            }
+            add_great_project = {
+                type = falun_copper_mine
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kronborg
+
+            }
+            add_great_project = {
+                type = kronborg
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-trakai_castle
+
+            }
+            add_great_project = {
+                type = trakai_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-salvador_da_bahia
+
+            }
+            add_great_project = {
+                type = salvador_da_bahia
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mbanza_kongo
+
+            }
+            add_great_project = {
+                type = mbanza_kongo
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-palace_of_the_popes
+
+            }
+            add_great_project = {
+                type = palace_of_the_popes
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-edinburgh_castle
+
+            }
+            add_great_project = {
+                type = edinburgh_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aljaferia_palace
+
+            }
+            add_great_project = {
+                type = aljaferia_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-salvador_da_bahia
+
+            }
+            add_great_project = {
+                type = salvador_da_bahia
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-divrigi_hospital_mosque
+
+            }
+            add_great_project = {
+                type = divrigi_hospital_mosque
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-st_basil_cathedral
+
+            }
+            add_great_project = {
+                type = st_basil_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_canal_1
+
+            }
+            add_great_project = {
+                type = grand_canal_1
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_canal_2
+
+            }
+            add_great_project = {
+                type = grand_canal_2
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_canal_3
+
+            }
+            add_great_project = {
+                type = grand_canal_3
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_canal_4
+
+            }
+            add_great_project = {
+                type = grand_canal_4
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-imperial_city_kyoto
+
+            }
+            add_great_project = {
+                type = imperial_city_kyoto
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kazan_kremlin
+
+            }
+            add_great_project = {
+                type = kazan_kremlin
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-narikala_fortress
+
+            }
+            add_great_project = {
+                type = narikala_fortress
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-golestan_palace
+
+            }
+            add_great_project = {
+                type = golestan_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-itchan_kala
+
+            }
+            add_great_project = {
+                type = itchan_kala
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-shah_rukn_e_alam_tomb
+
+            }
+            add_great_project = {
+                type = shah_rukn_e_alam_tomb
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nizwa_fort
+
+            }
+            add_great_project = {
+                type = nizwa_fort
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-city_of_sanaa
+
+            }
+            add_great_project = {
+                type = city_of_sanaa
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-al_azhar_university
+
+            }
+            add_great_project = {
+                type = al_azhar_university
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-venetian_arsenal_gp
+
+            }
+            add_great_project = {
+                type = venetian_arsenal_gp
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-amsterdam_bourse
+
+            }
+            add_great_project = {
+                type = amsterdam_bourse
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-golden_kremnica
+
+            }
+            add_great_project = {
+                type = golden_kremnica
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-schonbrunn_palace
+
+            }
+            add_great_project = {
+                type = schonbrunn_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tzintzuntzan
+
+            }
+            add_great_project = {
+                type = tzintzuntzan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-venetian_arsenal_gp
+
+            }
+            add_great_project = {
+                type = venetian_arsenal_gp
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-city_of_sarai
+
+            }
+            add_great_project = {
+                type = city_of_sarai
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-afaq_khoja_mausoleum
+
+            }
+            add_great_project = {
+                type = afaq_khoja_mausoleum
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-citadel_of_aleppo		
+
+            }
+            add_great_project = {
+                type = citadel_of_aleppo		
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-alp_arslan
+
+            }
+            add_great_project = {
+                type = alp_arslan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-theodosian
+
+            }
+            add_great_project = {
+                type = theodosian
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-barlin
+
+            }
+            add_great_project = {
+                type = barlin
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mead
+
+            }
+            add_great_project = {
+                type = mead
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-wolga_canal
+
+            }
+            add_great_project = {
+                type = wolga_canal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_arkona
+
+            }
+            add_great_project = {
+                type = temple_of_arkona
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fortress_veligrad
+
+            }
+            add_great_project = {
+                type = fortress_veligrad
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-szeged
+
+            }
+            add_great_project = {
+                type = szeged
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lighthouse_alexandria
+
+            }
+            add_great_project = {
+                type = lighthouse_alexandria
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ottoman_market
+
+            }
+            add_great_project = {
+                type = ottoman_market
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hohenstaufen_palace
+
+            }
+            add_great_project = {
+                type = hohenstaufen_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-walls_ston
+
+            }
+            add_great_project = {
+                type = walls_ston
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-szeged
+
+            }
+            add_great_project = {
+                type = szeged
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nicene_academy
+
+            }
+            add_great_project = {
+                type = nicene_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-preslav_literary_school
+
+            }
+            add_great_project = {
+                type = preslav_literary_school
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-new_world_port
+
+            }
+            add_great_project = {
+                type = new_world_port
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pirate_haven_medina
+
+            }
+            add_great_project = {
+                type = pirate_haven_medina
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-shrine_ukko
+
+            }
+            add_great_project = {
+                type = shrine_ukko
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aachen
+
+            }
+            add_great_project = {
+                type = aachen
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sich
+
+            }
+            add_great_project = {
+                type = sich
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-yuelu_academy
+
+            }
+            add_great_project = {
+                type = yuelu_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-northern_canal
+
+            }
+            add_great_project = {
+                type = northern_canal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-xian_wall
+
+            }
+            add_great_project = {
+                type = xian_wall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mukden
+
+            }
+            add_great_project = {
+                type = mukden
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-koreana
+
+            }
+            add_great_project = {
+                type = koreana
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-southern_canal
+
+            }
+            add_great_project = {
+                type = southern_canal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bergen
+
+            }
+            add_great_project = {
+                type = bergen
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nidaros
+
+            }
+            add_great_project = {
+                type = nidaros
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-cursed
+
+            }
+            add_great_project = {
+                type = cursed
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tsarevets
+
+            }
+            add_great_project = {
+                type = tsarevets
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-saladin
+
+            }
+            add_great_project = {
+                type = saladin
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gelati
+
+            }
+            add_great_project = {
+                type = gelati
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-rhodes
+
+            }
+            add_great_project = {
+                type = rhodes
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-apollo
+
+            }
+            add_great_project = {
+                type = apollo
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hadrian
+
+            }
+            add_great_project = {
+                type = hadrian
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-portesmutha
+
+            }
+            add_great_project = {
+                type = portesmutha
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-iron_ring
+
+            }
+            add_great_project = {
+                type = iron_ring
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sound_toll
+
+            }
+            add_great_project = {
+                type = sound_toll
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-christ_church
+
+            }
+            add_great_project = {
+                type = christ_church
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hill_tara
+
+            }
+            add_great_project = {
+                type = hill_tara
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tomb_timur
+
+            }
+            add_great_project = {
+                type = tomb_timur
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-baghdad
+
+            }
+            add_great_project = {
+                type = baghdad
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nahrawan
+
+            }
+            add_great_project = {
+                type = nahrawan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-persepolis
+
+            }
+            add_great_project = {
+                type = persepolis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-maragheh
+
+            }
+            add_great_project = {
+                type = maragheh
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-shapurshahr
+
+            }
+            add_great_project = {
+                type = shapurshahr
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-merv
+
+            }
+            add_great_project = {
+                type = merv
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-oblivion
+
+            }
+            add_great_project = {
+                type = oblivion
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-paradise_gardens
+
+            }
+            add_great_project = {
+                type = paradise_gardens
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gurgan
+
+            }
+            add_great_project = {
+                type = gurgan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_colloseum
+
+            }
+            add_great_project = {
+                type = the_colloseum
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-leaning_tower_of_pisa
+
+            }
+            add_great_project = {
+                type = leaning_tower_of_pisa
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-palermo
+
+            }
+            add_great_project = {
+                type = palermo
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-royal_palace_of_arles
+
+            }
+            add_great_project = {
+                type = royal_palace_of_arles
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-luitpolds_wall
+
+            }
+            add_great_project = {
+                type = luitpolds_wall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nurnberg
+
+            }
+            add_great_project = {
+                type = nurnberg
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-frankfurtgp
+
+            }
+            add_great_project = {
+                type = frankfurtgp
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hamburg
+
+            }
+            add_great_project = {
+                type = hamburg
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-krak
+
+            }
+            add_great_project = {
+                type = krak
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-markets_of_lublin
+
+            }
+            add_great_project = {
+                type = markets_of_lublin
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-wieliczka_salt_mine
+
+            }
+            add_great_project = {
+                type = wieliczka_salt_mine
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-piast_throne_hall
+
+            }
+            add_great_project = {
+                type = piast_throne_hall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-royal_palace_of_arles
+
+            }
+            add_great_project = {
+                type = royal_palace_of_arles
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-thunderer
+
+            }
+            add_great_project = {
+                type = thunderer
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kriwe
+
+            }
+            add_great_project = {
+                type = kriwe
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-amber_coast
+
+            }
+            add_great_project = {
+                type = amber_coast
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-vels_bacar_scol_mecynn
+
+            }
+            add_great_project = {
+                type = vels_bacar_scol_mecynn
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-atlantis
+
+            }
+            add_great_project = {
+                type = atlantis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-malacnar_city_of_warriors
+
+            }
+            add_great_project = {
+                type = malacnar_city_of_warriors
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grebniesth_hedge_gardens
+
+            }
+            add_great_project = {
+                type = grebniesth_hedge_gardens
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-orenkoraim_nakar_koraim
+
+            }
+            add_great_project = {
+                type = orenkoraim_nakar_koraim
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gift_of_spring
+
+            }
+            add_great_project = {
+                type = gift_of_spring
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gift_of_summer
+
+            }
+            add_great_project = {
+                type = gift_of_summer
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gift_of_autumn
+
+            }
+            add_great_project = {
+                type = gift_of_autumn
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gift_of_winter
+
+            }
+            add_great_project = {
+                type = gift_of_winter
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-freecestir_mustering_grounds
+
+            }
+            add_great_project = {
+                type = freecestir_mustering_grounds
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gawed_castle_gaweton
+
+            }
+            add_great_project = {
+                type = gawed_castle_gaweton
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bayvic_grandest_city_of_the_reach
+
+            }
+            add_great_project = {
+                type = bayvic_grandest_city_of_the_reach
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-celmaldor_icewind_palace_of_commerce
+
+            }
+            add_great_project = {
+                type = celmaldor_icewind_palace_of_commerce
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-prukakhin_bazaar_of_blood_and_ivory
+
+            }
+            add_great_project = {
+                type = prukakhin_bazaar_of_blood_and_ivory
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-phaethmen_di_phaemruk_shipyard_district
+
+            }
+            add_great_project = {
+                type = phaethmen_di_phaemruk_shipyard_district
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-phaethmen_di_the_saccharine_garden
+
+            }
+            add_great_project = {
+                type = phaethmen_di_the_saccharine_garden
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lapnam_amrik_weapon_market
+
+            }
+            add_great_project = {
+                type = lapnam_amrik_weapon_market
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lapnam_amrik_teplinbasiet_arena
+
+            }
+            add_great_project = {
+                type = lapnam_amrik_teplinbasiet_arena
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_surael
+
+            }
+            add_great_project = {
+                type = temple_of_surael
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hanging_gardens
+
+            }
+            add_great_project = {
+                type = hanging_gardens
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fortress_azka_szel
+
+            }
+            add_great_project = {
+                type = fortress_azka_szel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fortress_azka_sur
+
+            }
+            add_great_project = {
+                type = fortress_azka_sur
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mountain_of_clear_sight
+
+            }
+            add_great_project = {
+                type = mountain_of_clear_sight
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sun_dial
+
+            }
+            add_great_project = {
+                type = sun_dial
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bazaar_brasan
+
+            }
+            add_great_project = {
+                type = bazaar_brasan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-celmaldor_icewind_palace_of_commerce
+
+            }
+            add_great_project = {
+                type = celmaldor_icewind_palace_of_commerce
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-port_emperor
+
+            }
+            add_great_project = {
+                type = port_emperor
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_sun
+
+            }
+            add_great_project = {
+                type = temple_sun
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-moon_mountains
+
+            }
+            add_great_project = {
+                type = moon_mountains
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-stone_palace
+
+            }
+            add_great_project = {
+                type = stone_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eranils_oddities
+
+            }
+            add_great_project = {
+                type = eranils_oddities
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eborthil_toref_citadel
+
+            }
+            add_great_project = {
+                type = eborthil_toref_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bjarnrik_staple_port_of_konungrhavn
+
+            }
+            add_great_project = {
+                type = bjarnrik_staple_port_of_konungrhavn
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-damescrown_grand_exchange
+
+            }
+            add_great_project = {
+                type = damescrown_grand_exchange
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-beepeck_the_largest_small_city
+
+            }
+            add_great_project = {
+                type = beepeck_the_largest_small_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ara_temple
+
+            }
+            add_great_project = {
+                type = ara_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nathalaire_city_of_pirates
+
+            }
+            add_great_project = {
+                type = nathalaire_city_of_pirates
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-azjakuma_shinukhorchi_the_highest_fire
+
+            }
+            add_great_project = {
+                type = azjakuma_shinukhorchi_the_highest_fire
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-azjakuma_ajgriijarul_the_bright_claw
+
+            }
+            add_great_project = {
+                type = azjakuma_ajgriijarul_the_bright_claw
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-azjakuma_chumijemoya_the_silent_mist
+
+            }
+            add_great_project = {
+                type = azjakuma_chumijemoya_the_silent_mist
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-azkajuma_kabiurgarko_the_golden_gates
+
+            }
+            add_great_project = {
+                type = azkajuma_kabiurgarko_the_golden_gates
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hubao_the_tiger_fortress
+
+            }
+            add_great_project = {
+                type = hubao_the_tiger_fortress
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nimscodd_academy
+
+            }
+            add_great_project = {
+                type = nimscodd_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-portnamm_portroy_merchants_guild
+
+            }
+            add_great_project = {
+                type = portnamm_portroy_merchants_guild
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kobildzan_kobildzex_guild_of_trapsmiths
+
+            }
+            add_great_project = {
+                type = kobildzan_kobildzex_guild_of_trapsmiths
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_dragonhoard
+
+            }
+            add_great_project = {
+                type = the_dragonhoard
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-anbenncost_imperial_palace
+
+            }
+            add_great_project = {
+                type = anbenncost_imperial_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-moonhaven_port_munas
+
+            }
+            add_great_project = {
+                type = moonhaven_port_munas
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-silvelar_silver_spires
+
+            }
+            add_great_project = {
+                type = silvelar_silver_spires
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-menibor_hall_of_the_gallant
+
+            }
+            add_great_project = {
+                type = menibor_hall_of_the_gallant
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-damish_temple_moonmount_library
+
+            }
+            add_great_project = {
+                type = damish_temple_moonmount_library
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-damish_temple_temple_of_the_highest_moon
+
+            }
+            add_great_project = {
+                type = damish_temple_temple_of_the_highest_moon
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-giberd_academy_of_engineering
+
+            }
+            add_great_project = {
+                type = giberd_academy_of_engineering
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-telgeir_vanbury_steel_foundry
+
+            }
+            add_great_project = {
+                type = telgeir_vanbury_steel_foundry
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-seinathil_institute_of_song
+
+            }
+            add_great_project = {
+                type = seinathil_institute_of_song
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_ryala
+
+            }
+            add_great_project = {
+                type = temple_of_ryala
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-konwell_the_imperial_archives
+
+            }
+            add_great_project = {
+                type = konwell_the_imperial_archives
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ibevar_temple_of_munas
+
+            }
+            add_great_project = {
+                type = ibevar_temple_of_munas
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-urviksten_ebonsteel_armory
+
+            }
+            add_great_project = {
+                type = urviksten_ebonsteel_armory
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-draculas_throne
+
+            }
+            add_great_project = {
+                type = draculas_throne
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hammerhome_artificers_guild
+
+            }
+            add_great_project = {
+                type = hammerhome_artificers_guild
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tuwad_dhumakon_gardens
+
+            }
+            add_great_project = {
+                type = tuwad_dhumakon_gardens
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gronstunad_trade_halls
+
+            }
+            add_great_project = {
+                type = gronstunad_trade_halls
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-verkal_dromak_mage_academy
+
+            }
+            add_great_project = {
+                type = verkal_dromak_mage_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-vurdriz_andriz_bastion
+
+            }
+            add_great_project = {
+                type = vurdriz_andriz_bastion
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-emerald_spire
+
+            }
+            add_great_project = {
+                type = emerald_spire
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-warded_city_deg
+
+            }
+            add_great_project = {
+                type = warded_city_deg
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-warded_city_orm
+
+            }
+            add_great_project = {
+                type = warded_city_orm
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-warded_city_khe
+
+            }
+            add_great_project = {
+                type = warded_city_khe
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-warded_city_okt
+
+            }
+            add_great_project = {
+                type = warded_city_okt
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-warded_city_lok
+
+            }
+            add_great_project = {
+                type = warded_city_lok
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-warded_city_arp
+
+            }
+            add_great_project = {
+                type = warded_city_arp
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lorentaine_mage_academy
+
+            }
+            add_great_project = {
+                type = lorentaine_mage_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lorent_new_adea_naval_school
+
+            }
+            add_great_project = {
+                type = lorent_new_adea_naval_school
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-deranne_westport_gateway_to_aelantir
+
+            }
+            add_great_project = {
+                type = deranne_westport_gateway_to_aelantir
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-minara_temple
+
+            }
+            add_great_project = {
+                type = minara_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-verkal_gulan_golden_delve
+
+            }
+            add_great_project = {
+                type = verkal_gulan_golden_delve
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-seghdihr_home_of_the_seg_band
+
+            }
+            add_great_project = {
+                type = seghdihr_home_of_the_seg_band
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hehodovar_school_of_architecture
+
+            }
+            add_great_project = {
+                type = hehodovar_school_of_architecture
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gor_vazumbrog_the_vaulthold
+
+            }
+            add_great_project = {
+                type = gor_vazumbrog_the_vaulthold
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gor_ozumbrog_the_topaz_throne
+
+            }
+            add_great_project = {
+                type = gor_ozumbrog_the_topaz_throne
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lanjinhui_lanjin_hall
+
+            }
+            add_great_project = {
+                type = lanjinhui_lanjin_hall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pyramids_of_khet
+
+            }
+            add_great_project = {
+                type = pyramids_of_khet
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-koroshesh_grain_port
+
+            }
+            add_great_project = {
+                type = koroshesh_grain_port
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-zornartakel_naval_harbor
+
+            }
+            add_great_project = {
+                type = zornartakel_naval_harbor
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-deshak_temple_of_the_elements
+
+            }
+            add_great_project = {
+                type = deshak_temple_of_the_elements
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ekha_harbor
+
+            }
+            add_great_project = {
+                type = ekha_harbor
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aquatbar_great_library
+
+            }
+            add_great_project = {
+                type = aquatbar_great_library
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dasmati_halls_of_reverence
+
+            }
+            add_great_project = {
+                type = dasmati_halls_of_reverence
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-rubyhold_academy
+
+            }
+            add_great_project = {
+                type = rubyhold_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ovdal_tungr_port_hold
+
+            }
+            add_great_project = {
+                type = ovdal_tungr_port_hold
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-marrhold_gate_to_the_serpentspine
+
+            }
+            add_great_project = {
+                type = marrhold_gate_to_the_serpentspine
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-verkal_ozovar_phokhao_citadel
+
+            }
+            add_great_project = {
+                type = verkal_ozovar_phokhao_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-silverforge_strongbellow_academy
+
+            }
+            add_great_project = {
+                type = silverforge_strongbellow_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-daengun_hajigaja_library
+
+            }
+            add_great_project = {
+                type = daengun_hajigaja_library
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_mindanan
+
+            }
+            add_great_project = {
+                type = temple_mindanan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dye_market
+
+            }
+            add_great_project = {
+                type = dye_market
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dhujati_headquarters
+
+            }
+            add_great_project = {
+                type = dhujati_headquarters
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sarnihanpur_library
+
+            }
+            add_great_project = {
+                type = sarnihanpur_library
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-khamayodi_camp
+
+            }
+            add_great_project = {
+                type = khamayodi_camp
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sheramvi_foundry
+
+            }
+            add_great_project = {
+                type = sheramvi_foundry
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sardhasi_fields
+
+            }
+            add_great_project = {
+                type = sardhasi_fields
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-great_market_sramaya
+
+            }
+            add_great_project = {
+                type = great_market_sramaya
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-brass_palace
+
+            }
+            add_great_project = {
+                type = brass_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gor_burad_fireglass_forge
+
+            }
+            add_great_project = {
+                type = gor_burad_fireglass_forge
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-verkal_skomdihr_warding_gate
+
+            }
+            add_great_project = {
+                type = verkal_skomdihr_warding_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ovdal_lodhum_tunnel_of_love
+
+            }
+            add_great_project = {
+                type = ovdal_lodhum_tunnel_of_love
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-arg_ordstun_great_clast_shafts
+
+            }
+            add_great_project = {
+                type = arg_ordstun_great_clast_shafts
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-orlghelovar_great_waterfall
+
+            }
+            add_great_project = {
+                type = orlghelovar_great_waterfall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-shaztundihr_marble_gate
+
+            }
+            add_great_project = {
+                type = shaztundihr_marble_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-marrhold_the_feather_academy
+
+            }
+            add_great_project = {
+                type = marrhold_the_feather_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bladeskeep
+
+            }
+            add_great_project = {
+                type = bladeskeep
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-esthili_academy_of_magic
+
+            }
+            add_great_project = {
+                type = esthili_academy_of_magic
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sorncell_deepwater_harbor
+
+            }
+            add_great_project = {
+                type = sorncell_deepwater_harbor
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-azkare_citadel_of_the_dawn
+
+            }
+            add_great_project = {
+                type = azkare_citadel_of_the_dawn
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kudet_kai_danon_dungcam_mercenary_guild
+
+            }
+            add_great_project = {
+                type = kudet_kai_danon_dungcam_mercenary_guild
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-chien_binhrung_nha_nuhoanha_temple
+
+            }
+            add_great_project = {
+                type = chien_binhrung_nha_nuhoanha_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-earthseed
+
+            }
+            add_great_project = {
+                type = earthseed
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ovdal_kanzad_cannon_foundry
+
+            }
+            add_great_project = {
+                type = ovdal_kanzad_cannon_foundry
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grozumdhir_green_gate
+
+            }
+            add_great_project = {
+                type = grozumdhir_green_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ovdal_az_an_grand_lake_ballroom
+
+            }
+            add_great_project = {
+                type = ovdal_az_an_grand_lake_ballroom
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hul_as_krakazol_breweries
+
+            }
+            add_great_project = {
+                type = hul_as_krakazol_breweries
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-jinquiu_heiyukcheng_the_black_jade_citadel
+
+            }
+            add_great_project = {
+                type = jinquiu_heiyukcheng_the_black_jade_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bianfang_huangpo_academy_of_war
+
+            }
+            add_great_project = {
+                type = bianfang_huangpo_academy_of_war
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_zhanying_of_szicheng
+
+            }
+            add_great_project = {
+                type = the_zhanying_of_szicheng
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-guhe_the_cheng_of_guhe
+
+            }
+            add_great_project = {
+                type = guhe_the_cheng_of_guhe
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bianfang_vermillion_gate
+
+            }
+            add_great_project = {
+                type = bianfang_vermillion_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hul_as_krakazol_breweries
+
+            }
+            add_great_project = {
+                type = hul_as_krakazol_breweries
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ancardia_escanni_academy_of_war
+
+            }
+            add_great_project = {
+                type = ancardia_escanni_academy_of_war
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-adenica_longlance_knights_academy
+
+            }
+            add_great_project = {
+                type = adenica_longlance_knights_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-neckcliffe_the_imperial_dockyard
+
+            }
+            add_great_project = {
+                type = neckcliffe_the_imperial_dockyard
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kronium_throne
+
+            }
+            add_great_project = {
+                type = kronium_throne
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-amlharaz_assembly
+
+            }
+            add_great_project = {
+                type = amlharaz_assembly
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fortress_of_verkal_vazkron
+
+            }
+            add_great_project = {
+                type = fortress_of_verkal_vazkron
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hall_of_the_ancestors
+
+            }
+            add_great_project = {
+                type = hall_of_the_ancestors
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-er_natvir_railyard
+
+            }
+            add_great_project = {
+                type = er_natvir_railyard
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kozenad_brothel
+
+            }
+            add_great_project = {
+                type = kozenad_brothel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mithradhum_academy
+
+            }
+            add_great_project = {
+                type = mithradhum_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-orldhum_estates
+
+            }
+            add_great_project = {
+                type = orldhum_estates
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-khugdihr_bank
+
+            }
+            add_great_project = {
+                type = khugdihr_bank
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-orlazam_food_silos
+
+            }
+            add_great_project = {
+                type = orlazam_food_silos
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ramvault_mines
+
+            }
+            add_great_project = {
+                type = ramvault_mines
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-vazhatun_observatory
+
+            }
+            add_great_project = {
+                type = vazhatun_observatory
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-krakdhumvror_hold
+
+            }
+            add_great_project = {
+                type = krakdhumvror_hold
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-jorkad_aqueduct
+
+            }
+            add_great_project = {
+                type = jorkad_aqueduct
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sedadhum_mining_settlement
+
+            }
+            add_great_project = {
+                type = sedadhum_mining_settlement
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-xiadao_liusibao
+
+            }
+            add_great_project = {
+                type = xiadao_liusibao
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-jilin_szienlou
+
+            }
+            add_great_project = {
+                type = jilin_szienlou
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gundhaghidur_library_of_insight
+
+            }
+            add_great_project = {
+                type = gundhaghidur_library_of_insight
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aoshan_hanging_temple
+
+            }
+            add_great_project = {
+                type = aoshan_hanging_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lapnam_amrik_khram_ptaa_national_academy
+
+            }
+            add_great_project = {
+                type = lapnam_amrik_khram_ptaa_national_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tianlou_jewel_of_yanshen
+
+            }
+            add_great_project = {
+                type = tianlou_jewel_of_yanshen
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tianlou_xuezhefang_eunuch_academy
+
+            }
+            add_great_project = {
+                type = tianlou_xuezhefang_eunuch_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-jiangdu_haoshitzi
+
+            }
+            add_great_project = {
+                type = jiangdu_haoshitzi
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-luoyip_house_of_fire_and_water
+
+            }
+            add_great_project = {
+                type = luoyip_house_of_fire_and_water
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-yinquan_the_conquerors_hotspring
+
+            }
+            add_great_project = {
+                type = yinquan_the_conquerors_hotspring
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-runefather_maw
+
+            }
+            add_great_project = {
+                type = runefather_maw
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-heros_gate
+
+            }
+            add_great_project = {
+                type = heros_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-queens_throne_skewered_drake
+
+            }
+            add_great_project = {
+                type = queens_throne_skewered_drake
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-golden_palace_skewered_drake
+
+            }
+            add_great_project = {
+                type = golden_palace_skewered_drake
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_stramolgiv
+
+            }
+            add_great_project = {
+                type = dd_stramolgiv
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_frogarsalforn
+
+            }
+            add_great_project = {
+                type = dd_frogarsalforn
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_stunveigryorth
+
+            }
+            add_great_project = {
+                type = dd_stunveigryorth
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_wytlramvar
+
+            }
+            add_great_project = {
+                type = dd_wytlramvar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_dimlherd
+
+            }
+            add_great_project = {
+                type = dd_dimlherd
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_grumhardhum
+
+            }
+            add_great_project = {
+                type = dd_grumhardhum
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_leforn
+
+            }
+            add_great_project = {
+                type = dd_leforn
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_rizvambrethar
+
+            }
+            add_great_project = {
+                type = dd_rizvambrethar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_ofralglarf
+
+            }
+            add_great_project = {
+                type = dd_ofralglarf
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dd_yidablaerun
+
+            }
+            add_great_project = {
+                type = dd_yidablaerun
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-marrhold_dwarovar_tunnel
+
+            }
+            add_great_project = {
+                type = marrhold_dwarovar_tunnel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dwarovar_marrhold_tunnel
+
+            }
+            add_great_project = {
+                type = dwarovar_marrhold_tunnel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-redrushes_climb
+
+            }
+            add_great_project = {
+                type = redrushes_climb
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-spoorland_lift
+
+            }
+            add_great_project = {
+                type = spoorland_lift
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-walkway_of_thorns
+
+            }
+            add_great_project = {
+                type = walkway_of_thorns
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-arca_noruin
+
+            }
+            add_great_project = {
+                type = arca_noruin
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-arca_venaan
+
+            }
+            add_great_project = {
+                type = arca_venaan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-arbeloch_ascensor
+
+            }
+            add_great_project = {
+                type = arbeloch_ascensor
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_wormway
+
+            }
+            add_great_project = {
+                type = the_wormway
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-deepwoods_fey_portal
+
+            }
+            add_great_project = {
+                type = deepwoods_fey_portal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-domandrod_fey_portal
+
+            }
+            add_great_project = {
+                type = domandrod_fey_portal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-domandrod_summer_gate
+
+            }
+            add_great_project = {
+                type = domandrod_summer_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-domandrod_spring_gate
+
+            }
+            add_great_project = {
+                type = domandrod_spring_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-domandrod_autumn_gate
+
+            }
+            add_great_project = {
+                type = domandrod_autumn_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-domandrod_winter_gate
+
+            }
+            add_great_project = {
+                type = domandrod_winter_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-domandrod_winter_gate2
+
+            }
+            add_great_project = {
+                type = domandrod_winter_gate2
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-zabyostlar_canal
+
+            }
+            add_great_project = {
+                type = zabyostlar_canal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kozuurigur_canal
+
+            }
+            add_great_project = {
+                type = kozuurigur_canal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_archives
+
+            }
+            add_great_project = {
+                type = grand_archives
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-amber_palace
+
+            }
+            add_great_project = {
+                type = amber_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-black_embassy
+
+            }
+            add_great_project = {
+                type = black_embassy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_kodave
+
+            }
+            add_great_project = {
+                type = temple_kodave
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-glyphs_irdaeos
+
+            }
+            add_great_project = {
+                type = glyphs_irdaeos
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-cloud_ruins
+
+            }
+            add_great_project = {
+                type = cloud_ruins
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-warmrock_bazar
+
+            }
+            add_great_project = {
+                type = warmrock_bazar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-H35_gp_crimson_cathedral
+
+            }
+            add_great_project = {
+                type = H35_gp_crimson_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bone_citadel
+
+            }
+            add_great_project = {
+                type = bone_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dobondotimveb
+
+            }
+            add_great_project = {
+                type = dobondotimveb
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_dam_mocbarja
+
+            }
+            add_great_project = {
+                type = ynnic_dam_mocbarja
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_dam_bosancovac
+
+            }
+            add_great_project = {
+                type = ynnic_dam_bosancovac
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_dam_vels_bacar
+
+            }
+            add_great_project = {
+                type = ynnic_dam_vels_bacar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_dam_adbrabohvi
+
+            }
+            add_great_project = {
+                type = ynnic_dam_adbrabohvi
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_teal_keep
+
+            }
+            add_great_project = {
+                type = ynnic_teal_keep
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_tranvit_hippodrome
+
+            }
+            add_great_project = {
+                type = ynnic_tranvit_hippodrome
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_grand_temple_svemel
+
+            }
+            add_great_project = {
+                type = ynnic_grand_temple_svemel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ynnic_precursor_dome_stanyrhrada
+
+            }
+            add_great_project = {
+                type = ynnic_precursor_dome_stanyrhrada
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-deathsand_lab
+
+            }
+            add_great_project = {
+                type = deathsand_lab
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-city_that_never_sleeps
+
+            }
+            add_great_project = {
+                type = city_that_never_sleeps
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-heart_of_the_effelai
+
+            }
+            add_great_project = {
+                type = heart_of_the_effelai
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gathgob_lighthouse
+
+            }
+            add_great_project = {
+                type = gathgob_lighthouse
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gleaming_tower
+
+            }
+            add_great_project = {
+                type = gleaming_tower
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gathyanavaida
+
+            }
+            add_great_project = {
+                type = gathyanavaida
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-conclavedawn
+
+            }
+            add_great_project = {
+                type = conclavedawn
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ouraskheion
+
+            }
+            add_great_project = {
+                type = ouraskheion
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tunnels_of_renewal
+
+            }
+            add_great_project = {
+                type = tunnels_of_renewal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mteibhar_monastery_tsharab
+
+            }
+            add_great_project = {
+                type = mteibhar_monastery_tsharab
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-queens_throne
+
+            }
+            add_great_project = {
+                type = queens_throne
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mount_lazzaward
+
+            }
+            add_great_project = {
+                type = mount_lazzaward
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-quartz_cothon
+
+            }
+            add_great_project = {
+                type = quartz_cothon
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ebbusubtu
+
+            }
+            add_great_project = {
+                type = ebbusubtu
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ash_palace
+
+            }
+            add_great_project = {
+                type = ash_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eduz_ginakku
+
+            }
+            add_great_project = {
+                type = eduz_ginakku
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ger_bexamurr
+
+            }
+            add_great_project = {
+                type = ger_bexamurr
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bal_dostan
+
+            }
+            add_great_project = {
+                type = bal_dostan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bal_vroren
+
+            }
+            add_great_project = {
+                type = bal_vroren
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bal_vertesk
+
+            }
+            add_great_project = {
+                type = bal_vertesk
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bal_ouord
+
+            }
+            add_great_project = {
+                type = bal_ouord
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bal_hyl
+
+            }
+            add_great_project = {
+                type = bal_hyl
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bal_mire
+
+            }
+            add_great_project = {
+                type = bal_mire
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_north_citadel
+
+            }
+            add_great_project = {
+                type = the_north_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aelcandar
+
+            }
+            add_great_project = {
+                type = aelcandar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-escandar
+
+            }
+            add_great_project = {
+                type = escandar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-calascandar
+
+            }
+            add_great_project = {
+                type = calascandar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_necropolis
+
+            }
+            add_great_project = {
+                type = the_necropolis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_lake_palace
+
+            }
+            add_great_project = {
+                type = the_lake_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ciranmyna_the_shimmering_city
+
+            }
+            add_great_project = {
+                type = ciranmyna_the_shimmering_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mines_of_yfelorr
+
+            }
+            add_great_project = {
+                type = mines_of_yfelorr
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_south_citadel
+
+            }
+            add_great_project = {
+                type = the_south_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-beikdugang_arsenal
+
+            }
+            add_great_project = {
+                type = beikdugang_arsenal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-beikdugang_lights
+
+            }
+            add_great_project = {
+                type = beikdugang_lights
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-anzarzax_palace
+
+            }
+            add_great_project = {
+                type = anzarzax_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-elikhander_pyramid
+
+            }
+            add_great_project = {
+                type = elikhander_pyramid
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-elikhander_orbs
+
+            }
+            add_great_project = {
+                type = elikhander_orbs
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-elikhander_sphinx
+
+            }
+            add_great_project = {
+                type = elikhander_sphinx
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_1
+
+            }
+            add_great_project = {
+                type = eternal_pillar_1
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_2
+
+            }
+            add_great_project = {
+                type = eternal_pillar_2
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_3
+
+            }
+            add_great_project = {
+                type = eternal_pillar_3
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_4
+
+            }
+            add_great_project = {
+                type = eternal_pillar_4
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_5
+
+            }
+            add_great_project = {
+                type = eternal_pillar_5
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_6
+
+            }
+            add_great_project = {
+                type = eternal_pillar_6
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_7
+
+            }
+            add_great_project = {
+                type = eternal_pillar_7
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_8
+
+            }
+            add_great_project = {
+                type = eternal_pillar_8
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-eternal_pillar_9
+
+            }
+            add_great_project = {
+                type = eternal_pillar_9
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-well_of_majesty
+
+            }
+            add_great_project = {
+                type = well_of_majesty
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-scp_bureau_hq
+
+            }
+            add_great_project = {
+                type = scp_bureau_hq
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-icgm
+
+            }
+            add_great_project = {
+                type = icgm
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ravioli_bastion
+
+            }
+            add_great_project = {
+                type = ravioli_bastion
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ravioli_bastion
+
+            }
+            add_great_project = {
+                type = ravioli_bastion
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-palace_of_unity
+
+            }
+            add_great_project = {
+                type = palace_of_unity
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-elikhander_sphinx
+
+            }
+            add_great_project = {
+                type = elikhander_sphinx
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kazakesh_stingport
+
+            }
+            add_great_project = {
+                type = kazakesh_stingport
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aksa_sanuyego
+
+            }
+            add_great_project = {
+                type = aksa_sanuyego
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-balkhangfa_palace
+
+            }
+            add_great_project = {
+                type = balkhangfa_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-feiten_aerodrome
+
+            }
+            add_great_project = {
+                type = feiten_aerodrome
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hall_of_endless_debate
+
+            }
+            add_great_project = {
+                type = hall_of_endless_debate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-oracle_mountain
+
+            }
+            add_great_project = {
+                type = oracle_mountain
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-golden_palace
+
+            }
+            add_great_project = {
+                type = golden_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-godswall
+
+            }
+            add_great_project = {
+                type = godswall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sarisung_city
+
+            }
+            add_great_project = {
+                type = sarisung_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-palace_of_divine_call
+
+            }
+            add_great_project = {
+                type = palace_of_divine_call
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bim_lau_necropolis
+
+            }
+            add_great_project = {
+                type = bim_lau_necropolis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_undying_flame
+
+            }
+            add_great_project = {
+                type = temple_of_undying_flame
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-budanphre_canal
+
+            }
+            add_great_project = {
+                type = budanphre_canal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-godswall_tunnel
+
+            }
+            add_great_project = {
+                type = godswall_tunnel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dwarovar_valley_tunnel
+
+            }
+            add_great_project = {
+                type = dwarovar_valley_tunnel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-valley_dwarovar_tunnel
+
+            }
+            add_great_project = {
+                type = valley_dwarovar_tunnel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-elikhet_pyramid
+
+            }
+            add_great_project = {
+                type = elikhet_pyramid
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bronze_dragon_academy
+
+            }
+            add_great_project = {
+                type = bronze_dragon_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-decadence_statues
+
+            }
+            add_great_project = {
+                type = decadence_statues
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-shadowroot_matriarch
+
+            }
+            add_great_project = {
+                type = shadowroot_matriarch
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-shadowroot_matriarch_purified
+
+            }
+            add_great_project = {
+                type = shadowroot_matriarch_purified
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lizardfolk_port
+
+            }
+            add_great_project = {
+                type = lizardfolk_port
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-first_mihipha_college
+
+            }
+            add_great_project = {
+                type = first_mihipha_college
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-esuvrem
+
+            }
+            add_great_project = {
+                type = esuvrem
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tower_of_muhaqaar
+
+            }
+            add_great_project = {
+                type = tower_of_muhaqaar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kuiika_gamyi
+
+            }
+            add_great_project = {
+                type = kuiika_gamyi
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-koroshesh_library
+
+            }
+            add_great_project = {
+                type = koroshesh_library
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-great_merfolk_canal
+
+            }
+            add_great_project = {
+                type = great_merfolk_canal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aur_kes_akasik
+
+            }
+            add_great_project = {
+                type = aur_kes_akasik
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-e_arenaginku_adras
+
+            }
+            add_great_project = {
+                type = e_arenaginku_adras
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hawatli_wizti_tali
+
+            }
+            add_great_project = {
+                type = hawatli_wizti_tali
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-azmeras_wezinmesig
+
+            }
+            add_great_project = {
+                type = azmeras_wezinmesig
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-crater_of_the_martyr
+
+            }
+            add_great_project = {
+                type = crater_of_the_martyr
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tree_of_tales
+
+            }
+            add_great_project = {
+                type = tree_of_tales
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dendugma_monastery
+
+            }
+            add_great_project = {
+                type = dendugma_monastery
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-imperial_arena
+
+            }
+            add_great_project = {
+                type = imperial_arena
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-water_dreams_oasis
+
+            }
+            add_great_project = {
+                type = water_dreams_oasis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-khus_an_zhyani
+
+            }
+            add_great_project = {
+                type = khus_an_zhyani
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-khaga_yatsa
+
+            }
+            add_great_project = {
+                type = khaga_yatsa
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dummy_shalazar_spire
+
+            }
+            add_great_project = {
+                type = dummy_shalazar_spire
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gate_of_earth
+
+            }
+            add_great_project = {
+                type = gate_of_earth
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kuvunika_citadel
+
+            }
+            add_great_project = {
+                type = kuvunika_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-arskitse
+
+            }
+            add_great_project = {
+                type = arskitse
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kazakesh
+
+            }
+            add_great_project = {
+                type = kazakesh
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-krahgradir
+
+            }
+            add_great_project = {
+                type = krahgradir
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-bladeskeep_monument
+
+            }
+            add_great_project = {
+                type = bladeskeep_monument
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-thednakerja
+
+            }
+            add_great_project = {
+                type = thednakerja
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ascajar
+
+            }
+            add_great_project = {
+                type = ascajar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-jag_radash_monument
+
+            }
+            add_great_project = {
+                type = jag_radash_monument
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-blaiddscal_academy_monument
+
+            }
+            add_great_project = {
+                type = blaiddscal_academy_monument
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-rainbow_hall_north_monument
+
+            }
+            add_great_project = {
+                type = rainbow_hall_north_monument
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-rainbow_hall_south_monument
+
+            }
+            add_great_project = {
+                type = rainbow_hall_south_monument
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-humacs_tomb
+
+            }
+            add_great_project = {
+                type = humacs_tomb
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-baths_of_verinus
+
+            }
+            add_great_project = {
+                type = baths_of_verinus
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-derilde_s_gateway
+
+            }
+            add_great_project = {
+                type = derilde_s_gateway
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lorenans_rest
+
+            }
+            add_great_project = {
+                type = lorenans_rest
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grave_forest_of_ilvandet
+
+            }
+            add_great_project = {
+                type = grave_forest_of_ilvandet
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-imperial_palace_anbenncost
+
+            }
+            add_great_project = {
+                type = imperial_palace_anbenncost
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-black_iron_mine
+
+            }
+            add_great_project = {
+                type = black_iron_mine
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-refuge_of_the_glasslords
+
+            }
+            add_great_project = {
+                type = refuge_of_the_glasslords
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-nimsnoms_theatre
+
+            }
+            add_great_project = {
+                type = nimsnoms_theatre
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-toncodden_lighthouse
+
+            }
+            add_great_project = {
+                type = toncodden_lighthouse
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-oldhaven_memorial
+
+            }
+            add_great_project = {
+                type = oldhaven_memorial
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lauenburg_castle
+
+            }
+            add_great_project = {
+                type = lauenburg_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pf_dom_tower_of_utrecht
+
+            }
+            add_great_project = {
+                type = pf_dom_tower_of_utrecht
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-maruniskola_academy
+
+            }
+            add_great_project = {
+                type = maruniskola_academy
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pf_petra
+
+            }
+            add_great_project = {
+                type = pf_petra
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pf_pyramid_of_cheops
+
+            }
+            add_great_project = {
+                type = pf_pyramid_of_cheops
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pf_stonehenge
+
+            }
+            add_great_project = {
+                type = pf_stonehenge
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pf_irminsul
+
+            }
+            add_great_project = {
+                type = pf_irminsul
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-althing_general_assembly
+
+            }
+            add_great_project = {
+                type = althing_general_assembly
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aqueducts_of_gadir
+
+            }
+            add_great_project = {
+                type = aqueducts_of_gadir
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_temple_to_tanit
+
+            }
+            add_great_project = {
+                type = grand_temple_to_tanit
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-great_cothon
+
+            }
+            add_great_project = {
+                type = great_cothon
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hall_of_pantheons
+
+            }
+            add_great_project = {
+                type = hall_of_pantheons
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_nicomedia
+
+            }
+            add_great_project = {
+                type = temple_of_nicomedia
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lingonian_war_camp
+
+            }
+            add_great_project = {
+                type = lingonian_war_camp
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-minos_dungeons
+
+            }
+            add_great_project = {
+                type = minos_dungeons
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-seat_of_the_archon
+
+            }
+            add_great_project = {
+                type = seat_of_the_archon
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-lia_fail
+
+            }
+            add_great_project = {
+                type = lia_fail
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_barcino
+
+            }
+            add_great_project = {
+                type = temple_of_barcino
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tolida_iron_mines
+
+            }
+            add_great_project = {
+                type = tolida_iron_mines
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-uppsala_temple
+
+            }
+            add_great_project = {
+                type = uppsala_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-cadarnle_coel
+
+            }
+            add_great_project = {
+                type = cadarnle_coel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-danavirki
+
+            }
+            add_great_project = {
+                type = danavirki
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aricia_castle
+
+            }
+            add_great_project = {
+                type = aricia_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_agew_dam
+
+            }
+            add_great_project = {
+                type = grand_agew_dam
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_dongola_dam
+
+            }
+            add_great_project = {
+                type = grand_dongola_dam
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-grand_abydos_dam
+
+            }
+            add_great_project = {
+                type = grand_abydos_dam
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-aedes_iovis
+
+            }
+            add_great_project = {
+                type = aedes_iovis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-peras_acropolis
+
+            }
+            add_great_project = {
+                type = peras_acropolis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-naoned_harbors
+
+            }
+            add_great_project = {
+                type = naoned_harbors
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-synedrion_hall
+
+            }
+            add_great_project = {
+                type = synedrion_hall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_serene_city
+
+            }
+            add_great_project = {
+                type = the_serene_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-adamon_mines
+
+            }
+            add_great_project = {
+                type = adamon_mines
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-new_dublin_dockyard
+
+            }
+            add_great_project = {
+                type = new_dublin_dockyard
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_crown_port
+
+            }
+            add_great_project = {
+                type = the_crown_port
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-vinland_memorial
+
+            }
+            add_great_project = {
+                type = vinland_memorial
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-joara_salt_mines
+
+            }
+            add_great_project = {
+                type = joara_salt_mines
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-gates_of_gadir
+
+            }
+            add_great_project = {
+                type = gates_of_gadir
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tanit_statue
+
+            }
+            add_great_project = {
+                type = tanit_statue
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tyrae_city_center
+
+            }
+            add_great_project = {
+                type = tyrae_city_center
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tarpanet_castle
+
+            }
+            add_great_project = {
+                type = tarpanet_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-adana_citadel
+
+            }
+            add_great_project = {
+                type = adana_citadel
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_the_tooth
+
+            }
+            add_great_project = {
+                type = temple_of_the_tooth
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-city_of_spices
+
+            }
+            add_great_project = {
+                type = city_of_spices
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-circus_maximus
+
+            }
+            add_great_project = {
+                type = circus_maximus
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-jewish_third_temple
+
+            }
+            add_great_project = {
+                type = jewish_third_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-golconda_diamond_markets
+
+            }
+            add_great_project = {
+                type = golconda_diamond_markets
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kharj_stables
+
+            }
+            add_great_project = {
+                type = kharj_stables
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-markets_of_abu_dhabi
+
+            }
+            add_great_project = {
+                type = markets_of_abu_dhabi
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-masjid_altaiz
+
+            }
+            add_great_project = {
+                type = masjid_altaiz
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-paradise_gardens_of_khujand
+
+            }
+            add_great_project = {
+                type = paradise_gardens_of_khujand
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kish_observatory
+
+            }
+            add_great_project = {
+                type = kish_observatory
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-royal_library_of_nineveh
+
+            }
+            add_great_project = {
+                type = royal_library_of_nineveh
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tomb_of_cyrus
+
+            }
+            add_great_project = {
+                type = tomb_of_cyrus
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-viipuri_fortress
+
+            }
+            add_great_project = {
+                type = viipuri_fortress
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ukko_rock
+
+            }
+            add_great_project = {
+                type = ukko_rock
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-arsenal_of_todor
+
+            }
+            add_great_project = {
+                type = arsenal_of_todor
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-perkuno_stulpas
+
+            }
+            add_great_project = {
+                type = perkuno_stulpas
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dausos_tree_surrogate
+
+            }
+            add_great_project = {
+                type = dausos_tree_surrogate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-altan_ordon
+
+            }
+            add_great_project = {
+                type = altan_ordon
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-sarai_markets
+
+            }
+            add_great_project = {
+                type = sarai_markets
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-volga_confluence
+
+            }
+            add_great_project = {
+                type = volga_confluence
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-felsaltar
+
+            }
+            add_great_project = {
+                type = felsaltar
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-erz_glass_market
+
+            }
+            add_great_project = {
+                type = erz_glass_market
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-temple_of_apollo_in_delphi
+
+            }
+            add_great_project = {
+                type = temple_of_apollo_in_delphi
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-menelaion
+
+            }
+            add_great_project = {
+                type = menelaion
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hieron_orpheion
+
+            }
+            add_great_project = {
+                type = hieron_orpheion
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tomb_of_alexander
+
+            }
+            add_great_project = {
+                type = tomb_of_alexander
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-pf_giants_causeway
+
+            }
+            add_great_project = {
+                type = pf_giants_causeway
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-tigennavalos
+
+            }
+            add_great_project = {
+                type = tigennavalos
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-giant_tower_german
+
+            }
+            add_great_project = {
+                type = giant_tower_german
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dnv_big_stables
+
+            }
+            add_great_project = {
+                type = dnv_big_stables
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-dnv_der_hund_palace
+
+            }
+            add_great_project = {
+                type = dnv_der_hund_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-svetovids_temple
+
+            }
+            add_great_project = {
+                type = svetovids_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-huszcz_castle
+
+            }
+            add_great_project = {
+                type = huszcz_castle
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-volynian_grand_temple
+
+            }
+            add_great_project = {
+                type = volynian_grand_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-velhorod
+
+            }
+            add_great_project = {
+                type = velhorod
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-wieltron
+
+            }
+            add_great_project = {
+                type = wieltron
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ME_aula_magna
+
+            }
+            add_great_project = {
+                type = ME_aula_magna
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-kasteel_batavia
+
+            }
+            add_great_project = {
+                type = kasteel_batavia
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ME_aachen_palace
+
+            }
+            add_great_project = {
+                type = ME_aachen_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_sari_markets
+
+            }
+            add_great_project = {
+                type = fu_sari_markets
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_hormuz_toll
+
+            }
+            add_great_project = {
+                type = fu_hormuz_toll
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_mehmed_pasha_mosque
+
+            }
+            add_great_project = {
+                type = fu_mehmed_pasha_mosque
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_acemi_oglan
+
+            }
+            add_great_project = {
+                type = fu_acemi_oglan
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_holy_cross_cathedral
+
+            }
+            add_great_project = {
+                type = fu_holy_cross_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_vladislav_hall
+
+            }
+            add_great_project = {
+                type = fu_vladislav_hall
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_la_scala
+
+            }
+            add_great_project = {
+                type = fu_la_scala
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_escola_de_marina
+
+            }
+            add_great_project = {
+                type = fu_escola_de_marina
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_kinkaku_ji
+
+            }
+            add_great_project = {
+                type = fu_kinkaku_ji
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_venetian_arsenal
+
+            }
+            add_great_project = {
+                type = fu_venetian_arsenal
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_warsaw_palace
+
+            }
+            add_great_project = {
+                type = fu_warsaw_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_arc_of_triumph
+
+            }
+            add_great_project = {
+                type = fu_arc_of_triumph
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_terracotta_army
+
+            }
+            add_great_project = {
+                type = fu_terracotta_army
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_colossus
+
+            }
+            add_great_project = {
+                type = fu_colossus
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_pharos_alexandria
+
+            }
+            add_great_project = {
+                type = fu_pharos_alexandria
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_red_fort
+
+            }
+            add_great_project = {
+                type = fu_red_fort
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_globe_theatre
+
+            }
+            add_great_project = {
+                type = fu_globe_theatre
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_leaning_tower
+
+            }
+            add_great_project = {
+                type = fu_leaning_tower
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_theodosian_walls
+
+            }
+            add_great_project = {
+                type = fu_theodosian_walls
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_library_alexandria
+
+            }
+            add_great_project = {
+                type = fu_library_alexandria
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_kasbah_of_tunis
+
+            }
+            add_great_project = {
+                type = fu_kasbah_of_tunis
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_blue_mosque
+
+            }
+            add_great_project = {
+                type = fu_blue_mosque
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_isfahan_city
+
+            }
+            add_great_project = {
+                type = fu_isfahan_city
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_potala_palace
+
+            }
+            add_great_project = {
+                type = fu_potala_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_walls_of_ragusa
+
+            }
+            add_great_project = {
+                type = fu_walls_of_ragusa
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_foreign_quarters
+
+            }
+            add_great_project = {
+                type = fu_foreign_quarters
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_lingyin_temple
+
+            }
+            add_great_project = {
+                type = fu_lingyin_temple
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_axum_obelisk
+
+            }
+            add_great_project = {
+                type = fu_axum_obelisk
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_university_vienna
+
+            }
+            add_great_project = {
+                type = fu_university_vienna
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_white_tower
+
+            }
+            add_great_project = {
+                type = fu_white_tower
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_ali_qapu
+
+            }
+            add_great_project = {
+                type = fu_ali_qapu
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_ishtar_gate
+
+            }
+            add_great_project = {
+                type = fu_ishtar_gate
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_brugge_dike
+
+            }
+            add_great_project = {
+                type = fu_brugge_dike
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_gent_dike
+
+            }
+            add_great_project = {
+                type = fu_gent_dike
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_antwerp_dike
+
+            }
+            add_great_project = {
+                type = fu_antwerp_dike
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_zeeland_dike
+
+            }
+            add_great_project = {
+                type = fu_zeeland_dike
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_den_haag_dike
+
+            }
+            add_great_project = {
+                type = fu_den_haag_dike
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_amsterdam_dike
+
+            }
+            add_great_project = {
+                type = fu_amsterdam_dike
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_admiralty_amsterdam
+
+            }
+            add_great_project = {
+                type = fu_admiralty_amsterdam
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_topkapi_palace
+
+            }
+            add_great_project = {
+                type = fu_topkapi_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_bosphorus_toll
+
+            }
+            add_great_project = {
+                type = fu_bosphorus_toll
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_port_havana
+
+            }
+            add_great_project = {
+                type = fu_port_havana
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-fu_toob_benadir
+
+            }
+            add_great_project = {
+                type = fu_toob_benadir
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-me_ulugh_beg_observatory
+
+            }
+            add_great_project = {
+                type = me_ulugh_beg_observatory
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-me_grand_palace
+
+            }
+            add_great_project = {
+                type = me_grand_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-me_skull_pyramid
+
+            }
+            add_great_project = {
+                type = me_skull_pyramid
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-me_tomb_timur
+
+            }
+            add_great_project = {
+                type = me_tomb_timur
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_spa_rock
+
+            }
+            add_great_project = {
+                type = EE_spa_rock
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_spa_casa_de_contractation
+
+            }
+            add_great_project = {
+                type = EE_spa_casa_de_contractation
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-me_schonbrunn_palace
+
+            }
+            add_great_project = {
+                type = me_schonbrunn_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_Ireland_Lia_Fail
+
+            }
+            add_great_project = {
+                type = EE_Ireland_Lia_Fail
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_treaty_port
+
+            }
+            add_great_project = {
+                type = EE_treaty_port
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-mecca_cathedral
+
+            }
+            add_great_project = {
+                type = mecca_cathedral
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-angevin_palace
+
+            }
+            add_great_project = {
+                type = angevin_palace
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-hanging_gardens_of_babylon
+
+            }
+            add_great_project = {
+                type = hanging_gardens_of_babylon
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-ar_egypt_library
+
+            }
+            add_great_project = {
+                type = ar_egypt_library
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_el_dorado
+
+            }
+            add_great_project = {
+                type = EE_el_dorado
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_fountain_of_youth
+
+            }
+            add_great_project = {
+                type = EE_fountain_of_youth
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_cibola
+
+            }
+            add_great_project = {
+                type = EE_cibola
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_city_of_the_caesars
+
+            }
+            add_great_project = {
+                type = EE_city_of_the_caesars
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_sierra_de_la_plata
+
+            }
+            add_great_project = {
+                type = EE_sierra_de_la_plata
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_norumbega
+
+            }
+            add_great_project = {
+                type = EE_norumbega
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_kingdom_of_saguenay
+
+            }
+            add_great_project = {
+                type = EE_kingdom_of_saguenay
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-EE_quivira
+
+            }
+            add_great_project = {
+                type = EE_quivira
+
+                instant = yes
+            }
+        }
+
+        every_province = { 
+            limit = { 
+                has_province_flag = can_build-the_bock
+
+            }
+            add_great_project = {
+                type = the_bock
+
+                instant = yes
+            }
+        }
+
+
+    }
+
+		ai_will_do = {
+			factor = 100
+		}
+		ai_importance = 400
+	
+    }
+
+
+	
+}

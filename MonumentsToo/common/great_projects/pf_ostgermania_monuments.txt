@@ -1,0 +1,306 @@
+giant_tower_german = {
+	# Riesger Turm, place of pilgramage for ostgermanics
+	start = 134
+	date = 784.01.01
+	time = {
+		months = 0
+	}
+	build_cost = 0
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = { has_province_flag = can_build-giant_tower_german
+	}
+	on_built = {
+	}
+	on_destroyed = {
+	}
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+	}
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+			tolerance_own = 1
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 500
+		}
+		province_modifiers = {
+			local_development_cost = -0.1
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+			global_heathen_missionary_strength = 0.01
+			tolerance_own = 1
+		}
+		on_upgraded = {
+			add_base_tax = 1
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+		cost_to_upgrade = {
+			factor = 1250
+		}
+		province_modifiers = {
+			local_tax_modifier = 0.25
+		}
+		area_modifier = {
+			local_development_cost = -0.1
+		}
+		country_modifiers = {
+			global_heathen_missionary_strength = 0.02
+			missionaries = 1
+		}
+		on_upgraded = {
+			add_base_tax = 2
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+			local_development_cost = -0.15
+			local_tax_modifier = 0.25
+		}
+		country_modifiers = {
+			global_heathen_missionary_strength = 0.03
+			missionaries = 1
+		}
+		on_upgraded = {
+			add_base_tax = 3
+		}
+	}
+}
+
+dnv_big_stables = {
+	# Donova big stables
+	start = 153
+	date = 1000.06.17
+	time = {
+		months = 00
+	}
+	build_cost = 0
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = { has_province_flag = can_build-dnv_big_stables
+	}
+	on_built = {
+	}
+	on_destroyed = {
+	}
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+	}
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+			local_regiment_cost = -0.1
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 500
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+			local_regiment_cost = -0.15
+		}
+		country_modifiers = {
+			cavalry_flanking = 0.1
+			cav_to_inf_ratio = 0.1
+		}
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+		cost_to_upgrade = {
+			factor = 1250
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+			local_regiment_cost = -0.25
+		}
+		country_modifiers = {
+			cavalry_power = 0.1
+			cavalry_flanking = 0.25
+			cav_to_inf_ratio = 0.1
+		}
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+			local_regiment_cost = -0.33
+		}
+		country_modifiers = {
+			leader_land_shock = 1
+			cavalry_power = 0.1
+			cavalry_flanking = 0.5
+			cav_to_inf_ratio = 0.25
+		}
+		on_upgraded = {
+		}
+	}
+}
+
+dnv_der_hund_palace = {
+	# Donova big stables
+	start = 156
+	date = 1440.11.11
+	time = {
+		months = 00
+	}
+	build_cost = 0
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = { has_province_flag = can_build-dnv_der_hund_palace
+	}
+	on_built = {
+	}
+	on_destroyed = {
+	}
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+	}
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+			local_regiment_cost = -0.1
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 500
+		}
+		province_modifiers = {
+			local_defender_dice_roll_bonus = 1
+		}
+		area_modifier = {
+			local_regiment_cost = -0.15
+		}
+		country_modifiers = {
+			army_tradition = 0.25
+			legitimacy = 0.5
+		}
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+		cost_to_upgrade = {
+			factor = 1250
+		}
+		province_modifiers = {
+			local_defender_dice_roll_bonus = 1
+		}
+		area_modifier = {
+			local_regiment_cost = -0.25
+		}
+		country_modifiers = {
+			army_tradition = 0.5
+			legitimacy = 1
+			max_absolutism_effect = 0.1
+		}
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		province_modifiers = {
+			local_defender_dice_roll_bonus = 2
+		}
+		area_modifier = {
+			local_regiment_cost = -0.5
+		}
+		country_modifiers = {
+			army_tradition = 0.5
+			legitimacy = 1
+			max_absolutism_effect = 0.15
+		}
+		on_upgraded = {
+		}
+	}
+}

@@ -1,0 +1,232 @@
+####################
+#Inner Castanor
+####################
+#Throne of the Sorceror-King
+draculas_throne = {
+	start = 833
+	date = 01.01.01
+	time = {
+		months = 0
+	}
+	build_cost = 0
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = { has_province_flag = can_build-draculas_throne
+	}
+	on_built = {		
+	}
+	on_destroyed = {	
+	}
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+	}	
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+		}
+		country_modifiers = {	
+		}
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 500
+		}
+		province_modifiers = {
+			local_defensiveness = 0.1
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+			yearly_absolutism = 0.25
+		}
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+		cost_to_upgrade = {
+			factor = 1250
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+			local_defensiveness = 0.15
+		}
+		country_modifiers = {
+			yearly_absolutism = 0.5
+			max_absolutism = 5
+		}
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+			local_defensiveness = 0.25
+		}
+		country_modifiers = {
+			yearly_absolutism = 1
+			max_absolutism = 10
+			possible_policy = 1
+		}
+		on_upgraded = {
+		}
+	}
+}
+#Hammerhome Artificers Guild
+hammerhome_artificers_guild = {
+	start = 854
+	date = 01.01.01
+	time = {
+		months = 0
+	}
+	build_cost = 0
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = { has_province_flag = can_build-hammerhome_artificers_guild
+	}
+	on_built = {		
+	}
+	on_destroyed = {	
+	}
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+	}	
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+		}
+		country_modifiers = {	
+		}
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 400
+		}
+		province_modifiers = {
+			local_development_cost = -0.05
+			local_institution_spread = 0.1
+		}
+		area_modifier = {
+			trade_goods_size = 0.25
+			trade_goods_size_modifier = 0.05
+		}
+		country_modifiers = {
+			allowed_rajput_fraction = 0.025
+			fire_damage_received = -0.025
+		}
+		on_upgraded = {
+			if = {
+				limit = {
+					AND = {
+						NOT = { trade_goods = glass }
+						NOT = { trade_goods = gold }
+						NOT = { trade_goods = mithril }
+						NOT = { trade_goods = damestear }
+						NOT = { trade_goods = precursor_relics }
+					}
+				}
+				change_trade_goods = glass
+			}
+			add_base_production = 2
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 180
+		}
+		cost_to_upgrade = {
+			factor = 1000
+		}
+		province_modifiers = {
+			local_development_cost = -0.1
+			local_institution_spread = 0.2
+		}
+		area_modifier = {
+			trade_goods_size = 0.5
+			trade_goods_size_modifier = 0.1
+		}
+		country_modifiers = {
+			allowed_rajput_fraction = 0.05
+			fire_damage_received = -0.05
+		}
+		on_upgraded = {
+			add_base_production = 3
+			define_advisor = {
+				type = natural_scientist
+				skill = 3
+				culture = root
+				religion = root
+				location = root
+				cost_multiplier = 0.25
+			}
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 300
+		}
+		cost_to_upgrade = {
+			factor = 2000
+		}
+		province_modifiers = {
+			local_development_cost = -0.15
+			local_institution_spread = 0.33
+		}
+		area_modifier = {
+			trade_goods_size = 1
+			trade_goods_size_modifier = 0.15
+		}
+		country_modifiers = {
+			allowed_rajput_fraction = 0.1
+			fire_damage_received = -0.1
+		}
+		on_upgraded = {
+			add_base_production = 4
+			center_of_trade = 1
+		}
+	}
+}

@@ -1,0 +1,29 @@
+#This file is for the temporary effects granted by some monuments.
+
+Ynn_finished_hippodrome = {
+	global_unrest = -2
+	legitimacy = 1
+	devotion = 1
+	horde_unity = 1
+	republican_tradition = 0.3
+}
+anbenncost_trade_fleet_modifier = {
+	global_ship_trade_power = 0.15
+}
+bronze_dragon_academy_modifier = {
+	fire_damage = 0.15
+	is_janissary_modifier = yes
+}
+RC_emulant_dame_2 = {
+	promote_culture_cost = -0.50
+}
+federation_guns_foundry = {
+	trade_goods_size = 0.5
+	trade_value_modifier = 0.1
+}
+RC_emulant_dame_1 = {
+	technology_cost = -0.05
+}
+RC_emulant_ryala_1 = {
+	improve_relation_modifier = 0.1
+}

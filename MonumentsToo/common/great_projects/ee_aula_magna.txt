@@ -1,0 +1,68 @@
+# Merge with other file later!
+
+ME_aula_magna = {
+	start = 92
+	date = 1444.01.01
+	time = { months = 0 }
+	build_cost = 0
+	can_be_moved = yes
+	starting_tier = 0 #Not yet constructed
+	type = monument
+	build_trigger = { has_province_flag = can_build-ME_aula_magna
+	}
+	on_built = { }
+	on_destroyed = { }
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+	}
+	keep_trigger = { 
+	}
+	tier_0 = {
+		upgrade_time = { months = 60 }
+		cost_to_upgrade = { factor = 50 }
+	}
+	tier_1 = {
+		upgrade_time = { months = 60 }
+		cost_to_upgrade = { factor = 50 }
+		
+		area_modifier = { 
+			local_development_cost = -0.1
+		}
+		country_modifiers = {
+			global_autonomy = -0.025
+			same_culture_advisor_cost = -0.05
+		}
+		
+	}
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 200 }
+		
+		area_modifier = { 
+			local_development_cost = -0.25
+		}
+		country_modifiers = {
+			global_autonomy = -0.05
+			advisor_pool = 1
+			same_culture_advisor_cost = -0.1
+		}
+		
+	}
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 1250 }
+		
+		area_modifier = { 
+			local_development_cost = -0.25
+		}
+		country_modifiers = {
+			global_autonomy = -0.05
+			advisor_pool = 1
+			free_dip_policy = 1
+			national_focus_years = -5
+			same_culture_advisor_cost = -0.15
+		}
+		
+	}
+}

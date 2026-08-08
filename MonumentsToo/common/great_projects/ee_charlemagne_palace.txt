@@ -1,0 +1,74 @@
+# Merge with other file later!
+
+ME_aachen_palace = {
+	start = 1878
+	date = 795.01.01
+	time = { months = 60 }
+	build_cost = 0
+	can_be_moved = yes
+	starting_tier = 0 #that's correct
+	type = monument
+	build_trigger = { has_province_flag = can_build-ME_aachen_palace
+	}
+	on_built = { }
+	on_destroyed = { }
+	can_use_modifiers_trigger = {
+	}
+	can_upgrade_trigger = {
+	}
+	keep_trigger = { 
+	}
+	tier_0 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 0 }
+	}
+	tier_1 = {
+		upgrade_time = { months = 120 }
+		cost_to_upgrade = { factor = 500 }
+		province_modifiers = {
+			tax_income = 6
+		}
+		area_modifier = { }
+		country_modifiers = {
+			papal_influence = 0.5
+			reasons_to_elect = 5
+		}
+	}
+	tier_2 = {
+		upgrade_time = { months = 240 }
+		cost_to_upgrade = { factor = 1250 }
+		province_modifiers = {
+			tax_income = 12
+		}
+		area_modifier = { }
+		country_modifiers = {
+			papal_influence = 1
+			reasons_to_elect = 15
+			max_absolutism = 5
+		}
+	}
+	tier_3 = {
+		upgrade_time = { months = 480 }
+		cost_to_upgrade = { factor = 2500 }
+		province_modifiers = {
+			tax_income = 24
+			local_tax_modifier = 0.5
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+			max_absolutism_effect = 0.1
+			papal_influence = 1
+			reasons_to_elect = 25
+			max_absolutism = 10
+			cavalry_cost = -0.1
+			improve_relation_modifier = 0.2
+			diplomatic_reputation = 1
+			army_tradition_from_battle = 0.5
+			culture_conversion_cost = -0.15
+			culture_conversion_time = -0.15
+		}
+
+		#Lotharingia
+	}
+}

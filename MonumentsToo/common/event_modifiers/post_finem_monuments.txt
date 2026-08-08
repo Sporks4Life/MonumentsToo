@@ -1,0 +1,14 @@
+#This file is for the temporary effects granted by some monuments.
+
+pf_serenza_city_boom_1 = {
+	local_tax_modifier = 0.25
+	local_production_efficiency = 0.25
+}
+pf_serenza_city_boom_2 = {
+	province_trade_power_modifier = 0.15
+	trade_value_modifier = 0.25
+}
+pf_serenza_city_boom_3 = {
+	local_state_maintenance_modifier = -0.50
+	local_unrest = -3
+}

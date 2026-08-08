@@ -1,0 +1,962 @@
+spriteTypes = {
+
+####################
+#Event Pictures
+####################
+
+	spriteType = {
+		name = "THE_VAULTHOLD_eventPicture"
+		texturefile = "gfx/event_pictures/THE_VAULTHOLD_eventPicture.dds"
+	}
+
+####################
+#Western Dwarovar
+####################
+
+	spriteType = {
+        name = "GFX_great_project_kronium_throne"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_kronium_throne.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_great_project_amlharaz_assembly"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_amlharaz_assembly.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_fortress_of_verkal_vazkron"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_fortress_of_verkal_vazkron.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_hall_of_the_ancestors"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_hall_of_the_ancestors.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_mithradhum_academy"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_mithradhum_academy.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_kozenad_brothel"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_kozenad_brothel.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_great_project_er_natvir_railyard"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_er_natvir_railyard.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_vazhatun_observatory"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_vazhatun_observatory.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_krakdhumvror_hold"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_krakdhumvror_hold.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_ramvault_mines"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ramvault_mines.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_orlazam_food_silos"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_orlazam_food_silos.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_orldhum_estates"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_orldhum_estates.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_khugdihr_bank"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_khugdihr_bank.dds"
+    }
+	
+	spriteType = {
+        name = "GFX_great_project_jorkad_aqueduct"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_jorkad_aqueduct.dds"
+    }
+	
+	spriteType = {
+		name = "GFX_great_project_sedadhum_mining_settlement"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_sedadhum_mining_settlement.dds"
+    }
+
+####################
+#Serpentsreach
+####################
+
+	spriteType = {
+		name = "GFX_great_project_gor_burad_fireglass_forge"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gor_burad_fireglass_forge.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_verkal_skomdihr_warding_gate"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_verkal_skomdihr_warding_gate.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_arg_ordstun_great_clast_shafts"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_arg_ordstun_great_clast_shafts.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_shaztundihr_marble_gate"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_shaztundihr_marble_gate.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_ovdal_lodhum_tunnel_of_love"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ovdal_lodhum_tunnel_of_love.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_orlghelovar_great_waterfall"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_orlghelovar_great_waterfall.dds"
+	}
+	
+####################
+#Middle Dwarovar
+####################	
+	
+	spriteType = {
+		name = "GFX_great_project_verkal_gulan_golden_delve"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_verkal_gulan_golden_delve.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_seghdihr_home_of_the_seg_band"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_seghdihr_home_of_the_seg_band.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_hehodovar_school_of_architecture"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_hehodovar_school_of_architecture.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_gor_vazumbrog_the_vaulthold"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gor_vazumbrog_the_vaulthold.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_gor_ozumbrog_the_topaz_throne"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gor_ozumbrog_the_topaz_throne.dds"
+	}
+	
+####################
+#Tree of Stone
+####################
+
+	spriteType = {
+		name = "GFX_great_project_earthseed"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_earthseed.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_ovdal_kanzad_cannon_foundry"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ovdal_kanzad_cannon_foundry.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_grozumdhir_green_gate"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_grozumdhir_green_gate.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_great_project_ovdal_az_an_grand_lake_ballroom"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ovdal_az_an_grand_lake_ballroom.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_great_project_hul_as_krakazol_breweries"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_hul_as_krakazol_breweries.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_grozumdhir_green_gate"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_grozumdhir_green_gate.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_rubyhold_academy"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_rubyhold_academy.dds"
+	}
+
+####################
+#Jade Mines
+####################
+
+	spriteType = {
+		name = "GFX_great_project_tuwad_dhumakon_gardens"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_tuwad_dhumakon_gardens.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_gronstunad_trade_halls"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gronstunad_trade_halls.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_verkal_dromak_mage_academy"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_verkal_dromak_mage_academy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_vurdriz_andriz_bastion"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_vurdriz_andriz_bastion.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_emerald_spire"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_emerald_spire.dds"
+	}
+
+####################
+#Not In Serpentspine
+####################
+	
+	spriteType = {
+		name = "GFX_great_project_marrhold_gate_to_the_serpentspine"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_marrhold_gate_to_the_serpentspine.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_ovdal_tungr_port_hold"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ovdal_tungr_port_hold.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_verkal_ozovar_phokhao_citadel"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_verkal_ozovar_phokhao_citadel.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_great_project_silverforge_strongbellow_academy"	
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_silverforge_strongbellow_academy.dds"
+	}
+
+	####################
+#Event Pictures
+####################
+
+	spriteType = {
+		name = "HAMMERHOME_ARTIFICERS_eventPicture"
+		texturefile = "gfx/event_pictures/HAMMERHOME_ARTIFICERS_eventPicture.dds"
+	}
+
+	spriteType = {
+		name = "NIMSCODD_ARTIFICERS_eventPicture"
+		texturefile = "gfx/event_pictures/NIMSCODD_ARTIFICERS_eventPicture.dds"
+	}
+	
+	spriteType = {
+		name = "GIBERD_ARTIFICERS_eventPicture"
+		texturefile = "gfx/event_pictures/GIBERD_ARTIFICERS_eventPicture.dds"
+	}
+
+
+####################
+#Alenic Frontier
+####################
+
+spriteType = {
+        name = "GFX_great_project_freecestir_mustering_grounds"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_freecestir_mustering_grounds.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_gawed_castle_gaweton"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gawed_castle_gaweton.dds"
+    }
+
+####################
+#Alenic Reach
+####################
+
+spriteType = {
+        name = "GFX_great_project_bayvic_grandest_city_of_the_reach"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_bayvic_grandest_city_of_the_reach.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_celmaldor_icewind_palace_of_commerce"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_celmaldor_icewind_palace_of_commerce.dds"
+    }
+
+####################
+#Businor
+####################
+
+spriteType = {
+        name = "GFX_great_project_eborthil_toref_citadel"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_eborthil_toref_citadel.dds"
+    }
+
+####################
+#Dalr
+####################
+
+spriteType = {
+        name = "GFX_great_project_bjarnrik_staple_port_of_konungrhavn"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_bjarnrik_staple_port_of_konungrhavn.dds"
+    }
+
+####################
+#Damescrown
+####################
+
+spriteType = {
+        name = "GFX_great_project_damescrown_grand_exchange"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_damescrown_grand_exchange.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_beepeck_the_largest_small_city"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_beepeck_the_largest_small_city.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_ara_temple"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ara_temple.dds"
+    }
+
+####################
+#Daravan's Folly
+####################
+
+spriteType = {
+        name = "GFX_great_project_nathalaire_city_of_pirates"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_nathalaire_city_of_pirates.dds"
+    }
+
+####################
+#Dragon Coast
+####################
+
+spriteType = {
+		name = "GFX_great_project_nimscodd_academy"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_nimscodd_academy.dds"
+	}
+
+spriteType = {
+        name = "GFX_great_project_portnamm_portroy_merchants_guild"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_portnamm_portroy_merchants_guild.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_kobildzan_kobildzex_guild_of_trapsmiths"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_kobildzan_kobildzex_guild_of_trapsmiths.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_the_dragonhoard"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_the_dragonhoard.dds"
+    }
+####################
+#East Dameshead
+####################
+
+spriteType = {
+        name = "GFX_great_project_anbenncost_imperial_palace"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_anbenncost_imperial_palace.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_moonhaven_port_munas"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_moonhaven_port_munas.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_silvelar_silver_spires"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_silvelar_silver_spires.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_menibor_hall_of_the_gallant"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_menibor_hall_of_the_gallant.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_damish_temple_moonmount_library"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_damish_temple_moonmount_library.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_damish_temple_temple_of_the_highest_moon"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_damish_temple_temple_of_the_highest_moon.dds"
+    }
+
+####################
+#Esmaria
+####################
+
+	spriteType = {
+        name = "GFX_great_project_telgeir_vanbury_steel_foundry"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_telgeir_vanbury_steel_foundry.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_giberd_academy_of_engineering"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_giberd_academy_of_engineering.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_temple_of_ryala"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_temple_of_ryala.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_konwell_the_imperial_archives"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_konwell_the_imperial_archives.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_seinathil_institute_of_song"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_seinathil_institute_of_song.dds"
+    }
+	
+####################
+#Forlorn Vale
+####################
+
+spriteType = {
+        name = "GFX_great_project_ibevar_temple_of_munas"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ibevar_temple_of_munas.dds"
+    }
+
+####################
+#Gerudian Coast
+####################
+
+	spriteType = {
+        name = "GFX_great_project_urviksten_ebonsteel_armory"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_urviksten_ebonsteel_armory.dds"
+    }
+
+####################
+#Inner Castanor
+####################
+
+spriteType = {
+        name = "GFX_great_project_hammerhome_artificers_guild"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_hammerhome_artificers_guild.dds"
+    }
+
+spriteType = {
+		name = "GFX_great_project_draculas_throne"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_draculas_throne.dds"
+	}
+
+####################
+#Lencenor
+####################
+
+spriteType = {
+        name = "GFX_great_project_lorentaine_mage_academy"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_lorentaine_mage_academy.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_lorent_new_adea_naval_school"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_lorent_new_adea_naval_school.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_deranne_westport_gateway_to_aelantir"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_deranne_westport_gateway_to_aelantir.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_minara_temple"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_minara_temple.dds"
+    }
+
+####################
+#Not Cannorian
+####################
+
+spriteType = {
+        name = "GFX_great_project_koroshesh_grain_port"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_koroshesh_grain_port.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_zornartakel_naval_harbor"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_zornartakel_naval_harbor.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_deshak_temple_of_the_elements"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_deshak_temple_of_the_elements.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_aquatbar_great_library"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_aquatbar_great_library.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_ekha_harbor"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ekha_harbor.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_dasmati_halls_of_reverence"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_dasmati_halls_of_reverence.dds"
+    }	
+
+####################
+#South Castanor
+####################
+
+spriteType = {
+        name = "GFX_great_project_marrhold_the_feather_academy"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_marrhold_the_feather_academy.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_esthili_academy_of_magic"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_esthili_academy_of_magic.dds"
+    }
+
+spriteType = {
+		name = "GFX_great_project_bladeskeep"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_bladeskeep.dds"
+	}
+
+####################
+#The Borders
+####################
+
+spriteType = {
+        name = "GFX_great_project_sorncell_deepwater_harbor"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_sorncell_deepwater_harbor.dds"
+    }
+
+####################
+#Western Castanor
+####################
+
+spriteType = {
+        name = "GFX_great_project_ancardia_escanni_academy_of_war"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ancardia_escanni_academy_of_war.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_adenica_longlance_knights_academy"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_adenica_longlance_knights_academy.dds"
+    }
+
+####################
+#West Dameshead
+####################
+
+spriteType = {
+        name = "GFX_great_project_neckcliffe_the_imperial_dockyard"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_neckcliffe_the_imperial_dockyard.dds"
+    }
+
+	####################
+#Event Pictures
+####################
+
+	spriteType = {
+		name = "HEIYUKCHENG_eventPicture"
+		texturefile = "gfx/event_pictures/HEIYUKCHENG_eventPicture.dds"
+	}
+	spriteType = {
+		name = "HOUSE_OF_FIRE_AND_WATER_eventPicture"
+		texturefile = "gfx/event_pictures/HOUSE_OF_FIRE_AND_WATER_eventPicture.dds"
+	}
+
+####################
+#Aelantir
+####################
+spriteType = {
+        name = "GFX_great_project_malacnar_city_of_warriors"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_malacnar_city_of_warriors.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_vels_bacar_scol_mecynn"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_vels_bacar_scol_mecynn.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_grebniesth_hedge_gardens"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_grebniesth_hedge_gardens.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_orenkoraim_nakar_koraim"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_orenkoraim_nakar_koraim.dds"
+    }
+	
+spriteType = {
+		name = "GFX_great_project_atlantis"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_atlantis.dds"
+	}
+
+####################
+#Bomdan
+####################
+
+spriteType = {
+        name = "GFX_great_project_prukakhin_bazaar_of_blood_and_ivory"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_prukakhin_bazaar_of_blood_and_ivory.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_phaethmen_di_phaemruk_shipyard_district"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_phaethmen_di_phaemruk_shipyard_district.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_phaethmen_di_the_saccharine_garden"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_phaethmen_di_the_saccharine_garden.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_lapnam_amrik_weapon_market"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_lapnam_amrik_weapon_market.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_lapnam_amrik_teplinbasiet_arena"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_lapnam_amrik_teplinbasiet_arena.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_lapnam_amrik_khram_ptaa_national_academy"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_lapnam_amrik_khram_ptaa_national_academy.dds"
+    }
+	
+####################
+#Bulwar
+####################
+
+	spriteType = {
+		name = "GFX_great_project_temple_of_surael"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_temple_of_surael.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_eranils_oddities"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_eranils_oddities.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_stone_palace"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ellora_caves.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_moon_mountains"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_moon_mountains.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_port_emperor"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_port_emperor.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_mountain_of_clear_sight"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_mountain_of_clear_sight.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_sun_dial"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_sun_dial.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_temple_sun"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_temple_sun.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_bazaar_brasan"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_bazaar_brasan.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_fortress_azka_sur"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_ait_benhaddou.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_fortress_azka_szel"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_bam_citadel.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_hanging_gardens"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_hanging_gardens.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_pyramids_of_khet"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_pyramids_of_khet.dds"
+	}
+
+####################
+#Demon Hills
+####################
+
+spriteType = {
+        name = "GFX_great_project_azjakuma_shinukhorchi_the_highest_fire"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_azjakuma_shinukhorchi_the_highest_fire.dds"
+    }
+spriteType = {
+        name = "GFX_great_project_azjakuma_ajgriijarul_the_bright_claw"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_azjakuma_ajgriijarul_the_bright_claw.dds"
+    }
+spriteType = {
+        name = "GFX_great_project_azjakuma_chumijemoya_the_silent_mist"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_azjakuma_chumijemoya_the_silent_mist.dds"
+    }
+spriteType = {
+        name = "GFX_great_project_azkajuma_kabiurgarko_the_golden_gates"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_azkajuma_kabiurgarko_the_golden_gates.dds"
+    }
+spriteType = {
+        name = "GFX_great_project_hubao_the_tiger_fortress"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_hubao_the_tiger_fortress.dds"
+    }
+
+####################
+#Kheionai
+####################
+
+	spriteType = {
+		name = "GFX_great_project_warded_city_deg"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_warded_city.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_warded_city_orm"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_warded_city.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_warded_city_khe"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_warded_city.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_warded_city_lok"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_warded_city.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_warded_city_okt"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_warded_city.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_warded_city_arp"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_warded_city.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_wondrous_harbor"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_great_harbor.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_the_goliath"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_the_goliath.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_grand_library"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_grand_library.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_great_forge"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_great_forge.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_naval_school"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_naval_school.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_glassworks"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_glassworks.dds"
+	}
+
+#Eordan
+	spriteType = {
+		name = "GFX_great_project_gift_of_spring"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gift_of_spring.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_gift_of_summer"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gift_of_summer.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_gift_of_autumn"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gift_of_autumn.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_gift_of_winter"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gift_of_winter.dds"
+	}
+
+####################
+#North Yanshen
+####################
+
+spriteType = {
+        name = "GFX_great_project_beikdugang_nanxin_naval_academy"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_beikdugang_nanxin_naval_academy.dds"
+    }
+	
+spriteType = {
+        name = "GFX_great_project_lanjinhui_lanjin_hall"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_lanjinhui_lanjin_hall.dds"
+    }
+
+####################
+#Upper Yanshen
+####################
+
+spriteType = {
+        name = "GFX_great_project_jinquiu_heiyukcheng_the_black_jade_citadel"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_jinquiu_heiyukcheng_the_black_jade_citadel.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_bianfang_huangpo_academy_of_war"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_bianfang_huangpo_academy_of_war.dds"
+    }
+	
+spriteType = {
+        name = "GFX_great_project_the_zhanying_of_szicheng"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_the_zhanying_of_szicheng.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_guhe_the_cheng_of_guhe"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_guhe_the_cheng_of_guhe.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_bianfang_vermillion_gate"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_bianfang_vermillion_gate.dds"
+    }
+
+
+####################
+#Thidnkai
+####################
+
+spriteType = {
+        name = "GFX_great_project_azkare_citadel_of_the_dawn"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_azkare_citadel_of_the_dawn.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_kudet_kai_danon_dungcam_mercenary_guild"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_kudet_kai_danon_dungcam_mercenary_guild.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_chien_binhrung_nha_nuhoanha_temple"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_chien_binhrung_nha_nuhoanha_temple.dds"
+    }
+	
+####################
+#Odheongu
+####################
+
+spriteType = {
+        name = "GFX_great_project_daengun_hajigaja_library"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_daengun_hajigaja_library.dds"
+    }
+	
+####################
+#Rahen
+####################
+
+	spriteType = {
+		name = "GFX_great_project_temple_mindanan"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_temple_mindanan.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_dye_market"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_dye_market.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_dhujati_headquarters"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_dhujati_headquarters.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_sarnihanpur_library"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_sarnihanpur_library.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_khamayodi_camp"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_khamayodi_camp.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_sheramvi_foundry"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_sheramvi_foundry.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_sardhasi_fields"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_sardhasi_fields.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_great_market_sramaya"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_great_market_sramaya.dds"
+	}
+	spriteType = {
+		name = "GFX_great_project_brass_palace"
+		texturefile = "gfx//interface//great_projects//anbennar_e//great_project_brass_palace.dds"
+	}
+
+####################
+#Xianjie
+####################
+	
+spriteType = {
+        name = "GFX_great_project_xiadao_liusibao"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_xiadao_liusibao.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_jilin_szienlou"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_jilin_szienlou.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_gundhaghidur_library_of_insight"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_gundhaghidur_library_of_insight.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_aoshan_hanging_temple"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_aoshan_hanging_temple.dds"
+    }
+
+####################
+#Yanshen Coast
+####################
+
+spriteType = {
+        name = "GFX_great_project_tianlou_jewel_of_yanshen"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_tianlou_jewel_of_yanshen.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_tianlou_xuezhefang_eunuch_academy"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_tianlou_xuezhefang_eunuch_academy.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_jiangdu_haoshitzi"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_jiangdu_haoshitzi.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_yinquan_the_conquerors_hotspring"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_yinquan_the_conquerors_hotspring.dds"
+    }
+
+spriteType = {
+        name = "GFX_great_project_luoyip_house_of_fire_and_water"	
+        texturefile = "gfx//interface//great_projects//anbennar_e//great_project_luoyip_house_of_fire_and_water.dds"
+    }
+
+
+}

@@ -1,0 +1,106 @@
+####################
+#Dalr
+####################
+#Staple Port of Konungrhavn (Bjarnrik)
+bjarnrik_staple_port_of_konungrhavn = {
+	start = 956
+	date = 01.01.01
+	time = {
+		months = 0
+	}
+	build_cost = 0
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = { has_province_flag = can_build-bjarnrik_staple_port_of_konungrhavn
+	}
+	on_built = {		
+	}
+	on_destroyed = {	
+	}
+	can_use_modifiers_trigger = {
+	}		
+	can_upgrade_trigger = {
+	}	
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+		}
+		country_modifiers = {	
+		}
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 500
+		}
+		province_modifiers = {
+			local_development_cost = -0.05
+			province_trade_power_value = 3
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+			range = 0.1
+			transport_attrition = -0.1
+		}
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+		cost_to_upgrade = {
+			factor = 1250
+		}
+		province_modifiers = {
+			local_development_cost = -0.1
+			province_trade_power_value = 5
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+			range = 0.2
+			transport_attrition = -0.2
+			ship_durability = 0.025
+		}
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		province_modifiers = {
+			local_development_cost = -0.15
+			province_trade_power_value = 10
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+			range = 0.33
+			transport_attrition = -0.33
+			ship_durability = 0.05
+		}
+		on_upgraded = {
+		}
+	}
+}

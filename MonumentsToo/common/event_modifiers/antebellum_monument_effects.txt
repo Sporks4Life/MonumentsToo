@@ -1,0 +1,20 @@
+#This file is for the temporary effects granted by some monuments.
+
+ab_hohenstaufen_ambition = {
+	ae_impact = -0.1
+}
+ab_pirate_raids = {
+	galley_power = 0.1
+}
+
+ab_blessing_of_the_thunderer1 = {
+	shock_damage = 0.1
+}
+
+ab_blessing_of_the_thunderer2 = {
+	shock_damage = 0.15
+}
+
+ab_blessing_of_the_thunderer3 = {
+	shock_damage = 0.2
+}

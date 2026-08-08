@@ -1,0 +1,20 @@
+﻿l_english:
+ randomize_projects.1.t:0 "Great Project Randomization Options"
+ randomize_projects.1.desc:0 "test"
+ randomize_projects.1.a:0 "Project Location Options"
+ randomize_projects.1.b:0 "Project Tier Options"
+ randomize_projects.1.c:0 "Exit and Finalize"
+ randomize_projects.1.e:0 "Exit"
+
+ randomize_projects.2.t:0 "Great Project Randomization Options"
+ randomize_projects.2.desc:0 "test"
+ randomize_projects.2.a:0 "Destroy all monuments"
+ randomize_projects.2.b:0 "Destroy all modded monuments"
+ randomize_projects.2.c:0 "Randomize all monuments"
+ randomize_projects.2.d:0 "Randomize all modded monuments"
+ randomize_projects.2.e:0 "Return to menu"
+
+ randomize_projects_decision_title:0 "Great Projects Options"
+ spawn_projects_decision_title:0 "Spawn Projects"
+ randomize_projects_tt1:0 "Opens event to randomize great project locations"
+ randomize_projects_tt2:0 "Opens event to change great project levels"
