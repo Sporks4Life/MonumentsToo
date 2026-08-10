@@ -17,7 +17,7 @@ imperial_gunnery_school = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -29,11 +29,7 @@ imperial_gunnery_school = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		AND = {
-			culture_group = imperial_group
-			province_is_or_accepts_culture = yes
-		}
+	build_trigger = { has_province_flag = can_build-imperial_gunnery_school
 	}
 
 	#what to do when it's built
@@ -45,17 +41,9 @@ imperial_gunnery_school = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		AND = {
-			culture_group = imperial_group
-			province_is_or_accepts_culture = yes
-		}
 	}
 	
 	can_upgrade_trigger = {
-		AND = {
-			culture_group = imperial_group
-			province_is_or_accepts_culture = yes
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -166,16 +154,12 @@ pfeildorf_wine_market = {
 	date = 01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-			AND = {
-				culture_group = imperial_group
-				province_is_or_accepts_culture = yes
-			}
+	build_trigger = { has_province_flag = can_build-pfeildorf_wine_market
 	}
 	
 	on_built = {
@@ -185,17 +169,9 @@ pfeildorf_wine_market = {
 	}
 
 	can_use_modifiers_trigger = {
-				AND = {
-				culture_group = imperial_group
-				province_is_or_accepts_culture = yes
-			}
 	}
 
 	can_upgrade_trigger = {
-				AND = {
-				culture_group = imperial_group
-				province_is_or_accepts_culture = yes
-			}
 	}
 
 	keep_trigger = {
@@ -285,27 +261,19 @@ grand_cauldron = {
 		months = 0
 	}
 	build_cost = 0
-	can_be_moved = no
+	can_be_moved = yes
 	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
-	build_trigger = {	
+	build_trigger = { has_province_flag = can_build-grand_cauldron
 	}
 	on_built = {		
 	}
 	on_destroyed = {		
 	}	
 	can_use_modifiers_trigger = {
-			AND = {
-				culture  = halfling
-				province_is_or_accepts_culture = yes
-			}
-		}
+	}
 	can_upgrade_trigger = {
-		AND = {
-			culture  = halfling
-			province_is_or_accepts_culture = yes
-		}
 	}
 	keep_trigger = {
 	}
@@ -406,15 +374,11 @@ imperial_palace = {
 		months = 0
 	}
 	build_cost = 0
-	can_be_moved = no
+	can_be_moved = yes
 	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
-		build_trigger = {
-			AND = {
-				culture_group = imperial_group
-				province_is_or_accepts_culture = yes
-			}
+	build_trigger = { has_province_flag = can_build-imperial_palace
 	}
 	
 	on_built = {
@@ -424,17 +388,9 @@ imperial_palace = {
 	}
 
 	can_use_modifiers_trigger = {
-				AND = {
-				culture_group = imperial_group
-				province_is_or_accepts_culture = yes
-			}
 	}
 
 	can_upgrade_trigger = {
-				AND = {
-				culture_group = imperial_group
-				province_is_or_accepts_culture = yes
-			}
 	}
 
 	keep_trigger = {
@@ -527,26 +483,11 @@ holy_temple_of_sigmar = {
 		months = 0
 	}
 	build_cost = 0
-	can_be_moved = no
+	can_be_moved = yes
 	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-holy_temple_of_sigmar
 	}
 	
 	on_built = {
@@ -556,39 +497,9 @@ holy_temple_of_sigmar = {
 	}
 
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 
 	keep_trigger = {
@@ -696,25 +607,16 @@ altdorf_college_of_mages = {
 		months = 0
 	}
 	build_cost = 0
-	can_be_moved = no
+	can_be_moved = yes
 	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 	on_built = {}
 	on_destroyed = {}
-	build_trigger = {}
+	build_trigger = { has_province_flag = can_build-altdorf_college_of_mages}
 	can_use_modifiers_trigger = {
-		AND = {
-			province_is_or_accepts_culture = yes
-				culture_group = imperial_group
-			}
 		}
 	can_upgrade_trigger = {
-		AND = {
-			province_is_or_accepts_culture = yes
-			culture_group = imperial_group
-
-		}
 	}	
 	keep_trigger = {}
 	tier_0 = {
@@ -743,17 +645,8 @@ altdorf_college_of_mages = {
 		}
 		country_modifiers = {
 			yearly_innovativeness = 0.12
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 		on_upgraded = {
-			owner = {
-				add_estate_loyalty = {
-					estate = estate_mages
-					loyalty = 5
-				}
-			}
 		}
 	}
 	tier_2 = {
@@ -771,17 +664,8 @@ altdorf_college_of_mages = {
 		}
 		country_modifiers = {
 			yearly_innovativeness = 0.24
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 2
 		}
 		on_upgraded = {
-			owner = {
-				add_estate_loyalty = {
-					estate = estate_mages
-					loyalty = 10
-				}
-			}
 			owner = {
 				define_general = {
 					name = "Balthasar Gelt"
@@ -811,17 +695,8 @@ altdorf_college_of_mages = {
 		}
 		country_modifiers = {
 			yearly_innovativeness = 0.36
-			mages_loyalty_modifier = 0.15
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 3
 		}
 		on_upgraded = {
-			owner = {
-				add_estate_loyalty = {
-					estate = estate_mages
-					loyalty = 15
-				}
-			}
 		}
 	}
 }
@@ -842,10 +717,10 @@ averburg = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 7
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 1
@@ -854,22 +729,7 @@ averburg = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-averburg
 	}
 
 	#what to do when it's built
@@ -882,40 +742,10 @@ averburg = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -1053,63 +883,18 @@ great_temple_of_taal_rhya = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
-	can_be_moved = no
+	build_cost = 0
+	can_be_moved = yes
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-great_temple_of_taal_rhya
 	}
 	on_built = {}
 	on_destroyed = {}
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 	keep_trigger = { }
 	tier_0 = {
@@ -1169,63 +954,18 @@ great_temple_ulric = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
-	can_be_moved = no
+	build_cost = 0
+	can_be_moved = yes
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-great_temple_ulric
 	}
 	on_built = {}
 	on_destroyed = {}
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 	keep_trigger = { }
 	tier_0 = {
@@ -1282,11 +1022,11 @@ suiddock_gp = {
 	start = 79 
 	date = 1.01.01
 	time = { months = 0 }
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = { }
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-suiddock_gp }
 	on_built = { }
 	on_destroyed = { }
 	can_use_modifiers_trigger = { }
@@ -1385,37 +1125,17 @@ bokha_palace_gp = {
 	start = 325
 	date = 1.01.01
 	time = { months = 0 }
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-		}
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-bokha_palace_gp
 	}
 	on_built = { }
 	on_destroyed = { }
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
 	}
 	can_upgrade_trigger = { 
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
 	}
 	keep_trigger = { }
 	tier_0 = {
@@ -1478,38 +1198,17 @@ citadel_of_praag_gp = {
 	start = 339
 	date = 1.01.01
 	time = { months = 0 }
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-citadel_of_praag_gp
 	}
 	on_built = { }
 	on_destroyed = { }
 	can_use_modifiers_trigger = { 
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
 	}
 	can_upgrade_trigger = { 
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
 	}
 	keep_trigger = { }
 	tier_0 = {
@@ -1574,38 +1273,17 @@ erengrad_port_gp = {
 	start = 332
 	date = 1.01.01
 	time = { months = 0 }
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-erengrad_port_gp
 	}
 	on_built = { }
 	on_destroyed = { }
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = kislevite_group
-				province_is_or_accepts_culture = yes
-			}
-
-		}
 	}
 	keep_trigger = { }
 	tier_0 = {
@@ -1687,7 +1365,7 @@ the_great_ogham = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1699,26 +1377,7 @@ the_great_ogham = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_the_old_faith_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = druidism }
-					province_is_or_accepts_religion = { religion = kislev_old_faith }
-					province_is_or_accepts_religion = { religion = dragon_cult }
-					owner = { secondary_religion_group = the_old_faith }
-					owner = { has_harmonized_with = the_old_faith }
-				}
-			}
-			owner = {
-				has_country_modifier = fimir_administration
-			}
-			owner = {
-				is_or_was_tag = { tag = B13 }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-the_great_ogham
 	}
 
 	#what to do when it's built
@@ -1730,45 +1389,9 @@ the_great_ogham = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_the_old_faith_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = druidism }
-					province_is_or_accepts_religion = { religion = kislev_old_faith }
-					province_is_or_accepts_religion = { religion = dragon_cult }
-					owner = { secondary_religion_group = the_old_faith }
-					owner = { has_harmonized_with = the_old_faith }
-				}
-			}
-			owner = {
-				has_country_modifier = fimir_administration
-			}
-			owner = {
-				is_or_was_tag = { tag = B13 }
-			}
-		}
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_the_old_faith_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = druidism }
-					province_is_or_accepts_religion = { religion = kislev_old_faith }
-					province_is_or_accepts_religion = { religion = dragon_cult }
-					owner = { secondary_religion_group = the_old_faith }
-					owner = { has_harmonized_with = the_old_faith }
-				}
-			}
-			owner = {
-				has_country_modifier = fimir_administration
-			}
-			owner = {
-				is_or_was_tag = { tag = B13 }
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -1876,7 +1499,7 @@ citadel_of_lead = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1888,27 +1511,7 @@ citadel_of_lead = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = khornate_religion }
-					province_is_or_accepts_religion = { religion = nurglite_religion }
-					province_is_or_accepts_religion = { religion = tzeentchian_religion }
-					province_is_or_accepts_religion = { religion = slaaneshi_religion }
-					province_is_or_accepts_religion = { religion = norscan }
-					province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-					province_is_or_accepts_religion = { religion = hashut }
-					province_is_or_accepts_religion = { religion = ouroboros }
-					owner = { secondary_religion_group = ruinous_powers_denominations }
-					owner = { has_harmonized_with = ruinous_powers_denominations }
-				}
-			}
-			owner = {
-				is_or_was_tag = { tag = B13 }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-citadel_of_lead
 	}
 
 	#what to do when it's built
@@ -1920,49 +1523,9 @@ citadel_of_lead = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = khornate_religion }
-					province_is_or_accepts_religion = { religion = nurglite_religion }
-					province_is_or_accepts_religion = { religion = tzeentchian_religion }
-					province_is_or_accepts_religion = { religion = slaaneshi_religion }
-					province_is_or_accepts_religion = { religion = norscan }
-					province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-					province_is_or_accepts_religion = { religion = hashut }
-					province_is_or_accepts_religion = { religion = ouroboros }
-					owner = { secondary_religion_group = ruinous_powers_denominations }
-					owner = { has_harmonized_with = ruinous_powers_denominations }
-				}
-			}
-			owner = {
-				is_or_was_tag = { tag = B13 }
-			}
-		}
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = khornate_religion }
-					province_is_or_accepts_religion = { religion = nurglite_religion }
-					province_is_or_accepts_religion = { religion = tzeentchian_religion }
-					province_is_or_accepts_religion = { religion = slaaneshi_religion }
-					province_is_or_accepts_religion = { religion = norscan }
-					province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-					province_is_or_accepts_religion = { religion = hashut }
-					province_is_or_accepts_religion = { religion = ouroboros }
-					owner = { secondary_religion_group = ruinous_powers_denominations }
-					owner = { has_harmonized_with = ruinous_powers_denominations }
-				}
-			}
-			owner = {
-				is_or_was_tag = { tag = B13 }
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2078,7 +1641,6 @@ citadel_of_lead = {
 			prestige = 0.5
 			max_absolutism = 10
 			max_revolutionary_zeal = 10
-			monthly_everchosen_favor = 0.01
 
 		}
 
@@ -2099,12 +1661,12 @@ bretonnian_vineyards = {
 	date =  01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 2
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-bretonnian_vineyards
 	}
 
 	on_built = {
@@ -2211,12 +1773,12 @@ bretonnian_vineyards = {
 	date =  01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-shipyards_of_languille
 	}
 
 	on_built = {
@@ -2324,13 +1886,12 @@ bretonnian_vineyards = {
 	date =  01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 2
 	type = monument
 
-	build_trigger = {
-		owner = { has_country_modifier = human_administration }
+	build_trigger = { has_province_flag = can_build-tournament_fields_of_bastonne
 	}
 
 	on_built = {
@@ -2340,11 +1901,9 @@ bretonnian_vineyards = {
 	}
 
 	can_use_modifiers_trigger = {
-		owner = { has_country_modifier = human_administration }
 	}
 
 	can_upgrade_trigger = {
-		owner = { has_country_modifier = human_administration }
 	}
 
 	keep_trigger = {
@@ -2445,19 +2004,12 @@ abbey_of_the_grail_companions = {
 	date =  01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = lady_of_the_lake
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = lady_of_the_lake } }
-		}
+	build_trigger = { has_province_flag = can_build-abbey_of_the_grail_companions
 	}
 
 	on_built = {
@@ -2467,23 +2019,9 @@ abbey_of_the_grail_companions = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = lady_of_the_lake
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = lady_of_the_lake } }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = lady_of_the_lake
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = lady_of_the_lake } }
-		}
 	}
 
 	keep_trigger = {
@@ -2587,20 +2125,12 @@ oak_of_ages = {
 	date =  01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
-
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = asrai_cadai
-			}
-			hidden_trigger = { owner = { has_harmonized_with = elven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = asrai_cadai } }
-		}
+	build_trigger = { has_province_flag = can_build-oak_of_ages
 
 	}
 
@@ -2611,23 +2141,9 @@ oak_of_ages = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = asrai_cadai
-			}
-			hidden_trigger = { owner = { has_harmonized_with = elven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = asrai_cadai } }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = asrai_cadai
-			}
-			hidden_trigger = { owner = { has_harmonized_with = elven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = asrai_cadai } }
-		}
 	}
 
 	keep_trigger = {
@@ -2715,16 +2231,12 @@ moonspring_glades = {
 	date =  01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
-		AND = {
-			culture_group = asrai_group
-			province_is_or_accepts_culture = yes
-		}
+	build_trigger = { has_province_flag = can_build-moonspring_glades
 	}
 
 	on_built = {
@@ -2734,17 +2246,9 @@ moonspring_glades = {
 	}
 
 	can_use_modifiers_trigger = {
-		AND = {
-			culture_group = asrai_group
-			province_is_or_accepts_culture = yes
-		}
 	}
 
 	can_upgrade_trigger = {
-		AND = {
-			culture_group = asrai_group
-			province_is_or_accepts_culture = yes
-		}
 	}
 
 	keep_trigger = {
@@ -2850,19 +2354,12 @@ kings_glade = {
 	date =  01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = asrai_cadai
-			}
-			hidden_trigger = { owner = { has_harmonized_with = elven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = asrai_cadai } }
-		}
+	build_trigger = { has_province_flag = can_build-kings_glade
 	}
 
 	on_built = {
@@ -2872,23 +2369,9 @@ kings_glade = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = asrai_cadai
-			}
-			hidden_trigger = { owner = { has_harmonized_with = elven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = asrai_cadai } }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = asrai_cadai
-			}
-			hidden_trigger = { owner = { has_harmonized_with = elven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = asrai_cadai } }
-		}
 	}
 
 	keep_trigger = {
@@ -3007,7 +2490,7 @@ bells_of_luccini = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-bells_of_luccini
 	}
 
 	#what to do when it's built
@@ -3179,7 +2662,7 @@ cathedra_of_myrmidia = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3191,14 +2674,7 @@ cathedra_of_myrmidia = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = myrmidia
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = myrmidia } }
-		}
+	build_trigger = { has_province_flag = can_build-cathedra_of_myrmidia
 	}
 
 	#what to do when it's built
@@ -3211,24 +2687,10 @@ cathedra_of_myrmidia = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = myrmidia
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = myrmidia } }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = myrmidia
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = myrmidia } }
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -3381,7 +2843,7 @@ the_reman_forum = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3393,14 +2855,7 @@ the_reman_forum = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			culture_group = estalian_group
-			culture_group = bretonnian_group
-			culture_group = tilean_group
-			culture_group = imperial_group
-		}
-		province_is_or_accepts_culture = yes
+	build_trigger = { has_province_flag = can_build-the_reman_forum
 	}
 
 	#what to do when it's built
@@ -3413,24 +2868,10 @@ the_reman_forum = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			culture_group = estalian_group
-			culture_group = bretonnian_group
-			culture_group = tilean_group
-			culture_group = imperial_group
-		}
-		province_is_or_accepts_culture = yes
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			culture_group = estalian_group
-			culture_group = bretonnian_group
-			culture_group = tilean_group
-			culture_group = imperial_group
-		}
-		province_is_or_accepts_culture = yes
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -3559,12 +3000,12 @@ the_estelian_citadel = {
 	date = 1420.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-the_estelian_citadel
 	}
 
 	on_built = {
@@ -3685,7 +3126,7 @@ old_dwarf_road = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3697,8 +3138,7 @@ old_dwarf_road = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-old_dwarf_road
 	}
 
 	#what to do when it's built
@@ -3864,7 +3304,7 @@ palazzo_della_virtu = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3876,8 +3316,7 @@ palazzo_della_virtu = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-palazzo_della_virtu
 	}
 
 	#what to do when it's built
@@ -4042,7 +3481,7 @@ alcazar_of_magritta = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4054,7 +3493,7 @@ alcazar_of_magritta = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-alcazar_of_magritta
 	}
 
 	#what to do when it's built
@@ -4211,12 +3650,12 @@ royal_university_of_bilbali = {
 	date = 1444.01.01 #1460.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-royal_university_of_bilbali
 	}
 
 	on_built = {
@@ -4326,10 +3765,10 @@ sagrada_hermandad_of_myrmidia = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 7
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 1
@@ -4338,22 +3777,7 @@ sagrada_hermandad_of_myrmidia = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-sagrada_hermandad_of_myrmidia
 	}
 
 	#what to do when it's built
@@ -4366,40 +3790,10 @@ sagrada_hermandad_of_myrmidia = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_old_world_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = lady_of_the_lake }
-				province_is_or_accepts_religion = { religion = myrmidia }
-				province_is_or_accepts_religion = { religion = ursun }
-				province_is_or_accepts_religion = { religion = cult_of_sigmar }
-				province_is_or_accepts_religion = { religion = cult_of_ulric_religion }
-				province_is_or_accepts_religion = { religion = cult_of_taal_religion }
-				province_is_or_accepts_religion = { religion = old_world_cults_religion }
-				province_is_or_accepts_religion = { religion = vampiric }
-				owner = { secondary_religion_group = old_world_denominations }
-				owner = { has_harmonized_with = old_world_denominations }
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -4549,7 +3943,7 @@ el_torre_del_sol = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4561,28 +3955,23 @@ el_torre_del_sol = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-el_torre_del_sol
 	}
 
 	#what to do when it's built
 	on_built = {
-		show_ambient_object = belem_tower 
 	}
 	
 	#what to do when it's destroyed
 	on_destroyed = {
-		hide_ambient_object = belem_tower 
 	}
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -4736,7 +4125,7 @@ barak_varr = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4748,28 +4137,23 @@ barak_varr = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-barak_varr
 	}
 
 	#what to do when it's built
 	on_built = {
-		show_ambient_object = ait_benhaddou 
 	}
 	
 	#what to do when it's destroyed
 	on_destroyed = {
-		hide_ambient_object = ait_benhaddou 
 	}
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -4905,12 +4289,12 @@ black_fire_pass = {
 	date = 1050.09.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 3
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-black_fire_pass
 	}
 
 	on_built = {
@@ -5022,12 +4406,12 @@ forest_of_gloom = {
 	date = 01.01.09
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-forest_of_gloom
 	}
 
 	on_built = {
@@ -5144,12 +4528,12 @@ blackcliff_bay = {
 	date = 1444.01.01	#1640.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-blackcliff_bay
 	}
 
 	on_built = {
@@ -5256,12 +4640,12 @@ mortensholm_marketplaces = {
 	date = 10.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 2
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-mortensholm_marketplaces
 	}
 
 	on_built = {
@@ -5365,29 +4749,12 @@ ancient_burial_mounds = { # Reskin of Monument to Old gods
 	date = 570.01.01
 	time = { months = 0 }
 	build_cost = 0
-	can_be_moved = no
+	can_be_moved = yes
 	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = norscan
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_the_old_faith_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = druidism }
-					province_is_or_accepts_religion = { religion = kislev_old_faith }
-					province_is_or_accepts_religion = { religion = dragon_cult }
-					owner = { secondary_religion_group = the_old_faith }
-					owner = { has_harmonized_with = the_old_faith }
-				}
-			}
-
-			hidden_trigger = { owner = { secondary_religion = norscan } }
-		}
+	build_trigger = { has_province_flag = can_build-ancient_burial_mounds
 	}
 
 	on_built = {}
@@ -5395,43 +4762,9 @@ ancient_burial_mounds = { # Reskin of Monument to Old gods
 	on_destroyed = {}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = norscan
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_the_old_faith_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = druidism }
-					province_is_or_accepts_religion = { religion = kislev_old_faith }
-					province_is_or_accepts_religion = { religion = dragon_cult }
-					owner = { secondary_religion_group = the_old_faith }
-					owner = { has_harmonized_with = the_old_faith }
-				}
-			}
-
-			hidden_trigger = { owner = { secondary_religion = norscan } }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = norscan
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_the_old_faith_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = druidism }
-					province_is_or_accepts_religion = { religion = kislev_old_faith }
-					province_is_or_accepts_religion = { religion = dragon_cult }
-					owner = { secondary_religion_group = the_old_faith }
-					owner = { has_harmonized_with = the_old_faith }
-				}
-			}
-
-			hidden_trigger = { owner = { secondary_religion = norscan } }
-		}
 	}
 
 	keep_trigger = {}
@@ -5564,12 +4897,12 @@ skjold_fjords = {
 	date = 1444.01.01	#1640.01.01
 	time = { months = 0	}
 	build_cost = 1
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-skjold_fjords
 	}
 
 	on_built = {
@@ -5675,18 +5008,12 @@ church_mermedus = {
 	date = 1444.01.01	#1640.01.01
 	time = { months = 0	}
 	build_cost = 1
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = norscan
-			}
-			hidden_trigger = { owner = { secondary_religion = norscan } }
-		}
+	build_trigger = { has_province_flag = can_build-church_mermedus
 	}
 
 	on_built = {
@@ -5697,22 +5024,10 @@ church_mermedus = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = norscan
-			}
-			hidden_trigger = { owner = { secondary_religion = norscan } }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = norscan
-			}
-			hidden_trigger = { owner = { secondary_religion = norscan } }
-		}
 	}
 
 	keep_trigger = {
@@ -5809,23 +5124,13 @@ gorge_of_damned = {
 	date = 570.01.01
 	time = { months = 0 }
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_the_old_faith_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = druidism }
-				province_is_or_accepts_religion = { religion = kislev_old_faith }
-				province_is_or_accepts_religion = { religion = dragon_cult }
-				owner = { secondary_religion_group = the_old_faith }
-				owner = { has_harmonized_with = the_old_faith }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-gorge_of_damned
 	}
 
 	on_built = {}
@@ -5833,30 +5138,10 @@ gorge_of_damned = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_the_old_faith_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = druidism }
-				province_is_or_accepts_religion = { religion = kislev_old_faith }
-				province_is_or_accepts_religion = { religion = dragon_cult }
-				owner = { secondary_religion_group = the_old_faith }
-				owner = { has_harmonized_with = the_old_faith }
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_the_old_faith_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = druidism }
-				province_is_or_accepts_religion = { religion = kislev_old_faith }
-				province_is_or_accepts_religion = { religion = dragon_cult }
-				owner = { secondary_religion_group = the_old_faith }
-				owner = { has_harmonized_with = the_old_faith }
-			}
-		}
 	}
 
 	keep_trigger = {}
@@ -5935,7 +5220,7 @@ uzkulak_caravan_stop = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -5947,8 +5232,7 @@ uzkulak_caravan_stop = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-uzkulak_caravan_stop
 	}
 
 	#what to do when it's built
@@ -5961,12 +5245,10 @@ uzkulak_caravan_stop = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -6117,7 +5399,7 @@ the_brazen_altar = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -6129,27 +5411,7 @@ the_brazen_altar = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
-
-		NOT = { owner = { religion = slaaneshi_religion } }
-		NOT = { owner = { religion = nurglite_religion } }
-		NOT = { owner = { religion = tzeentchian_religion } }
+	build_trigger = { has_province_flag = can_build-the_brazen_altar
 
 	}
 
@@ -6163,49 +5425,11 @@ the_brazen_altar = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
-
-		NOT = { owner = { religion = slaaneshi_religion } }
-		NOT = { owner = { religion = nurglite_religion } }
-		NOT = { owner = { religion = tzeentchian_religion } }
 
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
-
-		NOT = { owner = { religion = slaaneshi_religion } }
-		NOT = { owner = { religion = nurglite_religion } }
-		NOT = { owner = { religion = tzeentchian_religion } }
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -6359,7 +5583,7 @@ zanbaijin_fallen_city = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -6371,7 +5595,7 @@ zanbaijin_fallen_city = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-zanbaijin_fallen_city
 
 	}
 
@@ -6538,7 +5762,7 @@ the_inevitable_city = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -6550,22 +5774,7 @@ the_inevitable_city = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-the_inevitable_city
 	}
 
 	#what to do when it's built
@@ -6578,40 +5787,10 @@ the_inevitable_city = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -6735,7 +5914,6 @@ the_inevitable_city = {
 		#what modifiers are added to the country when we have this project here on this tier
 		country_modifiers = {
 			idea_cost = -0.15
-			monthly_everchosen_favor = 0.01
 			church_power_modifier = 0.15
 		}
 
@@ -6769,7 +5947,7 @@ council_of_thirteen = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -6781,14 +5959,7 @@ council_of_thirteen = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = horned_rat
-			}
-			hidden_trigger = { owner = { has_harmonized_with = skaven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = horned_rat } }
-		}
+	build_trigger = { has_province_flag = can_build-council_of_thirteen
 	}
 
 	#what to do when it's built
@@ -6801,24 +5972,10 @@ council_of_thirteen = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = horned_rat
-			}
-			hidden_trigger = { owner = { has_harmonized_with = skaven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = horned_rat } }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = horned_rat
-			}
-			hidden_trigger = { owner = { has_harmonized_with = skaven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = horned_rat } }
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -6959,19 +6116,12 @@ hellpit = {
 	date = 1050.09.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = horned_rat
-			}
-			hidden_trigger = { owner = { has_harmonized_with = skaven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = horned_rat } }
-		}
+	build_trigger = { has_province_flag = can_build-hellpit
 	}
 
 	on_built = {
@@ -6981,23 +6131,9 @@ hellpit = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = horned_rat
-			}
-			hidden_trigger = { owner = { has_harmonized_with = skaven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = horned_rat } }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = horned_rat
-			}
-			hidden_trigger = { owner = { has_harmonized_with = skaven_denominations } }
-			hidden_trigger = { owner = { secondary_religion = horned_rat } }
-		}
 	}
 
 	keep_trigger = {
@@ -7103,7 +6239,7 @@ under_alchemy_laboratories = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -7115,7 +6251,7 @@ under_alchemy_laboratories = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-under_alchemy_laboratories
 	}
 
 	#what to do when it's built
@@ -7269,13 +6405,12 @@ nest_of_corruption = {
 	date = 1444.01.01	#1454.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
-		owner = { has_country_modifier = skaven_military }
+	build_trigger = { has_province_flag = can_build-nest_of_corruption
 	}
 
 	on_built = {
@@ -7285,11 +6420,9 @@ nest_of_corruption = {
 	}
 
 	can_use_modifiers_trigger = {
-		owner = { has_country_modifier = skaven_military }
 	}
 
 	can_upgrade_trigger = {
-		owner = { has_country_modifier = skaven_military }
 	}
 
 	keep_trigger = {
@@ -7394,7 +6527,7 @@ castle_drakenhof = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -7406,14 +6539,7 @@ castle_drakenhof = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-		}
+	build_trigger = { has_province_flag = can_build-castle_drakenhof
 	}
 
 	#what to do when it's built
@@ -7425,23 +6551,9 @@ castle_drakenhof = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-		}
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -7553,11 +6665,11 @@ ungruvalk_canal = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-ungruvalk_canal
 	}
 	on_built = {
 	}
@@ -7673,22 +6785,19 @@ silver_pinnacle = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		NOT = { has_province_modifier = surface_dweller_underground }
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-silver_pinnacle
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		NOT = { has_province_modifier = surface_dweller_underground }
 	}
 	can_upgrade_trigger = {
-		NOT = { has_province_modifier = surface_dweller_underground }
 	}
 	keep_trigger = {
 	}

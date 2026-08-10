@@ -16,7 +16,7 @@ karaz_a_karak = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -28,7 +28,7 @@ karaz_a_karak = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-karaz_a_karak
 	}
 
 	#what to do when it's built
@@ -166,7 +166,7 @@ karak_eight_peaks_gp = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -178,7 +178,7 @@ karak_eight_peaks_gp = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-karak_eight_peaks_gp
 	}
 
 	#what to do when it's built
@@ -378,11 +378,11 @@ dwarven_mints = {
 	date = 1328.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
-	build_trigger = {}
+	build_trigger = { has_province_flag = can_build-dwarven_mints}
 	on_built = {}
 	on_destroyed = {}
 	can_use_modifiers_trigger = {}
@@ -494,7 +494,7 @@ black_crag = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -506,11 +506,7 @@ black_crag = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = dwarven_military }
-			owner = { has_country_modifier = orcish_military }
-		}
+	build_trigger = { has_province_flag = can_build-black_crag
 	}
 
 	#what to do when it's built
@@ -522,18 +518,10 @@ black_crag = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = dwarven_military }
-			owner = { has_country_modifier = orcish_military }
-		}
 
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = dwarven_military }
-			owner = { has_country_modifier = orcish_military }
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -648,7 +636,7 @@ orc_proving_pits = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -660,11 +648,7 @@ orc_proving_pits = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = orcish_administration }
-			owner = { has_country_modifier = orcish_military }
-		}
+	build_trigger = { has_province_flag = can_build-orc_proving_pits
 	}
 
 	#what to do when it's built
@@ -676,18 +660,10 @@ orc_proving_pits = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = orcish_administration }
-			owner = { has_country_modifier = orcish_military }
-		}
 
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = orcish_administration }
-			owner = { has_country_modifier = orcish_military }
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -789,12 +765,12 @@ mount_bloodhorn = {
 	date = 01.01.01	#1454.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-mount_bloodhorn
 	}
 
 	on_built = {
@@ -899,18 +875,11 @@ idol_of_gork = {
 	time = { months = 0	}
 	build_cost = 0
 	can_be_moved = yes
-	move_days_per_unit_distance = 10
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = gork_n_mork_religion
-			}
-			hidden_trigger = { owner = { has_harmonized_with = greenskin_denominations } }
-			hidden_trigger = { owner = { secondary_religion = gork_n_mork_religion } }
-		}
+	build_trigger = { has_province_flag = can_build-idol_of_gork
 	}
 
 	on_built = {
@@ -920,23 +889,9 @@ idol_of_gork = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = gork_n_mork_religion
-			}
-			hidden_trigger = { owner = { has_harmonized_with = greenskin_denominations } }
-			hidden_trigger = { owner = { secondary_religion = gork_n_mork_religion } }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = gork_n_mork_religion
-			}
-			hidden_trigger = { owner = { has_harmonized_with = greenskin_denominations } }
-			hidden_trigger = { owner = { secondary_religion = gork_n_mork_religion } }
-		}
 	}
 
 	keep_trigger = {
@@ -1026,12 +981,12 @@ offices_of_karak_azul = {
 	date = 1444.01.01	#1752.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-offices_of_karak_azul
 	}
 
 	on_built = {
@@ -1145,7 +1100,7 @@ harbor_of_lashiek = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1157,7 +1112,7 @@ harbor_of_lashiek = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-harbor_of_lashiek
 	}
 
 	#what to do when it's built
@@ -1271,12 +1226,12 @@ university_of_alshir = {
 	date = 100.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 2
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-university_of_alshir
 	}
 
 	on_built = {
@@ -1326,7 +1281,6 @@ university_of_alshir = {
 		country_modifiers = {
 			may_explore = yes
 			range = 0.25
-			mages_loyalty_modifier = 0.05
 		}
 		on_upgraded = {
 		}
@@ -1347,7 +1301,6 @@ university_of_alshir = {
 			may_explore = yes
 			range = 0.25
 			colonists = 1
-			mages_loyalty_modifier = 0.05
 		}
 		on_upgraded = {
 		}
@@ -1369,7 +1322,6 @@ university_of_alshir = {
 			range = 0.25
 			colonists = 1
 			colony_development_boost = 1
-			mages_loyalty_modifier = 0.1
 		}
 		on_upgraded = {
 		}
@@ -1405,7 +1357,7 @@ library_of_medes = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-library_of_medes
 	}
 
 	#what to do when it's built
@@ -1480,9 +1432,6 @@ library_of_medes = {
 		country_modifiers = {
 			culture_conversion_cost = -0.1
 			global_missionary_strength = 0.01
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 
 		#what effects happen when this tier is achieved
@@ -1514,9 +1463,6 @@ library_of_medes = {
 			culture_conversion_cost = -0.10
 			global_missionary_strength = 0.01
 			missionaries = 1
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 
 		#what effects happen when this tier is achieved
@@ -1549,9 +1495,6 @@ library_of_medes = {
 			global_missionary_strength = 0.01
 			missionaries = 1
 			idea_cost = -0.05
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 2
 		}
 
 		#what effects happen when this tier is achieved
@@ -1567,14 +1510,12 @@ palace_of_the_wizard_caliph = {
 	date = 100.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 2
 	type = monument
 
-	build_trigger = {
-		culture_group = arabyan_group
-		province_is_or_accepts_culture = yes
+	build_trigger = { has_province_flag = can_build-palace_of_the_wizard_caliph
 	}
 
 	on_built = {
@@ -1584,13 +1525,9 @@ palace_of_the_wizard_caliph = {
 	}
 
 	can_use_modifiers_trigger = {
-		culture_group = arabyan_group
-		province_is_or_accepts_culture = yes
 	}
 
 	can_upgrade_trigger = {
-		culture_group = arabyan_group
-		province_is_or_accepts_culture = yes
 	}
 
 	keep_trigger = {
@@ -1626,9 +1563,6 @@ palace_of_the_wizard_caliph = {
 		}
 		country_modifiers = {
 			country_admin_power = 1
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 		on_upgraded = {
 		}
@@ -1643,9 +1577,6 @@ palace_of_the_wizard_caliph = {
 		}
 		province_modifiers = {
 			country_admin_power = 2
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 2
 		}
 		area_modifier = {
 		}
@@ -1668,9 +1599,6 @@ palace_of_the_wizard_caliph = {
 		}
 		country_modifiers = {
 			country_admin_power = 3
-			mages_loyalty_modifier = 0.15
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 3
 		}
 		on_upgraded = {
 		}
@@ -1683,20 +1611,12 @@ martek_pilgrimage = {
 	date = 100.01.01	#Ancient fortresses existed way earlier
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = the_one_faith
-			}
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = the_one_faith } }
-		}
+	build_trigger = { has_province_flag = can_build-martek_pilgrimage
 
 	}
 
@@ -1707,23 +1627,9 @@ martek_pilgrimage = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = the_one_faith
-			}
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = the_one_faith } }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = the_one_faith
-			}
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = the_one_faith } }
-		}
 	}
 
 	keep_trigger = {
@@ -1826,7 +1732,7 @@ bay_of_zlatlan = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1838,8 +1744,7 @@ bay_of_zlatlan = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-bay_of_zlatlan
 	}
 
 	#what to do when it's built
@@ -1852,12 +1757,10 @@ bay_of_zlatlan = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2005,7 +1908,7 @@ tomb_of_settra = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2017,7 +1920,7 @@ tomb_of_settra = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-tomb_of_settra
 	}
 
 	#what to do when it's built
@@ -2142,7 +2045,7 @@ black_pyramid_of_nagash = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2154,24 +2057,7 @@ black_pyramid_of_nagash = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-
-
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-black_pyramid_of_nagash
 	}
 
 	#what to do when it's built
@@ -2183,37 +2069,9 @@ black_pyramid_of_nagash = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2253,8 +2111,6 @@ black_pyramid_of_nagash = {
 			infantry_cost = -0.10
 			infantry_power = 0.05
 			global_unrest = 1
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
 		}
 		on_upgraded = {
 
@@ -2278,8 +2134,6 @@ black_pyramid_of_nagash = {
 			infantry_cost = -0.15
 			infantry_power = 0.10
 			global_unrest = 2
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
 		}
 		on_upgraded = {
 			
@@ -2305,8 +2159,6 @@ black_pyramid_of_nagash = {
 			infantry_power = 0.15
 			innovativeness_gain = 0.25
 			global_unrest = 3
-			mages_loyalty_modifier = 0.15
-#			mages_influence_modifier = 0.05
 		}
 		on_upgraded = {
 		}
@@ -2329,7 +2181,7 @@ great_necropolis_of_khemri = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2341,25 +2193,7 @@ great_necropolis_of_khemri = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-great_necropolis_of_khemri
 
 	}
 
@@ -2372,46 +2206,10 @@ great_necropolis_of_khemri = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
 
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2519,7 +2317,7 @@ mortuary_temple_of_quaph = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2531,25 +2329,7 @@ mortuary_temple_of_quaph = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-			
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-		}
+	build_trigger = { has_province_flag = can_build-mortuary_temple_of_quaph
 	}
 
 	#what to do when it's built
@@ -2561,45 +2341,9 @@ mortuary_temple_of_quaph = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-			
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-		}
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-			
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2703,7 +2447,7 @@ great_sphinx_of_numasis = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2715,7 +2459,7 @@ great_sphinx_of_numasis = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-great_sphinx_of_numasis
 	}
 
 	#what to do when it's built
@@ -2845,7 +2589,7 @@ oasis_of_the_gods = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2857,7 +2601,7 @@ oasis_of_the_gods = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-oasis_of_the_gods
 	}
 
 	#what to do when it's built
@@ -2979,7 +2723,7 @@ valley_of_kings = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2991,7 +2735,7 @@ valley_of_kings = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-valley_of_kings
 	}
 
 	#what to do when it's built
@@ -3116,7 +2860,7 @@ obelisk_of_eternity = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3128,25 +2872,7 @@ obelisk_of_eternity = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-obelisk_of_eternity
 
 	}
 
@@ -3159,45 +2885,9 @@ obelisk_of_eternity = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_arabyn_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = the_one_faith }
-					province_is_or_accepts_religion = { religion = nehekharan_pantheon }
-					province_is_or_accepts_religion = { religion = nagash_worship }
-					owner = { secondary_religion_group = arabyn_denominations }
-					owner = { has_harmonized_with = arabyn_denominations }
-				}
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -3302,7 +2992,7 @@ colossus_of_zandri = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3314,7 +3004,7 @@ colossus_of_zandri = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-colossus_of_zandri
 	}
 
 	#what to do when it's built
@@ -3465,7 +3155,7 @@ crater_ritual_site = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3477,15 +3167,7 @@ crater_ritual_site = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-		}
+	build_trigger = { has_province_flag = can_build-crater_ritual_site
 	}
 
 	#what to do when it's built
@@ -3497,25 +3179,9 @@ crater_ritual_site = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-		}
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = nehekharan_group
-				province_is_or_accepts_culture = yes
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -3622,7 +3288,7 @@ palace_of_mourkain = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3634,15 +3300,7 @@ palace_of_mourkain = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = strigany_group
-				province_is_or_accepts_culture = yes
-			}
-		}
+	build_trigger = { has_province_flag = can_build-palace_of_mourkain
 	}
 
 	#what to do when it's built
@@ -3654,26 +3312,10 @@ palace_of_mourkain = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = strigany_group
-				province_is_or_accepts_culture = yes
-			}
-		}
 
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = undead_military }
-			AND = {
-				culture_group = strigany_group
-				province_is_or_accepts_culture = yes
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?

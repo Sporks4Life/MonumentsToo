@@ -6,31 +6,19 @@ the_maelstrom = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		owner = {
-			has_country_modifier = undead_administration	
-		}
-		is_capital = yes
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-the_maelstrom
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		owner = {
-			has_country_modifier = undead_administration	
-		}
-		is_capital = yes
 	}
 	can_upgrade_trigger = {
-		owner = {
-			has_country_modifier = undead_administration	
-		}
-		is_capital = yes
 	}
 	keep_trigger = {
 	}
@@ -163,37 +151,19 @@ galleons_graveyard_gp = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		owner = {
-			has_country_modifier = undead_administration
-			has_faction = pr_buccaneers
-			has_faction = pr_smugglers
-			has_faction = pr_captains
-		}
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-galleons_graveyard_gp
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		owner = {
-			has_country_modifier = undead_administration
-			has_faction = pr_buccaneers
-			has_faction = pr_smugglers
-			has_faction = pr_captains
-		}
 	}
 	can_upgrade_trigger = {
-		owner = {
-			has_country_modifier = undead_administration
-			has_faction = pr_buccaneers
-			has_faction = pr_smugglers
-			has_faction = pr_captains
-		}
 	}
 	keep_trigger = {
 	}
@@ -314,37 +284,19 @@ noctilus_training_grounds = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		owner = {
-			has_country_modifier = undead_administration
-			has_faction = pr_buccaneers
-			has_faction = pr_smugglers
-			has_faction = pr_captains
-		}
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-noctilus_training_grounds
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		owner = {
-			has_country_modifier = undead_administration
-			has_faction = pr_buccaneers
-			has_faction = pr_smugglers
-			has_faction = pr_captains
-		}
 	}
 	can_upgrade_trigger = {
-		owner = {
-			has_country_modifier = undead_administration
-			has_faction = pr_buccaneers
-			has_faction = pr_smugglers
-			has_faction = pr_captains
-		}
 	}
 	keep_trigger = {
 	}
@@ -442,35 +394,19 @@ gp_court_of_the_phoenix_king = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 2
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_court_of_the_phoenix_king
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -559,11 +495,11 @@ gp_court_of_the_everqueen = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_court_of_the_everqueen
 	}
 	on_built = {
 	}
@@ -666,35 +602,19 @@ gp_white_tower_of_hoeth = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_white_tower_of_hoeth
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -730,9 +650,6 @@ gp_white_tower_of_hoeth = {
 		}
 		country_modifiers = {
 			yearly_innovativeness = 0.12
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 		on_upgraded = {
 		}
@@ -752,9 +669,6 @@ gp_white_tower_of_hoeth = {
 		}
 		country_modifiers = {
 			yearly_innovativeness = 0.24
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 2
 		}
 		on_upgraded = {
 		}
@@ -775,9 +689,6 @@ gp_white_tower_of_hoeth = {
 		}
 		country_modifiers = {
 			yearly_innovativeness = 0.36
-			mages_loyalty_modifier = 0.15
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 3
 		}
 		on_upgraded = {
 		}
@@ -790,11 +701,11 @@ gp_amphitheatre_of_yvresse = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_amphitheatre_of_yvresse
 	}
 	on_built = {
 	}
@@ -895,35 +806,19 @@ gp_black_citadel_of_anlec = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_black_citadel_of_anlec
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -1016,35 +911,19 @@ gp_hall_of_charioteers = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_hall_of_charioteers
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -1141,11 +1020,11 @@ gp_gates_of_lothern = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_gates_of_lothern
 	}
 	on_built = {
 	}
@@ -1247,11 +1126,11 @@ gp_hall_of_dragons = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_hall_of_dragons
 	}
 	on_built = {
 	}
@@ -1359,11 +1238,11 @@ gp_royal_ellyrian_stables = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_royal_ellyrian_stables
 	}
 	on_built = {
 	}
@@ -1462,11 +1341,11 @@ gp_ancient_subterranean_palace = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_ancient_subterranean_palace
 	}
 	on_built = {
 	}
@@ -1570,11 +1449,11 @@ gp_white_lion_hunting_grounds = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_white_lion_hunting_grounds
 	}
 	on_built = {
 	}
@@ -1677,22 +1556,19 @@ gp_great_vortex = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 3
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		owner = { NOT = { religion_group = ruinous_powers_denominations } }
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_great_vortex
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		owner = { NOT = { religion_group = ruinous_powers_denominations } }
 	}
 	can_upgrade_trigger = {
-		owner = { NOT = { religion_group = ruinous_powers_denominations } }
 	}
 	keep_trigger = {
 	}
@@ -1786,31 +1662,19 @@ gp_great_vortex_corrupted = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 3
 	type = monument
-	can_be_moved = no
-	build_trigger = {
-		OR = {
-			owner = { religion_group = ruinous_powers_denominations }
-			hidden_trigger = { owner = { secondary_religion_group = ruinous_powers_denominations } } 
-		}
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-gp_great_vortex_corrupted
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { religion_group = ruinous_powers_denominations }
-			hidden_trigger = { owner = { secondary_religion_group = ruinous_powers_denominations } } 
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = { religion_group = ruinous_powers_denominations }
-			hidden_trigger = { owner = { secondary_religion_group = ruinous_powers_denominations } } 
-		}
 	}
 	keep_trigger = {
 	}
@@ -1846,7 +1710,6 @@ gp_great_vortex_corrupted = {
 		country_modifiers = {
 			global_unrest = 2
 			innovativeness_gain = 0.5
-			monthly_everchosen_favor = 0.05
 			global_missionary_strength = 0.05
 		}
 		on_upgraded = {
@@ -1866,7 +1729,6 @@ gp_great_vortex_corrupted = {
 		country_modifiers = {
 			global_unrest = 4
 			innovativeness_gain = 1.0
-			monthly_everchosen_favor = 0.10
 			global_missionary_strength = 0.10
 
 		}
@@ -1887,7 +1749,6 @@ gp_great_vortex_corrupted = {
 		country_modifiers = {
 			global_unrest = 6
 			innovativeness_gain = 1.5
-			monthly_everchosen_favor = 0.15
 			global_missionary_strength = 0.15
 		}
 		on_upgraded = {

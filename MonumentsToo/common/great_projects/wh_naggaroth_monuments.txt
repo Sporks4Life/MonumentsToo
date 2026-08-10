@@ -4,35 +4,19 @@ black_tower_of_malekith = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 2
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-black_tower_of_malekith
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -125,11 +109,11 @@ the_dark_crag = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-the_dark_crag
 	}
 	on_built = {
 	}
@@ -230,35 +214,19 @@ convent_of_sorcery = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 1
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-convent_of_sorcery
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -298,9 +266,6 @@ convent_of_sorcery = {
 		}
 		country_modifiers = {
 			advisor_pool = 1
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 		on_upgraded = {
 		}
@@ -323,9 +288,6 @@ convent_of_sorcery = {
 		}
 		country_modifiers = {
 			advisor_pool = 2
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 		on_upgraded = {
 		}
@@ -349,9 +311,6 @@ convent_of_sorcery = {
 		country_modifiers = {
 			innovativeness_gain = 0.25
 			advisor_pool = 3
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 2
 		}
 		on_upgraded = {
 		}
@@ -364,11 +323,11 @@ lairs_of_clar_karond = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-lairs_of_clar_karond
 	}
 	on_built = {
 	}
@@ -471,35 +430,19 @@ karond_kar = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-karond_kar
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -595,35 +538,19 @@ har_ganeth = {
 	time = {
 		months = 0
 	}
-	build_cost = 1000
+	build_cost = 0
 	starting_tier = 0
 	type = monument
-	can_be_moved = no
-	build_trigger = {
+	can_be_moved = yes
+	build_trigger = { has_province_flag = can_build-har_ganeth
 	}
 	on_built = {
 	}
 	on_destroyed = {
 	}
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	can_upgrade_trigger = {
-		OR = {
-			owner = {
-				has_country_modifier = elven_administration
-			}
-			owner = {
-				has_country_modifier = elven_military
-			}
-		}
 	}
 	keep_trigger = {
 	}
@@ -726,10 +653,10 @@ ashward_slave_pits = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 7
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 1
@@ -738,7 +665,7 @@ ashward_slave_pits = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-ashward_slave_pits
 	}
 
 	#what to do when it's built
@@ -889,12 +816,12 @@ witchwood_monument = {
 	date = 1050.09.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 2
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-witchwood_monument
 	}
 
 	on_built = {

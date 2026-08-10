@@ -19,7 +19,7 @@ tomb_of_khengai_khan = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -31,9 +31,7 @@ tomb_of_khengai_khan = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		culture_group = hobgoblin_group
-		province_is_or_accepts_culture = yes
+	build_trigger = { has_province_flag = can_build-tomb_of_khengai_khan
 	}
 
 	#what to do when it's built
@@ -46,14 +44,10 @@ tomb_of_khengai_khan = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		culture_group = hobgoblin_group
-		province_is_or_accepts_culture = yes
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		culture_group = hobgoblin_group
-		province_is_or_accepts_culture = yes
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -218,7 +212,7 @@ nippon_imperial_palaces = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -230,17 +224,15 @@ nippon_imperial_palaces = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-nippon_imperial_palaces
 	}
 
 	#what to do when it's built
 	on_built = {
-		show_ambient_object = sankin_kotai_palaces 
 	}
 	
 	#what to do when it's destroyed
 	on_destroyed = {
-		hide_ambient_object = sankin_kotai_palaces 
 	}
 
 	#can our country use it?
@@ -397,7 +389,7 @@ mount_jifu = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -409,7 +401,7 @@ mount_jifu = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-mount_jifu
 	}
 
 	#what to do when it's built
@@ -566,14 +558,12 @@ jade_tower = {
 	date = 1431.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
+	build_trigger = { has_province_flag = can_build-jade_tower
 	}
 
 	on_built = {
@@ -583,13 +573,9 @@ jade_tower = {
 	}
 
 	can_use_modifiers_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
 	}
 
 	can_upgrade_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
 	}
 
 	keep_trigger = {
@@ -685,12 +671,12 @@ shang_wu_river_district = {
 	date = 1250.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-shang_wu_river_district
 	}
 
 	on_built = {
@@ -791,12 +777,12 @@ mei_wan_port_city = {
 	date = 975.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-mei_wan_port_city
 	}
 
 	on_built = {
@@ -897,12 +883,12 @@ flaming_canals = {
 	date = 1100.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-flaming_canals
 	}
 
 	on_built = {
@@ -1006,12 +992,12 @@ jade_pillar_port = {
 	date = 1444.01.01	#1719.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-jade_pillar_port
 	}
 
 	on_built = {
@@ -1119,12 +1105,12 @@ infinite_libraries_of_tien_chi = {
 	date = 1444.01.01 #1460.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-infinite_libraries_of_tien_chi
 	}
 
 	on_built = {
@@ -1192,8 +1178,6 @@ infinite_libraries_of_tien_chi = {
 		country_modifiers = {
 			global_institution_spread = 0.2
 			embracement_cost = -0.1
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
 		}
 		on_upgraded = {
 		}
@@ -1214,8 +1198,6 @@ infinite_libraries_of_tien_chi = {
 			global_institution_spread = 0.3
 			embracement_cost = -0.1
 			idea_cost = -0.05
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
 		}
 		on_upgraded = {
 		}
@@ -1239,7 +1221,7 @@ pagoda_of_feng_pei = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1251,14 +1233,7 @@ pagoda_of_feng_pei = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = yin_yang
-			}
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
+	build_trigger = { has_province_flag = can_build-pagoda_of_feng_pei
 	}
 
 	#what to do when it's built
@@ -1273,24 +1248,10 @@ pagoda_of_feng_pei = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = yin_yang
-			}
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = yin_yang
-			}
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -1438,7 +1399,7 @@ theaters_of_the_monkey_court = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1450,7 +1411,7 @@ theaters_of_the_monkey_court = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-theaters_of_the_monkey_court
 	}
 
 	#what to do when it's built
@@ -1603,12 +1564,12 @@ port_of_fu_chow = {
 	date = 1420.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-port_of_fu_chow
 	}
 
 	on_built = {
@@ -1718,14 +1679,12 @@ great_tea_fields = {
 	date = 1250.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 2
 	type = monument
 
-	build_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
+	build_trigger = { has_province_flag = can_build-great_tea_fields
 	}
 
 	on_built = {
@@ -1735,13 +1694,9 @@ great_tea_fields = {
 	}
 
 	can_use_modifiers_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
 	}
 
 	can_upgrade_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
 	}
 
 	keep_trigger = {
@@ -1841,7 +1796,7 @@ jadeblooded_mage_academy = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1853,9 +1808,7 @@ jadeblooded_mage_academy = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
+	build_trigger = { has_province_flag = can_build-jadeblooded_mage_academy
 	}
 
 	#what to do when it's built
@@ -1868,14 +1821,10 @@ jadeblooded_mage_academy = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		culture_group = cathayan_cg
-		province_is_or_accepts_culture = yes
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -1933,9 +1882,6 @@ jadeblooded_mage_academy = {
 		#what modifiers are added to the country when we have this project here on this tier
 		country_modifiers = {
 			country_diplomatic_power = 1
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 
 		#what effects happen when this tier is achieved
@@ -1965,9 +1911,6 @@ jadeblooded_mage_academy = {
 		#what modifiers are added to the country when we have this project here on this tier
 		country_modifiers = {
 			country_diplomatic_power = 2
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 
 		#what effects happen when this tier is achieved
@@ -1997,9 +1940,6 @@ jadeblooded_mage_academy = {
 		#what modifiers are added to the country when we have this project here on this tier
 		country_modifiers = {
 			country_diplomatic_power = 3
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 2
 		}
 
 		#what effects happen when this tier is achieved
@@ -2026,7 +1966,7 @@ foundries_of_nan_gau = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2038,7 +1978,7 @@ foundries_of_nan_gau = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-foundries_of_nan_gau
 	}
 
 	#what to do when it's built
@@ -2203,7 +2143,7 @@ silk_road_nexus = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2215,8 +2155,7 @@ silk_road_nexus = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-silk_road_nexus
 	}
 
 	#what to do when it's built
@@ -2229,12 +2168,10 @@ silk_road_nexus = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2382,7 +2319,7 @@ temple_of_the_moon_empress = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2394,14 +2331,7 @@ temple_of_the_moon_empress = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = yin_yang
-			}
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
+	build_trigger = { has_province_flag = can_build-temple_of_the_moon_empress
 	}
 
 	#what to do when it's built
@@ -2414,24 +2344,10 @@ temple_of_the_moon_empress = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = yin_yang
-			}
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = yin_yang
-			}
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2581,10 +2497,10 @@ emperors_palace = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 6
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 3
@@ -2593,7 +2509,7 @@ emperors_palace = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {	
+	build_trigger = { has_province_flag = can_build-emperors_palace
 	}
 
 	#what to do when it's built
@@ -2770,10 +2686,10 @@ great_bastion = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 6
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 2
@@ -2782,7 +2698,7 @@ great_bastion = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {	
+	build_trigger = { has_province_flag = can_build-great_bastion
 	}
 
 	#what to do when it's built
@@ -2942,12 +2858,12 @@ fishguts_cove = {
 	date = 1444.01.01	#1640.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-fishguts_cove
 	}
 
 	on_built = {
@@ -3054,12 +2970,12 @@ ivory_pass = {
 	date = 01.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-ivory_pass
 	}
 
 	on_built = {
@@ -3172,7 +3088,7 @@ goldeater_mines = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3184,7 +3100,7 @@ goldeater_mines = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-goldeater_mines
 	}
 
 	#what to do when it's built
@@ -3304,7 +3220,7 @@ arena_of_the_mawbite_tribes = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3316,11 +3232,7 @@ arena_of_the_mawbite_tribes = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = ogre_administration }
-			owner = { has_country_modifier = ogre_military }
-		}
+	build_trigger = { has_province_flag = can_build-arena_of_the_mawbite_tribes
 	}
 
 	#what to do when it's built
@@ -3332,18 +3244,10 @@ arena_of_the_mawbite_tribes = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = ogre_administration }
-			owner = { has_country_modifier = ogre_military }
-		}
 
 	}
 	
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = ogre_administration }
-			owner = { has_country_modifier = ogre_military }
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -3460,7 +3364,7 @@ firemouth_volcano = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3472,11 +3376,7 @@ firemouth_volcano = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			owner = { has_country_modifier = ogre_administration }
-			owner = { has_country_modifier = ogre_military }
-		}
+	build_trigger = { has_province_flag = can_build-firemouth_volcano
 	}
 
 	#what to do when it's built
@@ -3489,18 +3389,10 @@ firemouth_volcano = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			owner = { has_country_modifier = ogre_administration }
-			owner = { has_country_modifier = ogre_military }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			owner = { has_country_modifier = ogre_administration }
-			owner = { has_country_modifier = ogre_military }
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -3642,7 +3534,7 @@ sky_titan_ruins = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3654,7 +3546,7 @@ sky_titan_ruins = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-sky_titan_ruins
 	}
 
 	#what to do when it's built
@@ -3821,7 +3713,7 @@ the_great_maw = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -3833,14 +3725,7 @@ the_great_maw = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = the_great_maw_religion
-			}
-			owner = { has_harmonized_with = ogre_denominations }
-			owner = { secondary_religion = the_great_maw_religion }
-		}
+	build_trigger = { has_province_flag = can_build-the_great_maw
 	}
 
 	#what to do when it's built
@@ -3853,24 +3738,10 @@ the_great_maw = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = the_great_maw_religion
-			}
-			owner = { has_harmonized_with = ogre_denominations }
-			owner = { secondary_religion = the_great_maw_religion }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = the_great_maw_religion
-			}
-			owner = { has_harmonized_with = ogre_denominations }
-			owner = { secondary_religion = the_great_maw_religion }
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -4027,7 +3898,7 @@ zharr_naggrund = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4039,8 +3910,7 @@ zharr_naggrund = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		owner = { capital = 810 }
+	build_trigger = { has_province_flag = can_build-zharr_naggrund
 	}
 
 	#what to do when it's built
@@ -4052,11 +3922,9 @@ zharr_naggrund = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		owner = { capital = 810 }
 	}
 	
 	can_upgrade_trigger = {
-		owner = { capital = 810 }
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -4186,7 +4054,7 @@ tower_of_gorgoth = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4198,7 +4066,7 @@ tower_of_gorgoth = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-tower_of_gorgoth
 	}
 
 	#what to do when it's built
@@ -4329,7 +4197,7 @@ gates_of_zharr = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4341,7 +4209,7 @@ gates_of_zharr = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-gates_of_zharr
 	}
 
 	#what to do when it's built
@@ -4471,7 +4339,7 @@ black_fortress = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4483,7 +4351,7 @@ black_fortress = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-black_fortress
 	}
 
 	#what to do when it's built
@@ -4612,7 +4480,7 @@ road_of_skulls = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4624,8 +4492,7 @@ road_of_skulls = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-road_of_skulls
 	}
 
 	#what to do when it's built
@@ -4787,7 +4654,7 @@ daemons_stump = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4799,7 +4666,7 @@ daemons_stump = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-daemons_stump
 	}
 
 	#what to do when it's built
@@ -4923,7 +4790,7 @@ tower_of_skulls = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -4935,22 +4802,7 @@ tower_of_skulls = {
 	type = monument
 	
 	#can we build it?
-	build_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
+	build_trigger = { has_province_flag = can_build-tower_of_skulls
 	}
 
 	#what to do when it's built
@@ -4962,39 +4814,9 @@ tower_of_skulls = {
 	}	
 	
 	can_use_modifiers_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
 	}
 	
 	can_upgrade_trigger = {
-		custom_trigger_tooltip = {
-			tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-			OR = {
-				province_is_or_accepts_religion = { religion = khornate_religion }
-				province_is_or_accepts_religion = { religion = nurglite_religion }
-				province_is_or_accepts_religion = { religion = tzeentchian_religion }
-				province_is_or_accepts_religion = { religion = slaaneshi_religion }
-				province_is_or_accepts_religion = { religion = norscan }
-				province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-				province_is_or_accepts_religion = { religion = hashut }
-				province_is_or_accepts_religion = { religion = ouroboros }
-				owner = { secondary_religion_group = ruinous_powers_denominations }
-				owner = { has_harmonized_with = ruinous_powers_denominations }
-			}
-		}
 	}
 	
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -5080,7 +4902,6 @@ tower_of_skulls = {
 			global_missionary_strength = 0.05
 			missionaries = 1
 			morale_damage = 0.025
-			monthly_everchosen_favor = 0.01
 		}
 		on_upgraded = {
 		}
@@ -5108,7 +4929,7 @@ temple_of_vaati_the_binder = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -5120,8 +4941,7 @@ temple_of_vaati_the_binder = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-temple_of_vaati_the_binder
 	}
 
 	#what to do when it's built
@@ -5134,12 +4954,10 @@ temple_of_vaati_the_binder = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -5286,7 +5104,7 @@ fortress_of_celestial_spears = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -5298,8 +5116,7 @@ fortress_of_celestial_spears = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-fortress_of_celestial_spears
 	}
 
 	#what to do when it's built
@@ -5312,12 +5129,10 @@ fortress_of_celestial_spears = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -5467,7 +5282,7 @@ pillars_of_dharasala = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -5479,7 +5294,7 @@ pillars_of_dharasala = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-pillars_of_dharasala
 	}
 
 	#what to do when it's built
@@ -5642,7 +5457,7 @@ garden_of_the_eternal_peace = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -5654,7 +5469,7 @@ garden_of_the_eternal_peace = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {		
+	build_trigger = { has_province_flag = can_build-garden_of_the_eternal_peace		
 	}
 
 	#what to do when it's built
@@ -5814,7 +5629,7 @@ grand_library_of_lashara = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -5826,7 +5641,7 @@ grand_library_of_lashara = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-grand_library_of_lashara
 	}
 
 	#what to do when it's built
@@ -5902,7 +5717,6 @@ grand_library_of_lashara = {
 		country_modifiers = {
 			development_cost = -0.02
 			global_missionary_strength =  0.005
-			mages_loyalty_modifier = 0.05
 		}
 
 		#what effects happen when this tier is achieved
@@ -5933,7 +5747,6 @@ grand_library_of_lashara = {
 		country_modifiers = {
 			development_cost = -0.05
 			global_missionary_strength = 0.01
-			mages_loyalty_modifier = 0.05
 		}
 
 		#what effects happen when this tier is achieved
@@ -5965,7 +5778,6 @@ grand_library_of_lashara = {
 			development_cost = -0.10
 			global_missionary_strength = 0.02
 			missionaries = 1
-			mages_loyalty_modifier = 0.05
 		}
 
 		#what effects happen when this tier is achieved
@@ -5991,7 +5803,7 @@ tower_of_kala_the_sage = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -6003,7 +5815,7 @@ tower_of_kala_the_sage = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-tower_of_kala_the_sage
 	}
 
 	#what to do when it's built
@@ -6169,10 +5981,10 @@ shrine_of_the_lotus_king = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 2
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 0
@@ -6181,7 +5993,7 @@ shrine_of_the_lotus_king = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-shrine_of_the_lotus_king
 
 	}
 
@@ -6347,10 +6159,10 @@ ziggurat_of_the_serpent_kings = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 10
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 1
@@ -6359,17 +6171,15 @@ ziggurat_of_the_serpent_kings = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-ziggurat_of_the_serpent_kings
 	}
 
 	#what to do when it's built
 	on_built = {
-		show_ambient_object = angkor_wat
 	}
 	
 	#what to do when it's destroyed
 	on_destroyed = {
-		hide_ambient_object = angkor_wat
 	}
 
 	#can our country use it?
@@ -6536,10 +6346,10 @@ temple_of_the_coiled_sun = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
-	move_days_per_unit_distance = 10
+	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
 	starting_tier = 0
@@ -6548,7 +6358,7 @@ temple_of_the_coiled_sun = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-temple_of_the_coiled_sun
 	}
 
 	#what to do when it's built
@@ -6713,7 +6523,7 @@ shadowfang_citadel = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -6725,8 +6535,7 @@ shadowfang_citadel = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		#anyone
+	build_trigger = { has_province_flag = can_build-shadowfang_citadel
 	}
 
 	#what to do when it's built
@@ -6739,12 +6548,10 @@ shadowfang_citadel = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		#anyone
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		#anyone
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -6891,7 +6698,7 @@ sacred_grove_of_zhaqlah = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -6903,17 +6710,15 @@ sacred_grove_of_zhaqlah = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-sacred_grove_of_zhaqlah
 	}
 
 	#what to do when it's built
 	on_built = {
-	#	show_ambient_object = pyramid_of_cheops 
 	}
 	
 	#what to do when it's destroyed
 	on_destroyed = {
-	#	hide_ambient_object = pyramid_of_cheops 
 	}
 
 	#can our country use it?
@@ -7062,7 +6867,7 @@ temple_of_the_great_dragon = {
 
 	build_cost = 0
 	
-	can_be_moved = no
+	can_be_moved = yes
 	
 	move_days_per_unit_distance = 1
 	
@@ -7070,7 +6875,7 @@ temple_of_the_great_dragon = {
 	
 	type = monument
 	
-	build_trigger = { }
+	build_trigger = { has_province_flag = can_build-temple_of_the_great_dragon }
 	on_built = { }
 	on_destroyed = { }	
 	
@@ -7188,7 +6993,7 @@ smoothscale_foreign_port = {
 
 	build_cost = 0
 	
-	can_be_moved = no
+	can_be_moved = yes
 	
 	move_days_per_unit_distance = 1
 	
@@ -7196,7 +7001,7 @@ smoothscale_foreign_port = {
 	
 	type = monument
 	
-	build_trigger = { }
+	build_trigger = { has_province_flag = can_build-smoothscale_foreign_port }
 	on_built = { }
 	on_destroyed = { }	
 	
@@ -7310,7 +7115,7 @@ resonate_gem_mines = {
 
 	build_cost = 0
 	
-	can_be_moved = no
+	can_be_moved = yes
 	
 	move_days_per_unit_distance = 1
 	
@@ -7318,7 +7123,7 @@ resonate_gem_mines = {
 	
 	type = monument
 	
-	build_trigger = { }
+	build_trigger = { has_province_flag = can_build-resonate_gem_mines }
 	on_built = { }
 	on_destroyed = { }	
 	
@@ -7368,13 +7173,6 @@ resonate_gem_mines = {
 			mercenary_cost = -0.10
 		}
 		on_upgraded = {
-			every_province = {
-				limit = {
-					region = dragon_isles_region
-					trade_goods = gems
-				}
-				add_base_production = 1
-			}
 		}
 	}
 	
@@ -7394,13 +7192,6 @@ resonate_gem_mines = {
 			mercenary_cost = -0.10
 		}
 		on_upgraded = {
-			every_province = {
-				limit = {
-					region = dragon_isles_region
-					trade_goods = gems
-				}
-				add_base_production = 1
-			}
 		}
 	}
 	
@@ -7424,13 +7215,6 @@ resonate_gem_mines = {
 			mercenary_cost = -0.15
 		}
 		on_upgraded = {
-			every_province = {
-				limit = {
-					region = dragon_isles_region
-					trade_goods = gems
-				}
-				add_base_production = 1
-			}
 		}
 	}
 }
@@ -7443,21 +7227,12 @@ cripple_peak_gp = {
 	date = 1100.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = nagash_worship
-			}
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = nagash_worship } }
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = war_modern_science }
-		}
+	build_trigger = { has_province_flag = can_build-cripple_peak_gp
 	}
 
 	on_built = {
@@ -7467,27 +7242,9 @@ cripple_peak_gp = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = nagash_worship
-			}
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = nagash_worship } }
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = war_modern_science }
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = {
-				religion = nagash_worship
-			}
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = nagash_worship } }
-			owner = { has_country_modifier = undead_administration }
-			owner = { has_country_modifier = war_modern_science }
-		}
 	}
 
 	keep_trigger = {

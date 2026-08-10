@@ -18,7 +18,7 @@ temple_city_of_hexoatl = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -30,24 +30,7 @@ temple_city_of_hexoatl = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-temple_city_of_hexoatl
 	}
 
 	#what to do when it's built
@@ -61,44 +44,10 @@ temple_city_of_hexoatl = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -158,9 +107,6 @@ temple_city_of_hexoatl = {
 		country_modifiers = {
 			global_tax_modifier = 0.1
 			improve_relation_modifier = 0.1
-			mages_loyalty_modifier = 0.05
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 1
 		}
 
 		#what effects happen when this tier is achieved
@@ -192,9 +138,6 @@ temple_city_of_hexoatl = {
 			global_tax_modifier = 0.15
 			improve_relation_modifier = 0.1
 			vassal_income = 0.1
-			mages_loyalty_modifier = 0.1
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 2
 		}
 
 		#what effects happen when this tier is achieved
@@ -226,9 +169,6 @@ temple_city_of_hexoatl = {
 			global_tax_modifier = 0.2
 			improve_relation_modifier = 0.15
 			vassal_income = 0.2
-			mages_loyalty_modifier = 0.15
-#			mages_influence_modifier = 0.05
-			mages_privilege_slots = 3
 		}
 		#what effects happen when this tier is achieved
 		on_upgraded = {	
@@ -254,7 +194,7 @@ great_pyramid_of_itza = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -266,24 +206,7 @@ great_pyramid_of_itza = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-great_pyramid_of_itza
 	}
 
 	#what to do when it's built
@@ -296,44 +219,10 @@ great_pyramid_of_itza = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -480,7 +369,7 @@ altar_of_the_horned_rat = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -492,13 +381,7 @@ altar_of_the_horned_rat = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-
-		OR = {
-			province_is_or_accepts_religion = { religion = horned_rat }
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
+	build_trigger = { has_province_flag = can_build-altar_of_the_horned_rat
 
 	}
 
@@ -512,20 +395,10 @@ altar_of_the_horned_rat = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			province_is_or_accepts_religion = { religion = horned_rat }
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			province_is_or_accepts_religion = { religion = horned_rat }
-			hidden_trigger = { owner = { has_harmonized_with = eastern_denominations } }
-			hidden_trigger = { owner = { secondary_religion = yin_yang } }
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -666,7 +539,7 @@ shrine_of_sotek = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -678,24 +551,7 @@ shrine_of_sotek = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-shrine_of_sotek
 	}
 
 	#what to do when it's built
@@ -708,45 +564,11 @@ shrine_of_sotek = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -909,7 +731,7 @@ pyramid_of_xahutec = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -921,24 +743,7 @@ pyramid_of_xahutec = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-pyramid_of_xahutec
 	}
 
 	#what to do when it's built
@@ -951,44 +756,10 @@ pyramid_of_xahutec = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -1123,12 +894,12 @@ citadel_of_dusk = {
 	date = 1444.01.01	#1589.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-citadel_of_dusk
 	}
 
 	on_built = {
@@ -1233,52 +1004,12 @@ monument_of_the_moon = {
 	date = 1050.09.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_lizardmen_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = old_ones }
-					province_is_or_accepts_religion = { religion = enlightened_path }
-					owner = { secondary_religion_group = lizardmen_denominations }
-					owner = { has_harmonized_with = lizardmen_denominations }
-				}
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = khornate_religion }
-					province_is_or_accepts_religion = { religion = nurglite_religion }
-					province_is_or_accepts_religion = { religion = tzeentchian_religion }
-					province_is_or_accepts_religion = { religion = slaaneshi_religion }
-					province_is_or_accepts_religion = { religion = norscan }
-					province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-					province_is_or_accepts_religion = { religion = hashut }
-					province_is_or_accepts_religion = { religion = ouroboros }
-					owner = { secondary_religion_group = ruinous_powers_denominations }
-					owner = { has_harmonized_with = ruinous_powers_denominations }
-				}
-			}
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			province_is_or_accepts_religion = {
-				religion = nagash_worship
-			}
-
-
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = nagash_worship } }
-
-		}
+	build_trigger = { has_province_flag = can_build-monument_of_the_moon
 	}
 
 	on_built = {
@@ -1288,88 +1019,9 @@ monument_of_the_moon = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_lizardmen_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = old_ones }
-					province_is_or_accepts_religion = { religion = enlightened_path }
-					owner = { secondary_religion_group = lizardmen_denominations }
-					owner = { has_harmonized_with = lizardmen_denominations }
-				}
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = khornate_religion }
-					province_is_or_accepts_religion = { religion = nurglite_religion }
-					province_is_or_accepts_religion = { religion = tzeentchian_religion }
-					province_is_or_accepts_religion = { religion = slaaneshi_religion }
-					province_is_or_accepts_religion = { religion = norscan }
-					province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-					province_is_or_accepts_religion = { religion = hashut }
-					province_is_or_accepts_religion = { religion = ouroboros }
-					owner = { secondary_religion_group = ruinous_powers_denominations }
-					owner = { has_harmonized_with = ruinous_powers_denominations }
-				}
-			}
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			province_is_or_accepts_religion = {
-				religion = nagash_worship
-			}
-
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = nagash_worship } }
-
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_lizardmen_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = old_ones }
-					province_is_or_accepts_religion = { religion = enlightened_path }
-					owner = { secondary_religion_group = lizardmen_denominations }
-					owner = { has_harmonized_with = lizardmen_denominations }
-				}
-			}
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_ruinous_powers_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = khornate_religion }
-					province_is_or_accepts_religion = { religion = nurglite_religion }
-					province_is_or_accepts_religion = { religion = tzeentchian_religion }
-					province_is_or_accepts_religion = { religion = slaaneshi_religion }
-					province_is_or_accepts_religion = { religion = norscan }
-					province_is_or_accepts_religion = { religion = chaos_undivided_religion }
-					province_is_or_accepts_religion = { religion = hashut }
-					province_is_or_accepts_religion = { religion = ouroboros }
-					owner = { secondary_religion_group = ruinous_powers_denominations }
-					owner = { has_harmonized_with = ruinous_powers_denominations }
-				}
-			}
-			province_is_or_accepts_religion = {
-				religion = vampiric
-			}
-			province_is_or_accepts_religion = {
-				religion = nagash_worship
-			}
-
-
-			hidden_trigger = { owner = { has_harmonized_with = old_world_denominations } }
-			hidden_trigger = { owner = { secondary_religion = vampiric } }
-
-			hidden_trigger = { owner = { has_harmonized_with = arabyn_denominations } }
-			hidden_trigger = { owner = { secondary_religion = nagash_worship } }
-
-		}
 	}
 
 	keep_trigger = {
@@ -1452,7 +1104,6 @@ monument_of_the_moon = {
 		country_modifiers = { 
 			church_loyalty_modifier = 0.15
 			free_mil_policy = 1
-			monthly_everchosen_favor = 0.01
 
 		}
 		on_upgraded = {
@@ -1476,7 +1127,7 @@ pyramid_of_the_world_serpent = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1488,24 +1139,7 @@ pyramid_of_the_world_serpent = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-pyramid_of_the_world_serpent
 	}
 
 	#what to do when it's built
@@ -1519,44 +1153,10 @@ pyramid_of_the_world_serpent = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -1704,7 +1304,7 @@ obsidian_column = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1716,7 +1316,7 @@ obsidian_column = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-obsidian_column
 	}
 
 	#what to do when it's built
@@ -1884,7 +1484,7 @@ lost_city_of_tzetek = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -1896,24 +1496,7 @@ lost_city_of_tzetek = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-lost_city_of_tzetek
 	}
 
 	#what to do when it's built
@@ -1926,44 +1509,10 @@ lost_city_of_tzetek = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2096,12 +1645,12 @@ amaxonia_headwaters = {
 	date = 1444.01.01	#1549.3.29
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-amaxonia_headwaters
 	}
 
 	on_built = {
@@ -2209,12 +1758,12 @@ great_temple_at_spektazuma = {
 	date = 1390.01.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 0
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-great_temple_at_spektazuma
 	}
 
 	on_built = {
@@ -2315,12 +1864,12 @@ chaul_crystal_reef = {
 	date = 500.01.01	#Date is a little bit iffy here
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
+	build_trigger = { has_province_flag = can_build-chaul_crystal_reef
 	}
 
 	on_built = {
@@ -2429,7 +1978,7 @@ city_of_the_dead = {
 	build_cost = 0
 	
 	#can we move it?
-	can_be_moved = no
+	can_be_moved = yes
 	
 	#time to move the project one unit of distance, in days
 	move_days_per_unit_distance = 1
@@ -2441,22 +1990,7 @@ city_of_the_dead = {
 	type = monument
 
 	#can we build it?
-	build_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_lizardmen_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = old_ones }
-					province_is_or_accepts_religion = { religion = enlightened_path }
-					owner = { secondary_religion_group = lizardmen_denominations }
-					owner = { has_harmonized_with = lizardmen_denominations }
-				}
-			}
-			owner = {
-				has_country_modifier = undead_administration
-				has_country_modifier = undead_military
-			}
-		}
+	build_trigger = { has_province_flag = can_build-city_of_the_dead
 	}
 
 	#what to do when it's built
@@ -2470,40 +2004,10 @@ city_of_the_dead = {
 
 	#can our country use it?
 	can_use_modifiers_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_lizardmen_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = old_ones }
-					province_is_or_accepts_religion = { religion = enlightened_path }
-					owner = { secondary_religion_group = lizardmen_denominations }
-					owner = { has_harmonized_with = lizardmen_denominations }
-				}
-			}
-			owner = {
-				has_country_modifier = undead_administration
-				has_country_modifier = undead_military
-			}
-		}
 	}
 
 	#can our country upgrade it?
 	can_upgrade_trigger = {
-		OR = {
-			custom_trigger_tooltip = {
-				tooltip = province_is_or_accepts_lizardmen_denominations_tt
-				OR = {
-					province_is_or_accepts_religion = { religion = old_ones }
-					province_is_or_accepts_religion = { religion = enlightened_path }
-					owner = { secondary_religion_group = lizardmen_denominations }
-					owner = { has_harmonized_with = lizardmen_denominations }
-				}
-			}
-			owner = {
-				has_country_modifier = undead_administration
-				has_country_modifier = undead_military
-			}
-		}
 	}
 
 	#can our country keep it or is it destroyed when we get hold of it?
@@ -2638,29 +2142,12 @@ gilded_pit_of_the_old_ones = {
 	date = 723.05.01
 	time = { months = 0	}
 	build_cost = 0
-	can_be_moved = no
-	move_days_per_unit_distance = 10
+	can_be_moved = yes
+	move_days_per_unit_distance = 1
 	starting_tier = 1
 	type = monument
 
-	build_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
+	build_trigger = { has_province_flag = can_build-gilded_pit_of_the_old_ones
 	}
 
 	on_built = {
@@ -2670,43 +2157,9 @@ gilded_pit_of_the_old_ones = {
 	}
 
 	can_use_modifiers_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	can_upgrade_trigger = {
-		OR = {
-			AND = {
-				culture_group = lizardmen_group
-				province_is_or_accepts_culture = yes
-			}
-			AND = {
-				custom_trigger_tooltip = {
-					tooltip = province_is_or_accepts_lizardmen_denominations_tt
-					OR = {
-						province_is_or_accepts_religion = { religion = old_ones }
-						province_is_or_accepts_religion = { religion = enlightened_path }
-						owner = { secondary_religion_group = lizardmen_denominations }
-						owner = { has_harmonized_with = lizardmen_denominations }
-					}
-				}
-			}
-		}
 	}
 
 	keep_trigger = {
