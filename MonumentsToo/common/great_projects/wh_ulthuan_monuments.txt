@@ -7,7 +7,7 @@ the_maelstrom = {
 		months = 0
 	}
 	build_cost = 0
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	can_be_moved = yes
 	build_trigger = { has_province_flag = can_build-the_maelstrom
@@ -152,7 +152,7 @@ galleons_graveyard_gp = {
 		months = 0
 	}
 	build_cost = 0
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	can_be_moved = yes
 	build_trigger = { has_province_flag = can_build-galleons_graveyard_gp
@@ -395,7 +395,7 @@ gp_court_of_the_phoenix_king = {
 		months = 0
 	}
 	build_cost = 0
-	starting_tier = 2
+	starting_tier = 0
 	type = monument
 	can_be_moved = yes
 	build_trigger = { has_province_flag = can_build-gp_court_of_the_phoenix_king
@@ -603,7 +603,7 @@ gp_white_tower_of_hoeth = {
 		months = 0
 	}
 	build_cost = 0
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	can_be_moved = yes
 	build_trigger = { has_province_flag = can_build-gp_white_tower_of_hoeth
@@ -1557,7 +1557,7 @@ gp_great_vortex = {
 		months = 0
 	}
 	build_cost = 0
-	starting_tier = 3
+	starting_tier = 0
 	type = monument
 	can_be_moved = yes
 	build_trigger = { has_province_flag = can_build-gp_great_vortex
@@ -1663,7 +1663,7 @@ gp_great_vortex_corrupted = {
 		months = 0
 	}
 	build_cost = 0
-	starting_tier = 3
+	starting_tier = 0
 	type = monument
 	can_be_moved = yes
 	build_trigger = { has_province_flag = can_build-gp_great_vortex_corrupted

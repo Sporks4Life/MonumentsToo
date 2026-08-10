@@ -22,7 +22,7 @@ karaz_a_karak = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 3
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -380,7 +380,7 @@ dwarven_mints = {
 	build_cost = 0
 	can_be_moved = yes
 	move_days_per_unit_distance = 1
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	build_trigger = { has_province_flag = can_build-dwarven_mints}
 	on_built = {}
@@ -500,7 +500,7 @@ black_crag = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -642,7 +642,7 @@ orc_proving_pits = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -767,7 +767,7 @@ mount_bloodhorn = {
 	build_cost = 0
 	can_be_moved = yes
 	move_days_per_unit_distance = 1
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 
 	build_trigger = { has_province_flag = can_build-mount_bloodhorn
@@ -876,7 +876,7 @@ idol_of_gork = {
 	build_cost = 0
 	can_be_moved = yes
 	move_days_per_unit_distance = 1
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 
 	build_trigger = { has_province_flag = can_build-idol_of_gork
@@ -983,7 +983,7 @@ offices_of_karak_azul = {
 	build_cost = 0
 	can_be_moved = yes
 	move_days_per_unit_distance = 1
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 
 	build_trigger = { has_province_flag = can_build-offices_of_karak_azul
@@ -1106,7 +1106,7 @@ harbor_of_lashiek = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -1228,7 +1228,7 @@ university_of_alshir = {
 	build_cost = 0
 	can_be_moved = yes
 	move_days_per_unit_distance = 1
-	starting_tier = 2
+	starting_tier = 0
 	type = monument
 
 	build_trigger = { has_province_flag = can_build-university_of_alshir
@@ -1351,7 +1351,7 @@ library_of_medes = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -1512,7 +1512,7 @@ palace_of_the_wizard_caliph = {
 	build_cost = 0
 	can_be_moved = yes
 	move_days_per_unit_distance = 1
-	starting_tier = 2
+	starting_tier = 0
 	type = monument
 
 	build_trigger = { has_province_flag = can_build-palace_of_the_wizard_caliph
@@ -1613,7 +1613,7 @@ martek_pilgrimage = {
 	build_cost = 0
 	can_be_moved = yes
 	move_days_per_unit_distance = 1
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 
 	build_trigger = { has_province_flag = can_build-martek_pilgrimage
@@ -1914,7 +1914,7 @@ tomb_of_settra = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2051,7 +2051,7 @@ black_pyramid_of_nagash = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2187,7 +2187,7 @@ great_necropolis_of_khemri = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 1
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2323,7 +2323,7 @@ mortuary_temple_of_quaph = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2453,7 +2453,7 @@ great_sphinx_of_numasis = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 2
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2595,7 +2595,7 @@ oasis_of_the_gods = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 1
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2729,7 +2729,7 @@ valley_of_kings = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 1
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2866,7 +2866,7 @@ obelisk_of_eternity = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 1
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -2998,7 +2998,7 @@ colossus_of_zandri = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 1
+	starting_tier = 0
 	
 	#project type
 	type = monument
@@ -3294,7 +3294,7 @@ palace_of_mourkain = {
 	move_days_per_unit_distance = 1
 	
 	#tier that the project starts at when first placed in the game (be that at game start or when built by a country as the game progresses)
-	starting_tier = 1
+	starting_tier = 0
 	
 	#project type
 	type = monument
