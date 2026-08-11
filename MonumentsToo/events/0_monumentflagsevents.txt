@@ -8352,6 +8352,24 @@ province_event = {
 }
 
 province_event = {
+    id = project_flags.465
+    title = project_flags.465.t
+    desc = project_flags.465.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-ravioli_bastion
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
     id = project_flags.466
     title = project_flags.466.t
     desc = project_flags.466.d
@@ -12126,6 +12144,2957 @@ province_event = {
         ROOT = {
             set_province_flag = can_build-the_bock
 
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.676
+    title = project_flags.676.t
+    desc = project_flags.676.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-tomb_of_khengai_khan
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.677
+    title = project_flags.677.t
+    desc = project_flags.677.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-nippon_imperial_palaces
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.678
+    title = project_flags.678.t
+    desc = project_flags.678.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-mount_jifu
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.679
+    title = project_flags.679.t
+    desc = project_flags.679.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-jade_tower
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.680
+    title = project_flags.680.t
+    desc = project_flags.680.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-shang_wu_river_district
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.681
+    title = project_flags.681.t
+    desc = project_flags.681.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-mei_wan_port_city
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.682
+    title = project_flags.682.t
+    desc = project_flags.682.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-flaming_canals
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.683
+    title = project_flags.683.t
+    desc = project_flags.683.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-jade_pillar_port
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.684
+    title = project_flags.684.t
+    desc = project_flags.684.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-infinite_libraries_of_tien_chi
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.685
+    title = project_flags.685.t
+    desc = project_flags.685.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-pagoda_of_feng_pei
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.686
+    title = project_flags.686.t
+    desc = project_flags.686.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-theaters_of_the_monkey_court
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.687
+    title = project_flags.687.t
+    desc = project_flags.687.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-port_of_fu_chow
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.688
+    title = project_flags.688.t
+    desc = project_flags.688.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_tea_fields
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.689
+    title = project_flags.689.t
+    desc = project_flags.689.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-jadeblooded_mage_academy
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.690
+    title = project_flags.690.t
+    desc = project_flags.690.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-foundries_of_nan_gau
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.691
+    title = project_flags.691.t
+    desc = project_flags.691.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-silk_road_nexus
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.692
+    title = project_flags.692.t
+    desc = project_flags.692.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-temple_of_the_moon_empress
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.693
+    title = project_flags.693.t
+    desc = project_flags.693.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-emperors_palace
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.694
+    title = project_flags.694.t
+    desc = project_flags.694.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_bastion
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.695
+    title = project_flags.695.t
+    desc = project_flags.695.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-fishguts_cove
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.696
+    title = project_flags.696.t
+    desc = project_flags.696.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-ivory_pass
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.697
+    title = project_flags.697.t
+    desc = project_flags.697.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-goldeater_mines
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.698
+    title = project_flags.698.t
+    desc = project_flags.698.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-arena_of_the_mawbite_tribes
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.699
+    title = project_flags.699.t
+    desc = project_flags.699.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-firemouth_volcano
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.700
+    title = project_flags.700.t
+    desc = project_flags.700.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-sky_titan_ruins
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.701
+    title = project_flags.701.t
+    desc = project_flags.701.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_great_maw
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.702
+    title = project_flags.702.t
+    desc = project_flags.702.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-zharr_naggrund
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.703
+    title = project_flags.703.t
+    desc = project_flags.703.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-tower_of_gorgoth
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.704
+    title = project_flags.704.t
+    desc = project_flags.704.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gates_of_zharr
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.705
+    title = project_flags.705.t
+    desc = project_flags.705.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-black_fortress
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.706
+    title = project_flags.706.t
+    desc = project_flags.706.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-road_of_skulls
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.707
+    title = project_flags.707.t
+    desc = project_flags.707.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-daemons_stump
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.708
+    title = project_flags.708.t
+    desc = project_flags.708.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-tower_of_skulls
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.709
+    title = project_flags.709.t
+    desc = project_flags.709.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-temple_of_vaati_the_binder
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.710
+    title = project_flags.710.t
+    desc = project_flags.710.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-fortress_of_celestial_spears
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.711
+    title = project_flags.711.t
+    desc = project_flags.711.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-pillars_of_dharasala
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.712
+    title = project_flags.712.t
+    desc = project_flags.712.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-garden_of_the_eternal_peace
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.713
+    title = project_flags.713.t
+    desc = project_flags.713.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-grand_library_of_lashara
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.714
+    title = project_flags.714.t
+    desc = project_flags.714.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-tower_of_kala_the_sage
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.715
+    title = project_flags.715.t
+    desc = project_flags.715.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-shrine_of_the_lotus_king
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.716
+    title = project_flags.716.t
+    desc = project_flags.716.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-ziggurat_of_the_serpent_kings
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.717
+    title = project_flags.717.t
+    desc = project_flags.717.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-temple_of_the_coiled_sun
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.718
+    title = project_flags.718.t
+    desc = project_flags.718.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-shadowfang_citadel
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.719
+    title = project_flags.719.t
+    desc = project_flags.719.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-sacred_grove_of_zhaqlah
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.720
+    title = project_flags.720.t
+    desc = project_flags.720.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-temple_of_the_great_dragon
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.721
+    title = project_flags.721.t
+    desc = project_flags.721.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-smoothscale_foreign_port
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.722
+    title = project_flags.722.t
+    desc = project_flags.722.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-resonate_gem_mines
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.723
+    title = project_flags.723.t
+    desc = project_flags.723.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-cripple_peak_gp
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.724
+    title = project_flags.724.t
+    desc = project_flags.724.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-temple_city_of_hexoatl
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.725
+    title = project_flags.725.t
+    desc = project_flags.725.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_pyramid_of_itza
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.726
+    title = project_flags.726.t
+    desc = project_flags.726.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-altar_of_the_horned_rat
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.727
+    title = project_flags.727.t
+    desc = project_flags.727.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-shrine_of_sotek
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.728
+    title = project_flags.728.t
+    desc = project_flags.728.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-pyramid_of_xahutec
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.729
+    title = project_flags.729.t
+    desc = project_flags.729.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-citadel_of_dusk
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.730
+    title = project_flags.730.t
+    desc = project_flags.730.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-monument_of_the_moon
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.731
+    title = project_flags.731.t
+    desc = project_flags.731.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-pyramid_of_the_world_serpent
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.732
+    title = project_flags.732.t
+    desc = project_flags.732.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-obsidian_column
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.733
+    title = project_flags.733.t
+    desc = project_flags.733.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-lost_city_of_tzetek
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.734
+    title = project_flags.734.t
+    desc = project_flags.734.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-amaxonia_headwaters
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.735
+    title = project_flags.735.t
+    desc = project_flags.735.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_temple_at_spektazuma
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.736
+    title = project_flags.736.t
+    desc = project_flags.736.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-chaul_crystal_reef
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.737
+    title = project_flags.737.t
+    desc = project_flags.737.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-city_of_the_dead
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.738
+    title = project_flags.738.t
+    desc = project_flags.738.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gilded_pit_of_the_old_ones
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.739
+    title = project_flags.739.t
+    desc = project_flags.739.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-black_tower_of_malekith
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.740
+    title = project_flags.740.t
+    desc = project_flags.740.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_dark_crag
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.741
+    title = project_flags.741.t
+    desc = project_flags.741.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-convent_of_sorcery
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.742
+    title = project_flags.742.t
+    desc = project_flags.742.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-lairs_of_clar_karond
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.743
+    title = project_flags.743.t
+    desc = project_flags.743.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-karond_kar
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.744
+    title = project_flags.744.t
+    desc = project_flags.744.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-har_ganeth
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.745
+    title = project_flags.745.t
+    desc = project_flags.745.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-ashward_slave_pits
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.746
+    title = project_flags.746.t
+    desc = project_flags.746.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-witchwood_monument
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.747
+    title = project_flags.747.t
+    desc = project_flags.747.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-imperial_gunnery_school
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.748
+    title = project_flags.748.t
+    desc = project_flags.748.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-pfeildorf_wine_market
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.749
+    title = project_flags.749.t
+    desc = project_flags.749.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-grand_cauldron
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.750
+    title = project_flags.750.t
+    desc = project_flags.750.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-imperial_palace
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.751
+    title = project_flags.751.t
+    desc = project_flags.751.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-holy_temple_of_sigmar
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.752
+    title = project_flags.752.t
+    desc = project_flags.752.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-altdorf_college_of_mages
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.753
+    title = project_flags.753.t
+    desc = project_flags.753.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-averburg
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.754
+    title = project_flags.754.t
+    desc = project_flags.754.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_temple_of_taal_rhya
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.755
+    title = project_flags.755.t
+    desc = project_flags.755.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_temple_ulric
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.756
+    title = project_flags.756.t
+    desc = project_flags.756.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-suiddock_gp
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.757
+    title = project_flags.757.t
+    desc = project_flags.757.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-bokha_palace_gp
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.758
+    title = project_flags.758.t
+    desc = project_flags.758.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-citadel_of_praag_gp
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.759
+    title = project_flags.759.t
+    desc = project_flags.759.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-erengrad_port_gp
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.760
+    title = project_flags.760.t
+    desc = project_flags.760.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_great_ogham
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.761
+    title = project_flags.761.t
+    desc = project_flags.761.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-citadel_of_lead
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.762
+    title = project_flags.762.t
+    desc = project_flags.762.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-bretonnian_vineyards
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.763
+    title = project_flags.763.t
+    desc = project_flags.763.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-shipyards_of_languille
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.764
+    title = project_flags.764.t
+    desc = project_flags.764.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-tournament_fields_of_bastonne
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.765
+    title = project_flags.765.t
+    desc = project_flags.765.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-abbey_of_the_grail_companions
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.766
+    title = project_flags.766.t
+    desc = project_flags.766.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-oak_of_ages
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.767
+    title = project_flags.767.t
+    desc = project_flags.767.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-moonspring_glades
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.768
+    title = project_flags.768.t
+    desc = project_flags.768.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-kings_glade
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.769
+    title = project_flags.769.t
+    desc = project_flags.769.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-bells_of_luccini
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.770
+    title = project_flags.770.t
+    desc = project_flags.770.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-cathedra_of_myrmidia
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.771
+    title = project_flags.771.t
+    desc = project_flags.771.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_reman_forum
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.772
+    title = project_flags.772.t
+    desc = project_flags.772.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_estelian_citadel
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.773
+    title = project_flags.773.t
+    desc = project_flags.773.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-old_dwarf_road
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.774
+    title = project_flags.774.t
+    desc = project_flags.774.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-palazzo_della_virtu
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.775
+    title = project_flags.775.t
+    desc = project_flags.775.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-alcazar_of_magritta
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.776
+    title = project_flags.776.t
+    desc = project_flags.776.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-royal_university_of_bilbali
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.777
+    title = project_flags.777.t
+    desc = project_flags.777.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-sagrada_hermandad_of_myrmidia
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.778
+    title = project_flags.778.t
+    desc = project_flags.778.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-el_torre_del_sol
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.779
+    title = project_flags.779.t
+    desc = project_flags.779.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-barak_varr
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.780
+    title = project_flags.780.t
+    desc = project_flags.780.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-black_fire_pass
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.781
+    title = project_flags.781.t
+    desc = project_flags.781.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-forest_of_gloom
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.782
+    title = project_flags.782.t
+    desc = project_flags.782.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-blackcliff_bay
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.783
+    title = project_flags.783.t
+    desc = project_flags.783.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-mortensholm_marketplaces
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.784
+    title = project_flags.784.t
+    desc = project_flags.784.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-ancient_burial_mounds
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.785
+    title = project_flags.785.t
+    desc = project_flags.785.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-skjold_fjords
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.786
+    title = project_flags.786.t
+    desc = project_flags.786.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-church_mermedus
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.787
+    title = project_flags.787.t
+    desc = project_flags.787.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gorge_of_damned
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.788
+    title = project_flags.788.t
+    desc = project_flags.788.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-uzkulak_caravan_stop
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.789
+    title = project_flags.789.t
+    desc = project_flags.789.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_brazen_altar
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.790
+    title = project_flags.790.t
+    desc = project_flags.790.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-zanbaijin_fallen_city
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.791
+    title = project_flags.791.t
+    desc = project_flags.791.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_inevitable_city
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.792
+    title = project_flags.792.t
+    desc = project_flags.792.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-council_of_thirteen
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.793
+    title = project_flags.793.t
+    desc = project_flags.793.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-hellpit
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.794
+    title = project_flags.794.t
+    desc = project_flags.794.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-under_alchemy_laboratories
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.795
+    title = project_flags.795.t
+    desc = project_flags.795.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-nest_of_corruption
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.796
+    title = project_flags.796.t
+    desc = project_flags.796.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-castle_drakenhof
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.797
+    title = project_flags.797.t
+    desc = project_flags.797.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-ungruvalk_canal
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.798
+    title = project_flags.798.t
+    desc = project_flags.798.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-silver_pinnacle
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.799
+    title = project_flags.799.t
+    desc = project_flags.799.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-karaz_a_karak
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.800
+    title = project_flags.800.t
+    desc = project_flags.800.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-karak_eight_peaks_gp
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.801
+    title = project_flags.801.t
+    desc = project_flags.801.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-dwarven_mints
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.802
+    title = project_flags.802.t
+    desc = project_flags.802.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-black_crag
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.803
+    title = project_flags.803.t
+    desc = project_flags.803.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-orc_proving_pits
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.804
+    title = project_flags.804.t
+    desc = project_flags.804.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-mount_bloodhorn
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.805
+    title = project_flags.805.t
+    desc = project_flags.805.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-idol_of_gork
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.806
+    title = project_flags.806.t
+    desc = project_flags.806.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-offices_of_karak_azul
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.807
+    title = project_flags.807.t
+    desc = project_flags.807.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-harbor_of_lashiek
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.808
+    title = project_flags.808.t
+    desc = project_flags.808.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-university_of_alshir
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.809
+    title = project_flags.809.t
+    desc = project_flags.809.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-library_of_medes
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.810
+    title = project_flags.810.t
+    desc = project_flags.810.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-palace_of_the_wizard_caliph
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.811
+    title = project_flags.811.t
+    desc = project_flags.811.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-martek_pilgrimage
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.812
+    title = project_flags.812.t
+    desc = project_flags.812.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-bay_of_zlatlan
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.813
+    title = project_flags.813.t
+    desc = project_flags.813.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-tomb_of_settra
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.814
+    title = project_flags.814.t
+    desc = project_flags.814.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-black_pyramid_of_nagash
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.815
+    title = project_flags.815.t
+    desc = project_flags.815.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_necropolis_of_khemri
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.816
+    title = project_flags.816.t
+    desc = project_flags.816.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-mortuary_temple_of_quaph
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.817
+    title = project_flags.817.t
+    desc = project_flags.817.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-great_sphinx_of_numasis
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.818
+    title = project_flags.818.t
+    desc = project_flags.818.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-oasis_of_the_gods
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.819
+    title = project_flags.819.t
+    desc = project_flags.819.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-valley_of_kings
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.820
+    title = project_flags.820.t
+    desc = project_flags.820.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-obelisk_of_eternity
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.821
+    title = project_flags.821.t
+    desc = project_flags.821.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-colossus_of_zandri
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.822
+    title = project_flags.822.t
+    desc = project_flags.822.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-crater_ritual_site
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.823
+    title = project_flags.823.t
+    desc = project_flags.823.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-palace_of_mourkain
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.824
+    title = project_flags.824.t
+    desc = project_flags.824.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-the_maelstrom
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.825
+    title = project_flags.825.t
+    desc = project_flags.825.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-galleons_graveyard_gp
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.826
+    title = project_flags.826.t
+    desc = project_flags.826.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-noctilus_training_grounds
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.827
+    title = project_flags.827.t
+    desc = project_flags.827.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_court_of_the_phoenix_king
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.828
+    title = project_flags.828.t
+    desc = project_flags.828.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_court_of_the_everqueen
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.829
+    title = project_flags.829.t
+    desc = project_flags.829.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_white_tower_of_hoeth
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.830
+    title = project_flags.830.t
+    desc = project_flags.830.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_amphitheatre_of_yvresse
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.831
+    title = project_flags.831.t
+    desc = project_flags.831.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_black_citadel_of_anlec
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.832
+    title = project_flags.832.t
+    desc = project_flags.832.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_hall_of_charioteers
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.833
+    title = project_flags.833.t
+    desc = project_flags.833.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_gates_of_lothern
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.834
+    title = project_flags.834.t
+    desc = project_flags.834.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_hall_of_dragons
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.835
+    title = project_flags.835.t
+    desc = project_flags.835.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_royal_ellyrian_stables
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.836
+    title = project_flags.836.t
+    desc = project_flags.836.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_ancient_subterranean_palace
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.837
+    title = project_flags.837.t
+    desc = project_flags.837.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_white_lion_hunting_grounds
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.838
+    title = project_flags.838.t
+    desc = project_flags.838.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_great_vortex
+
+        }
+        #owner = { change_tag = PLC }
+    }
+}
+
+province_event = {
+    id = project_flags.839
+    title = project_flags.839.t
+    desc = project_flags.839.d
+    picture = COURT_eventPicture
+
+    fire_only_once = no
+    is_triggered_only = yes
+    option = {
+        name = project_flags.1.a
+        ROOT = {
+            set_province_flag = can_build-gp_great_vortex_corrupted
         }
         #owner = { change_tag = PLC }
     }

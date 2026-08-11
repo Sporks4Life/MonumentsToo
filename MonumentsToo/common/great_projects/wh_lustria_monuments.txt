@@ -92,7 +92,7 @@ temple_city_of_hexoatl = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -122,7 +122,7 @@ temple_city_of_hexoatl = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -153,7 +153,7 @@ temple_city_of_hexoatl = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -267,7 +267,7 @@ great_pyramid_of_itza = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -296,7 +296,7 @@ great_pyramid_of_itza = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -327,7 +327,7 @@ great_pyramid_of_itza = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -442,7 +442,7 @@ altar_of_the_horned_rat = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -473,7 +473,7 @@ altar_of_the_horned_rat = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		area_modifier = {
@@ -500,7 +500,7 @@ altar_of_the_horned_rat = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -612,7 +612,7 @@ shrine_of_sotek = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -648,7 +648,7 @@ shrine_of_sotek = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -684,7 +684,7 @@ shrine_of_sotek = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -803,7 +803,7 @@ pyramid_of_xahutec = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -833,7 +833,7 @@ pyramid_of_xahutec = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -864,7 +864,7 @@ pyramid_of_xahutec = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -939,7 +939,7 @@ citadel_of_dusk = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.15
@@ -959,7 +959,7 @@ citadel_of_dusk = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			blockade_force_required = 0.5
@@ -980,7 +980,7 @@ citadel_of_dusk = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			blockade_force_required = 1
@@ -1049,7 +1049,7 @@ monument_of_the_moon = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1067,7 +1067,7 @@ monument_of_the_moon = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -1090,7 +1090,7 @@ monument_of_the_moon = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_garrison_size = 1
@@ -1200,7 +1200,7 @@ pyramid_of_the_world_serpent = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1230,7 +1230,7 @@ pyramid_of_the_world_serpent = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1261,7 +1261,7 @@ pyramid_of_the_world_serpent = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1376,7 +1376,7 @@ obsidian_column = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1407,7 +1407,7 @@ obsidian_column = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1440,7 +1440,7 @@ obsidian_column = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1556,7 +1556,7 @@ lost_city_of_tzetek = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1586,7 +1586,7 @@ lost_city_of_tzetek = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1616,7 +1616,7 @@ lost_city_of_tzetek = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1690,7 +1690,7 @@ amaxonia_headwaters = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			province_trade_power_value = 10
@@ -1710,7 +1710,7 @@ amaxonia_headwaters = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			province_trade_power_value = 15
@@ -1733,7 +1733,7 @@ amaxonia_headwaters = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			province_trade_power_value = 25
@@ -1803,7 +1803,7 @@ great_temple_at_spektazuma = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1822,7 +1822,7 @@ great_temple_at_spektazuma = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -1842,7 +1842,7 @@ great_temple_at_spektazuma = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -1909,7 +1909,7 @@ chaul_crystal_reef = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1927,7 +1927,7 @@ chaul_crystal_reef = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -1946,7 +1946,7 @@ chaul_crystal_reef = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -2051,7 +2051,7 @@ city_of_the_dead = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -2081,7 +2081,7 @@ city_of_the_dead = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -2112,7 +2112,7 @@ city_of_the_dead = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -2187,7 +2187,7 @@ gilded_pit_of_the_old_ones = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			
@@ -2208,7 +2208,7 @@ gilded_pit_of_the_old_ones = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			
@@ -2234,7 +2234,7 @@ gilded_pit_of_the_old_ones = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}

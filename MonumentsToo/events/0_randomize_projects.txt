@@ -3702,6 +3702,664 @@ country_event = {
 		destroy_great_project = {
     		type = the_bock
 		}
+    #warhammer       
+        destroy_great_project = {
+    		type = tomb_of_khengai_khan
+ 
+		}
+		destroy_great_project = {
+    		type = nippon_imperial_palaces
+ 
+		}
+		destroy_great_project = {
+    		type = mount_jifu
+ 
+		}
+		destroy_great_project = {
+    		type = jade_tower
+ 
+		}
+		destroy_great_project = {
+    		type = shang_wu_river_district
+ 
+		}
+		destroy_great_project = {
+    		type = mei_wan_port_city
+ 
+		}
+		destroy_great_project = {
+    		type = flaming_canals
+ 
+		}
+		destroy_great_project = {
+    		type = jade_pillar_port
+ 
+		}
+		destroy_great_project = {
+    		type = infinite_libraries_of_tien_chi
+ 
+		}
+		destroy_great_project = {
+    		type = pagoda_of_feng_pei
+ 
+		}
+		destroy_great_project = {
+    		type = theaters_of_the_monkey_court
+ 
+		}
+		destroy_great_project = {
+    		type = port_of_fu_chow
+ 
+		}
+		destroy_great_project = {
+    		type = great_tea_fields
+ 
+		}
+		destroy_great_project = {
+    		type = jadeblooded_mage_academy
+ 
+		}
+		destroy_great_project = {
+    		type = foundries_of_nan_gau
+ 
+		}
+		destroy_great_project = {
+    		type = silk_road_nexus
+ 
+		}
+		destroy_great_project = {
+    		type = temple_of_the_moon_empress
+ 
+		}
+		destroy_great_project = {
+    		type = emperors_palace
+ 
+		}
+		destroy_great_project = {
+    		type = great_bastion
+ 
+		}
+		destroy_great_project = {
+    		type = fishguts_cove
+ 
+		}
+		destroy_great_project = {
+    		type = ivory_pass
+ 
+		}
+		destroy_great_project = {
+    		type = goldeater_mines
+ 
+		}
+		destroy_great_project = {
+    		type = arena_of_the_mawbite_tribes
+ 
+		}
+		destroy_great_project = {
+    		type = firemouth_volcano
+ 
+		}
+		destroy_great_project = {
+    		type = sky_titan_ruins
+ 
+		}
+		destroy_great_project = {
+    		type = the_great_maw
+ 
+		}
+		destroy_great_project = {
+    		type = zharr_naggrund
+ 
+		}
+		destroy_great_project = {
+    		type = tower_of_gorgoth
+ 
+		}
+		destroy_great_project = {
+    		type = gates_of_zharr
+ 
+		}
+		destroy_great_project = {
+    		type = black_fortress
+ 
+		}
+		destroy_great_project = {
+    		type = road_of_skulls
+ 
+		}
+		destroy_great_project = {
+    		type = daemons_stump
+ 
+		}
+		destroy_great_project = {
+    		type = tower_of_skulls
+ 
+		}
+		destroy_great_project = {
+    		type = temple_of_vaati_the_binder
+ 
+		}
+		destroy_great_project = {
+    		type = fortress_of_celestial_spears
+ 
+		}
+		destroy_great_project = {
+    		type = pillars_of_dharasala
+ 
+		}
+		destroy_great_project = {
+    		type = garden_of_the_eternal_peace
+ 
+		}
+		destroy_great_project = {
+    		type = grand_library_of_lashara
+ 
+		}
+		destroy_great_project = {
+    		type = tower_of_kala_the_sage
+ 
+		}
+		destroy_great_project = {
+    		type = shrine_of_the_lotus_king
+ 
+		}
+		destroy_great_project = {
+    		type = ziggurat_of_the_serpent_kings
+ 
+		}
+		destroy_great_project = {
+    		type = temple_of_the_coiled_sun
+ 
+		}
+		destroy_great_project = {
+    		type = shadowfang_citadel
+ 
+		}
+		destroy_great_project = {
+    		type = sacred_grove_of_zhaqlah
+ 
+		}
+		destroy_great_project = {
+    		type = temple_of_the_great_dragon
+ 
+		}
+		destroy_great_project = {
+    		type = smoothscale_foreign_port
+ 
+		}
+		destroy_great_project = {
+    		type = resonate_gem_mines
+ 
+		}
+		destroy_great_project = {
+    		type = cripple_peak_gp
+ 
+		}
+		destroy_great_project = {
+    		type = temple_city_of_hexoatl
+ 
+		}
+		destroy_great_project = {
+    		type = great_pyramid_of_itza
+ 
+		}
+		destroy_great_project = {
+    		type = altar_of_the_horned_rat
+ 
+		}
+		destroy_great_project = {
+    		type = shrine_of_sotek
+ 
+		}
+		destroy_great_project = {
+    		type = pyramid_of_xahutec
+ 
+		}
+		destroy_great_project = {
+    		type = citadel_of_dusk
+ 
+		}
+		destroy_great_project = {
+    		type = monument_of_the_moon
+ 
+		}
+		destroy_great_project = {
+    		type = pyramid_of_the_world_serpent
+ 
+		}
+		destroy_great_project = {
+    		type = obsidian_column
+ 
+		}
+		destroy_great_project = {
+    		type = lost_city_of_tzetek
+ 
+		}
+		destroy_great_project = {
+    		type = amaxonia_headwaters
+ 
+		}
+		destroy_great_project = {
+    		type = great_temple_at_spektazuma
+ 
+		}
+		destroy_great_project = {
+    		type = chaul_crystal_reef
+ 
+		}
+		destroy_great_project = {
+    		type = city_of_the_dead
+ 
+		}
+		destroy_great_project = {
+    		type = gilded_pit_of_the_old_ones
+ 
+		}
+		destroy_great_project = {
+    		type = black_tower_of_malekith
+ 
+		}
+		destroy_great_project = {
+    		type = the_dark_crag
+ 
+		}
+		destroy_great_project = {
+    		type = convent_of_sorcery
+ 
+		}
+		destroy_great_project = {
+    		type = lairs_of_clar_karond
+ 
+		}
+		destroy_great_project = {
+    		type = karond_kar
+ 
+		}
+		destroy_great_project = {
+    		type = har_ganeth
+ 
+		}
+		destroy_great_project = {
+    		type = ashward_slave_pits
+ 
+		}
+		destroy_great_project = {
+    		type = witchwood_monument
+ 
+		}
+		destroy_great_project = {
+    		type = imperial_gunnery_school
+ 
+		}
+		destroy_great_project = {
+    		type = pfeildorf_wine_market
+ 
+		}
+		destroy_great_project = {
+    		type = grand_cauldron
+ 
+		}
+		destroy_great_project = {
+    		type = imperial_palace
+ 
+		}
+		destroy_great_project = {
+    		type = holy_temple_of_sigmar
+ 
+		}
+		destroy_great_project = {
+    		type = altdorf_college_of_mages
+ 
+		}
+		destroy_great_project = {
+    		type = averburg
+ 
+		}
+		destroy_great_project = {
+    		type = great_temple_of_taal_rhya
+ 
+		}
+		destroy_great_project = {
+    		type = great_temple_ulric
+ 
+		}
+		destroy_great_project = {
+    		type = suiddock_gp
+ 
+		}
+		destroy_great_project = {
+    		type = bokha_palace_gp
+ 
+		}
+		destroy_great_project = {
+    		type = citadel_of_praag_gp
+ 
+		}
+		destroy_great_project = {
+    		type = erengrad_port_gp
+ 
+		}
+		destroy_great_project = {
+    		type = the_great_ogham
+ 
+		}
+		destroy_great_project = {
+    		type = citadel_of_lead
+ 
+		}
+		destroy_great_project = {
+    		type = bretonnian_vineyards
+ 
+		}
+		destroy_great_project = {
+    		type = shipyards_of_languille
+ 
+		}
+		destroy_great_project = {
+    		type = tournament_fields_of_bastonne
+ 
+		}
+		destroy_great_project = {
+    		type = abbey_of_the_grail_companions
+ 
+		}
+		destroy_great_project = {
+    		type = oak_of_ages
+ 
+		}
+		destroy_great_project = {
+    		type = moonspring_glades
+ 
+		}
+		destroy_great_project = {
+    		type = kings_glade
+ 
+		}
+		destroy_great_project = {
+    		type = bells_of_luccini
+ 
+		}
+		destroy_great_project = {
+    		type = cathedra_of_myrmidia
+ 
+		}
+		destroy_great_project = {
+    		type = the_reman_forum
+ 
+		}
+		destroy_great_project = {
+    		type = the_estelian_citadel
+ 
+		}
+		destroy_great_project = {
+    		type = old_dwarf_road
+ 
+		}
+		destroy_great_project = {
+    		type = palazzo_della_virtu
+ 
+		}
+		destroy_great_project = {
+    		type = alcazar_of_magritta
+ 
+		}
+		destroy_great_project = {
+    		type = royal_university_of_bilbali
+ 
+		}
+		destroy_great_project = {
+    		type = sagrada_hermandad_of_myrmidia
+ 
+		}
+		destroy_great_project = {
+    		type = el_torre_del_sol
+ 
+		}
+		destroy_great_project = {
+    		type = barak_varr
+ 
+		}
+		destroy_great_project = {
+    		type = black_fire_pass
+ 
+		}
+		destroy_great_project = {
+    		type = forest_of_gloom
+ 
+		}
+		destroy_great_project = {
+    		type = blackcliff_bay
+ 
+		}
+		destroy_great_project = {
+    		type = mortensholm_marketplaces
+ 
+		}
+		destroy_great_project = {
+    		type = ancient_burial_mounds
+ 
+		}
+		destroy_great_project = {
+    		type = skjold_fjords
+ 
+		}
+		destroy_great_project = {
+    		type = church_mermedus
+ 
+		}
+		destroy_great_project = {
+    		type = gorge_of_damned
+ 
+		}
+		destroy_great_project = {
+    		type = uzkulak_caravan_stop
+ 
+		}
+		destroy_great_project = {
+    		type = the_brazen_altar
+ 
+		}
+		destroy_great_project = {
+    		type = zanbaijin_fallen_city
+ 
+		}
+		destroy_great_project = {
+    		type = the_inevitable_city
+ 
+		}
+		destroy_great_project = {
+    		type = council_of_thirteen
+ 
+		}
+		destroy_great_project = {
+    		type = hellpit
+ 
+		}
+		destroy_great_project = {
+    		type = under_alchemy_laboratories
+ 
+		}
+		destroy_great_project = {
+    		type = nest_of_corruption
+ 
+		}
+		destroy_great_project = {
+    		type = castle_drakenhof
+ 
+		}
+		destroy_great_project = {
+    		type = ungruvalk_canal
+ 
+		}
+		destroy_great_project = {
+    		type = silver_pinnacle
+ 
+		}
+		destroy_great_project = {
+    		type = karaz_a_karak
+ 
+		}
+		destroy_great_project = {
+    		type = karak_eight_peaks_gp
+ 
+		}
+		destroy_great_project = {
+    		type = dwarven_mints
+ 
+		}
+		destroy_great_project = {
+    		type = black_crag
+ 
+		}
+		destroy_great_project = {
+    		type = orc_proving_pits
+ 
+		}
+		destroy_great_project = {
+    		type = mount_bloodhorn
+ 
+		}
+		destroy_great_project = {
+    		type = idol_of_gork
+ 
+		}
+		destroy_great_project = {
+    		type = offices_of_karak_azul
+ 
+		}
+		destroy_great_project = {
+    		type = harbor_of_lashiek
+ 
+		}
+		destroy_great_project = {
+    		type = university_of_alshir
+ 
+		}
+		destroy_great_project = {
+    		type = library_of_medes
+ 
+		}
+		destroy_great_project = {
+    		type = palace_of_the_wizard_caliph
+ 
+		}
+		destroy_great_project = {
+    		type = martek_pilgrimage
+ 
+		}
+		destroy_great_project = {
+    		type = bay_of_zlatlan
+ 
+		}
+		destroy_great_project = {
+    		type = tomb_of_settra
+ 
+		}
+		destroy_great_project = {
+    		type = black_pyramid_of_nagash
+ 
+		}
+		destroy_great_project = {
+    		type = great_necropolis_of_khemri
+ 
+		}
+		destroy_great_project = {
+    		type = mortuary_temple_of_quaph
+ 
+		}
+		destroy_great_project = {
+    		type = great_sphinx_of_numasis
+ 
+		}
+		destroy_great_project = {
+    		type = oasis_of_the_gods
+ 
+		}
+		destroy_great_project = {
+    		type = valley_of_kings
+ 
+		}
+		destroy_great_project = {
+    		type = obelisk_of_eternity
+ 
+		}
+		destroy_great_project = {
+    		type = colossus_of_zandri
+ 
+		}
+		destroy_great_project = {
+    		type = crater_ritual_site
+ 
+		}
+		destroy_great_project = {
+    		type = palace_of_mourkain
+ 
+		}
+		destroy_great_project = {
+    		type = the_maelstrom
+ 
+		}
+		destroy_great_project = {
+    		type = galleons_graveyard_gp
+ 
+		}
+		destroy_great_project = {
+    		type = noctilus_training_grounds
+ 
+		}
+		destroy_great_project = {
+    		type = gp_court_of_the_phoenix_king
+ 
+		}
+		destroy_great_project = {
+    		type = gp_court_of_the_everqueen
+ 
+		}
+		destroy_great_project = {
+    		type = gp_white_tower_of_hoeth
+ 
+		}
+		destroy_great_project = {
+    		type = gp_amphitheatre_of_yvresse
+ 
+		}
+		destroy_great_project = {
+    		type = gp_black_citadel_of_anlec
+ 
+		}
+		destroy_great_project = {
+    		type = gp_hall_of_charioteers
+ 
+		}
+		destroy_great_project = {
+    		type = gp_gates_of_lothern
+ 
+		}
+		destroy_great_project = {
+    		type = gp_hall_of_dragons
+ 
+		}
+		destroy_great_project = {
+    		type = gp_royal_ellyrian_stables
+ 
+		}
+		destroy_great_project = {
+    		type = gp_ancient_subterranean_palace
+ 
+		}
+		destroy_great_project = {
+    		type = gp_white_lion_hunting_grounds
+ 
+		}
+		destroy_great_project = {
+    		type = gp_great_vortex
+ 
+		}
+		destroy_great_project = {
+    		type = gp_great_vortex_corrupted 
+		}
+
+
 		hidden_effect = {
 			country_event = {
 				id = randomize_projects.1
@@ -14604,11 +15262,1481 @@ country_event = {
             }
         }
 
+         random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.676
+            }
+        }
 
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.677
+            }
+        }
 
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.678
+            }
+        }
 
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.679
+            }
+        }
 
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.680
+            }
+        }
 
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.681
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.682
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.683
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.684
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.685
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.686
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.687
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.688
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.689
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.690
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.691
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.692
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.693
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.694
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.695
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.696
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.697
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.698
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.699
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.700
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.701
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.702
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.703
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.704
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.705
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.706
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.707
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.708
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.709
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.710
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.711
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.712
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.713
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.714
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.715
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.716
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.717
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.718
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.719
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.720
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.721
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.722
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.723
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.724
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.725
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.726
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.727
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.728
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.729
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.730
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.731
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.732
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.733
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.734
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.735
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.736
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.737
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.738
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.739
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.740
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.741
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.742
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.743
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.744
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.745
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.746
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.747
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.748
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.749
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.750
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.751
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.752
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.753
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.754
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.755
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.756
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.757
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.758
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.759
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.760
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.761
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.762
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.763
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.764
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.765
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.766
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.767
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.768
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.769
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.770
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.771
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.772
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.773
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.774
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.775
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.776
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.777
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.778
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.779
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.780
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.781
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.782
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.783
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.784
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.785
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.786
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.787
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.788
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.789
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.790
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.791
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.792
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.793
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.794
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.795
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.796
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.797
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.798
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.799
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.800
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.801
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.802
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.803
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.804
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.805
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.806
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.807
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.808
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.809
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.810
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.811
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.812
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.813
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.814
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.815
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.816
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.817
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.818
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.819
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.820
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.821
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.822
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.823
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.824
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.825
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.826
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.827
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.828
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.829
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.830
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.831
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.832
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.833
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.834
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.835
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.836
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.837
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.838
+            }
+        }
+
+        random_province = {
+            limit = {
+                is_empty = no
+            }
+            province_event = {
+                id = project_flags.839
+            }
+        }
 
 
 		hidden_effect = {

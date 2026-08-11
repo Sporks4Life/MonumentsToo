@@ -45,7 +45,7 @@ the_maelstrom = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_development_cost = -0.3
@@ -79,7 +79,7 @@ the_maelstrom = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_development_cost = -0.4
@@ -112,7 +112,7 @@ the_maelstrom = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_development_cost = -0.5
@@ -190,7 +190,7 @@ galleons_graveyard_gp = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_ship_cost = -0.1
@@ -220,7 +220,7 @@ galleons_graveyard_gp = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_ship_cost = -0.15
@@ -250,7 +250,7 @@ galleons_graveyard_gp = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_ship_cost = -0.25
@@ -323,7 +323,7 @@ noctilus_training_grounds = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -345,7 +345,7 @@ noctilus_training_grounds = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -367,7 +367,7 @@ noctilus_training_grounds = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -433,7 +433,7 @@ gp_court_of_the_phoenix_king = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_development_cost = -0.05
@@ -452,7 +452,7 @@ gp_court_of_the_phoenix_king = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_development_cost = -0.1
@@ -472,7 +472,7 @@ gp_court_of_the_phoenix_king = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_development_cost = -0.15
@@ -534,7 +534,7 @@ gp_court_of_the_everqueen = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_development_cost = -0.05
@@ -555,7 +555,7 @@ gp_court_of_the_everqueen = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_development_cost = -0.1
@@ -577,7 +577,7 @@ gp_court_of_the_everqueen = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_development_cost = -0.15
@@ -641,7 +641,7 @@ gp_white_tower_of_hoeth = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.1
@@ -659,7 +659,7 @@ gp_white_tower_of_hoeth = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_defensiveness = 0.2
@@ -678,7 +678,7 @@ gp_white_tower_of_hoeth = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.33
@@ -740,7 +740,7 @@ gp_amphitheatre_of_yvresse = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.05
@@ -760,7 +760,7 @@ gp_amphitheatre_of_yvresse = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_defensiveness = 0.1
@@ -781,7 +781,7 @@ gp_amphitheatre_of_yvresse = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.10
@@ -845,7 +845,7 @@ gp_black_citadel_of_anlec = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.05
@@ -865,7 +865,7 @@ gp_black_citadel_of_anlec = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_defensiveness = 0.1
@@ -886,7 +886,7 @@ gp_black_citadel_of_anlec = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.10
@@ -950,7 +950,7 @@ gp_hall_of_charioteers = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_development_cost = -0.05
@@ -972,7 +972,7 @@ gp_hall_of_charioteers = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_development_cost = -0.1
@@ -993,7 +993,7 @@ gp_hall_of_charioteers = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_development_cost = -0.15
@@ -1061,7 +1061,7 @@ gp_gates_of_lothern = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_development_cost = -0.05
@@ -1081,7 +1081,7 @@ gp_gates_of_lothern = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_development_cost = -0.1
@@ -1102,7 +1102,7 @@ gp_gates_of_lothern = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_development_cost = -0.15
@@ -1167,7 +1167,7 @@ gp_hall_of_dragons = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_development_cost = -0.05
@@ -1189,7 +1189,7 @@ gp_hall_of_dragons = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_development_cost = -0.1
@@ -1212,7 +1212,7 @@ gp_hall_of_dragons = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_development_cost = -0.15
@@ -1279,7 +1279,7 @@ gp_royal_ellyrian_stables = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_unrest = -2
@@ -1298,7 +1298,7 @@ gp_royal_ellyrian_stables = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_unrest = -3
@@ -1318,7 +1318,7 @@ gp_royal_ellyrian_stables = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_unrest = -4
@@ -1382,7 +1382,7 @@ gp_ancient_subterranean_palace = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			province_trade_power_value = 3
@@ -1402,7 +1402,7 @@ gp_ancient_subterranean_palace = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			province_trade_power_value = 5
@@ -1423,7 +1423,7 @@ gp_ancient_subterranean_palace = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			province_trade_power_value = 10
@@ -1490,7 +1490,7 @@ gp_white_lion_hunting_grounds = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_regiment_cost = -0.05
@@ -1510,7 +1510,7 @@ gp_white_lion_hunting_grounds = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_regiment_cost = -0.1
@@ -1531,7 +1531,7 @@ gp_white_lion_hunting_grounds = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_regiment_cost = -0.2
@@ -1595,7 +1595,7 @@ gp_great_vortex = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1616,7 +1616,7 @@ gp_great_vortex = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -1637,7 +1637,7 @@ gp_great_vortex = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -1701,7 +1701,7 @@ gp_great_vortex_corrupted = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1720,7 +1720,7 @@ gp_great_vortex_corrupted = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -1740,7 +1740,7 @@ gp_great_vortex_corrupted = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}

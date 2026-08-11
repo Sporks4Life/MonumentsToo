@@ -72,7 +72,7 @@ karaz_a_karak = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_gold_depletion_chance_modifier = -0.25
@@ -97,7 +97,7 @@ karaz_a_karak = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_gold_depletion_chance_modifier = -0.50
@@ -124,7 +124,7 @@ karaz_a_karak = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_gold_depletion_chance_modifier = -0.75
@@ -224,7 +224,7 @@ karak_eight_peaks_gp = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -275,7 +275,7 @@ karak_eight_peaks_gp = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -325,7 +325,7 @@ karak_eight_peaks_gp = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -409,7 +409,7 @@ dwarven_mints = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_gold_depletion_chance_modifier = -0.25
@@ -431,7 +431,7 @@ dwarven_mints = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_gold_depletion_chance_modifier = -0.25
@@ -454,7 +454,7 @@ dwarven_mints = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_gold_depletion_chance_modifier = -0.25
@@ -551,7 +551,7 @@ black_crag = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -573,7 +573,7 @@ black_crag = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 
@@ -597,7 +597,7 @@ black_crag = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -693,7 +693,7 @@ orc_proving_pits = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -713,7 +713,7 @@ orc_proving_pits = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 
@@ -739,7 +739,7 @@ orc_proving_pits = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -810,7 +810,7 @@ mount_bloodhorn = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.15
@@ -830,7 +830,7 @@ mount_bloodhorn = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -851,7 +851,7 @@ mount_bloodhorn = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -919,7 +919,7 @@ idol_of_gork = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -939,7 +939,7 @@ idol_of_gork = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -959,7 +959,7 @@ idol_of_gork = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -1026,7 +1026,7 @@ offices_of_karak_azul = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1045,7 +1045,7 @@ offices_of_karak_azul = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -1065,7 +1065,7 @@ offices_of_karak_azul = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -1156,7 +1156,7 @@ harbor_of_lashiek = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			institution_growth = 1
@@ -1178,7 +1178,7 @@ harbor_of_lashiek = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			institution_growth = 2
@@ -1201,7 +1201,7 @@ harbor_of_lashiek = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			institution_growth = 2
@@ -1272,7 +1272,7 @@ university_of_alshir = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1291,7 +1291,7 @@ university_of_alshir = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -1311,7 +1311,7 @@ university_of_alshir = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -1417,7 +1417,7 @@ library_of_medes = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1447,7 +1447,7 @@ library_of_medes = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1478,7 +1478,7 @@ library_of_medes = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1555,7 +1555,7 @@ palace_of_the_wizard_caliph = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1573,7 +1573,7 @@ palace_of_the_wizard_caliph = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			country_admin_power = 2
@@ -1591,7 +1591,7 @@ palace_of_the_wizard_caliph = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -1657,7 +1657,7 @@ martek_pilgrimage = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.15
@@ -1677,7 +1677,7 @@ martek_pilgrimage = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			local_defensiveness = 0.25
@@ -1698,7 +1698,7 @@ martek_pilgrimage = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			local_defensiveness = 0.5
@@ -1804,7 +1804,7 @@ bay_of_zlatlan = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1834,7 +1834,7 @@ bay_of_zlatlan = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1865,7 +1865,7 @@ bay_of_zlatlan = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -1964,7 +1964,7 @@ tomb_of_settra = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -1984,7 +1984,7 @@ tomb_of_settra = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 
@@ -2008,7 +2008,7 @@ tomb_of_settra = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			
@@ -2101,7 +2101,7 @@ black_pyramid_of_nagash = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -2122,7 +2122,7 @@ black_pyramid_of_nagash = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 
@@ -2145,7 +2145,7 @@ black_pyramid_of_nagash = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			
@@ -2239,7 +2239,7 @@ great_necropolis_of_khemri = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			tax_income = 12
@@ -2258,7 +2258,7 @@ great_necropolis_of_khemri = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			tax_income = 24
@@ -2282,7 +2282,7 @@ great_necropolis_of_khemri = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			tax_income = 36
@@ -2373,7 +2373,7 @@ mortuary_temple_of_quaph = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			local_unrest = -1
@@ -2393,7 +2393,7 @@ mortuary_temple_of_quaph = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -2414,7 +2414,7 @@ mortuary_temple_of_quaph = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -2503,7 +2503,7 @@ great_sphinx_of_numasis = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			
@@ -2524,7 +2524,7 @@ great_sphinx_of_numasis = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			
@@ -2550,7 +2550,7 @@ great_sphinx_of_numasis = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -2645,7 +2645,7 @@ oasis_of_the_gods = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			
@@ -2666,7 +2666,7 @@ oasis_of_the_gods = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			
@@ -2691,7 +2691,7 @@ oasis_of_the_gods = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
@@ -2779,7 +2779,7 @@ valley_of_kings = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 			tax_income = 6
@@ -2799,7 +2799,7 @@ valley_of_kings = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 			tax_income = 12
@@ -2824,7 +2824,7 @@ valley_of_kings = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			tax_income = 16
@@ -2917,7 +2917,7 @@ obelisk_of_eternity = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -2936,7 +2936,7 @@ obelisk_of_eternity = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 
@@ -2958,7 +2958,7 @@ obelisk_of_eternity = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			
@@ -3051,7 +3051,7 @@ colossus_of_zandri = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -3082,7 +3082,7 @@ colossus_of_zandri = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -3114,7 +3114,7 @@ colossus_of_zandri = {
 
 		#cost to upgrade to this level (0 for tier 0)
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 
 		#what modifiers are added to the province when we have this project here on this tier
@@ -3211,7 +3211,7 @@ crater_ritual_site = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -3231,7 +3231,7 @@ crater_ritual_site = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 
@@ -3253,7 +3253,7 @@ crater_ritual_site = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 			
@@ -3345,7 +3345,7 @@ palace_of_mourkain = {
 			months = 120
 		}
 		cost_to_upgrade = {
-			factor = 1000
+			factor = 500
 		}
 		province_modifiers = {
 		}
@@ -3366,7 +3366,7 @@ palace_of_mourkain = {
 			months = 240
 		}
 		cost_to_upgrade = {
-			factor = 2500
+			factor = 1250
 		}
 		province_modifiers = {
 		}
@@ -3393,7 +3393,7 @@ palace_of_mourkain = {
 			months = 480
 		}
 		cost_to_upgrade = {
-			factor = 5000
+			factor = 2500
 		}
 		province_modifiers = {
 		}
